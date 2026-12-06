@@ -5,10 +5,10 @@ The [Samaveda API](https://vedicscriptures.github.io/samaveda/) serves the 1,875
 | GET endpoint | Response |
 | --- | --- |
 | [/samaveda/](https://vedicscriptures.github.io/samaveda/) | Available editions |
-| [/samaveda/kauthuma/](https://vedicscriptures.github.io/samaveda/kauthuma/) | The two archikas, their number ranges and the source |
+| [/samaveda/kauthuma/](https://vedicscriptures.github.io/samaveda/kauthuma/) | The two archikas and their number ranges |
 | [/samaveda/kauthuma/purvarchika/](https://vedicscriptures.github.io/samaveda/kauthuma/purvarchika/) | The first 650 mantras in order |
 | [/samaveda/kauthuma/uttararchika/](https://vedicscriptures.github.io/samaveda/kauthuma/uttararchika/) | The remaining 1,225 mantras in order |
-| [/samaveda/kauthuma/uttararchika/651/](https://vedicscriptures.github.io/samaveda/kauthuma/uttararchika/651/) | The opening mantra of the Uttararchika with its attribution |
+| [/samaveda/kauthuma/uttararchika/651/](https://vedicscriptures.github.io/samaveda/kauthuma/uttararchika/651/) | The opening mantra of the Uttararchika |
 
 ## Source and license
 
