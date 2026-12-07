@@ -30,7 +30,7 @@ Three mantras (315, 371 and 562) contain the private-use character U+F131 in the
 
 ## Reproduce the dataset
 
-Run `python3 scripts/import_samaveda.py` with Python 3.9 or later and an internet connection. The importer checks the revision and its SHA-256 digest before writing the [two canonical archika files](editions/kauthuma/archikas). The website builds the static JSON API from this repository.
+Maintainers can refresh this dataset using a sibling checkout of the private `scaraper` repository. From this dataset checkout, run `python3 ../scaraper/scripts/import_samaveda.py`. The importer checks the revision and its SHA-256 digest before writing the [two canonical archika files](editions/kauthuma/archikas). The website builds the static JSON API from this repository.
 
 ## Regenerating IAST
 
