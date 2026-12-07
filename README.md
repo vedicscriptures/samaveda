@@ -21,3 +21,7 @@ Three mantras (315, 371 and 562) contain the private-use character U+F131 in the
 ## Reproduce the dataset
 
 Run `python3 scripts/import_samaveda.py` with Python 3.9 or later and an internet connection. The importer checks the revision and its SHA-256 digest before writing the [two canonical archika files](editions/kauthuma/archikas). The website builds the static JSON API from this repository.
+
+## Regenerating IAST
+
+The `iast` field gives the Roman reading of each numbered Sanskrit passage. After importing Sanskrit, run `python scripts/update_iast.py ../samaveda` from a sibling website checkout with `indic-transliteration==2.3.110` installed. Add `--check` to verify every field against its source. [Generator and conventions](https://github.com/vedicscriptures/vedicscriptures.github.io#languages-and-translation-editions)
