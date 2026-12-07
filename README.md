@@ -1,6 +1,16 @@
-# Samaveda
+<a href="https://vedicscriptures.github.io/docs/samaveda/"><img align="right" width="250" src="https://vedicscriptures.github.io/assets/images/covers/samaveda.webp" alt="A singer marking the pitch of a chant"></a>
+
+# Samaveda API
 
 The [Samaveda API](https://vedicscriptures.github.io/samaveda/) serves the 1,875 mantras of the Kauthuma Samhita in Devanagari with the source’s Sama accent signs. The Purvarchika contains mantras 1–650 and the Uttararchika continues from 651 to 1,875.
+
+[Reader & API reference](https://vedicscriptures.github.io/docs/samaveda/) · [JSON index](https://vedicscriptures.github.io/samaveda/) · [Playground](https://vedicscriptures.github.io/?resource=samaveda/kauthuma/uttararchika/651#playground) · [Kaggle download](https://www.kaggle.com/datasets/ptprashanttripathi/samaveda-api-database)
+
+**Read the opening mantra of the Uttararchika**
+
+```sh
+curl -fsSL https://vedicscriptures.github.io/samaveda/kauthuma/uttararchika/651/
+```
 
 | GET endpoint | Response |
 | --- | --- |
