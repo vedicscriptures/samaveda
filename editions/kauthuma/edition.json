@@ -12,6 +12,7 @@
       "first_mantra": 1,
       "last_mantra": 650,
       "mantra_count": 650
+    },
     {
       "id": "uttararchika",
       "name": "उत्तरार्चिकः",
@@ -23,7 +24,6 @@
   "source": {
     "title": "सामवेदः/कौथुमीया/संहिता/सस्वरा पूर्णा",
     "attribution": "Sanskrit Wikisource contributors",
-
     "changes": "Segmented into globally numbered mantras. Verse text retains the source accents and punctuation up to the printed number. Headings, cross-references and end annotations are omitted. Uttararchika group-local numbers are recorded separately."
   }
 }
