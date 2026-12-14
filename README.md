@@ -12,17 +12,21 @@ The [Samaveda API](https://vedicscriptures.github.io/samaveda/) serves the 1,875
 curl -fsSL https://vedicscriptures.github.io/samaveda/kauthuma/uttararchika/651/
 ```
 
-| GET endpoint | Response |
-| --- | --- |
-| [/samaveda/](https://vedicscriptures.github.io/samaveda/) | Available editions |
-| [/samaveda/kauthuma/](https://vedicscriptures.github.io/samaveda/kauthuma/) | The two archikas and their number ranges |
-| [/samaveda/kauthuma/purvarchika/](https://vedicscriptures.github.io/samaveda/kauthuma/purvarchika/) | The first 650 mantras in order |
-| [/samaveda/kauthuma/uttararchika/](https://vedicscriptures.github.io/samaveda/kauthuma/uttararchika/) | The remaining 1,225 mantras in order |
-| [/samaveda/kauthuma/uttararchika/651/](https://vedicscriptures.github.io/samaveda/kauthuma/uttararchika/651/) | The opening mantra of the Uttararchika |
+| GET endpoint                                                                                                  | Response                                 |
+| ------------------------------------------------------------------------------------------------------------- | ---------------------------------------- |
+| [/samaveda/](https://vedicscriptures.github.io/samaveda/)                                                     | Available editions                       |
+| [/samaveda/kauthuma/](https://vedicscriptures.github.io/samaveda/kauthuma/)                                   | The two archikas and their number ranges |
+| [/samaveda/kauthuma/purvarchika/](https://vedicscriptures.github.io/samaveda/kauthuma/purvarchika/)           | The first 650 mantras in order           |
+| [/samaveda/kauthuma/uttararchika/](https://vedicscriptures.github.io/samaveda/kauthuma/uttararchika/)         | The remaining 1,225 mantras in order     |
+| [/samaveda/kauthuma/uttararchika/651/](https://vedicscriptures.github.io/samaveda/kauthuma/uttararchika/651/) | The opening mantra of the Uttararchika   |
+
+## Dataset layout
+
+`data/kauthuma/index.json` describes the edition and its two archikas. Each mantra has its own `data/kauthuma/<archika>/<mantra>/index.json`, using the edition’s continuous numbering.
 
 ## Source and license
 
-*Sāmaveda Saṃhitā*, Kauthuma recension, Pūrvārcika and Uttarārcika. [Dataset license](LICENSE)
+_Sāmaveda Saṃhitā_, Kauthuma recension, Pūrvārcika and Uttarārcika. [Dataset license](LICENSE)
 
 The import separates each mantra from the printed number, section headings, cross-references and end annotations. It preserves the source’s line breaks within mantras, accent signs, punctuation and parenthetical readings. In the Uttararchika, `number` is the continuous number used in URLs. The additional `local_number` reproduces the number printed within its group. The index and sequence place the start of prapathaka 6 at 1,347, where the transcription’s subsection heading says 1,346.
 
