@@ -20,10 +20,5 @@
             "last_mantra": 1875,
             "mantra_count": 1225
         }
-    ],
-    "source": {
-        "title": "सामवेदः/कौथुमीया/संहिता/सस्वरा पूर्णा",
-        "attribution": "Sanskrit Wikisource contributors",
-        "changes": "Segmented into globally numbered mantras. Verse text retains the source accents and punctuation up to the printed number. Headings, cross-references and end annotations are omitted. Uttararchika group-local numbers are recorded separately."
-    }
+    ]
 }

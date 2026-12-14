@@ -26,7 +26,7 @@ curl -fsSL https://vedicscriptures.github.io/samaveda/kauthuma/uttararchika/651/
 
 ## Source and license
 
-_Sāmaveda Saṃhitā_, Kauthuma recension, Pūrvārcika and Uttarārcika. [Dataset license](LICENSE)
+_Sāmaveda Saṃhitā_, Kauthuma recension, Pūrvārcika and Uttarārcika. [Dataset license](LICENSE) · [Transcription notice](NOTICE.md)
 
 The import separates each mantra from the printed number, section headings, cross-references and end annotations. It preserves the source’s line breaks within mantras, accent signs, punctuation and parenthetical readings. In the Uttararchika, `number` is the continuous number used in URLs. The additional `local_number` reproduces the number printed within its group. The index and sequence place the start of prapathaka 6 at 1,347, where the transcription’s subsection heading says 1,346.
 
