@@ -1,29 +1,29 @@
 {
-  "id": "kauthuma",
-  "title": "Kauthuma Samaveda Samhita",
-  "name": "कौथुम सामवेद संहिता",
-  "language": "sa",
-  "script": "Devanagari",
-  "mantra_count": 1875,
-  "parts": [
-    {
-      "id": "purvarchika",
-      "name": "पूर्वार्चिकः",
-      "first_mantra": 1,
-      "last_mantra": 650,
-      "mantra_count": 650
-    },
-    {
-      "id": "uttararchika",
-      "name": "उत्तरार्चिकः",
-      "first_mantra": 651,
-      "last_mantra": 1875,
-      "mantra_count": 1225
+    "id": "kauthuma",
+    "title": "Kauthuma Samaveda Samhita",
+    "name": "कौथुम सामवेद संहिता",
+    "language": "sa",
+    "script": "Devanagari",
+    "mantra_count": 1875,
+    "parts": [
+        {
+            "id": "purvarchika",
+            "name": "पूर्वार्चिकः",
+            "first_mantra": 1,
+            "last_mantra": 650,
+            "mantra_count": 650
+        },
+        {
+            "id": "uttararchika",
+            "name": "उत्तरार्चिकः",
+            "first_mantra": 651,
+            "last_mantra": 1875,
+            "mantra_count": 1225
+        }
+    ],
+    "source": {
+        "title": "सामवेदः/कौथुमीया/संहिता/सस्वरा पूर्णा",
+        "attribution": "Sanskrit Wikisource contributors",
+        "changes": "Segmented into globally numbered mantras. Verse text retains the source accents and punctuation up to the printed number. Headings, cross-references and end annotations are omitted. Uttararchika group-local numbers are recorded separately."
     }
-  ],
-  "source": {
-    "title": "सामवेदः/कौथुमीया/संहिता/सस्वरा पूर्णा",
-    "attribution": "Sanskrit Wikisource contributors",
-    "changes": "Segmented into globally numbered mantras. Verse text retains the source accents and punctuation up to the printed number. Headings, cross-references and end annotations are omitted. Uttararchika group-local numbers are recorded separately."
-  }
 }
