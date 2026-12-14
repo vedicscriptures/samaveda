@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "purvarchika",
+        "mantra": 132,
+        "subarchika": "chanda",
+        "prapathaka": 2,
+        "dashati": 4
+    },
     "number": 132,
     "text": "व꣣य꣡मि꣢न्द्र त्वा꣣य꣢वो꣣ऽभि꣡ प्र नो꣢꣯नुमो वृषन्। वि꣣द्धी꣢ त्वा३ऽऽऽ꣣ स्य꣡ नो꣢ वसो ।।",
     "iast": "va³ya¹mi²ndra tvā³ya²vo³'bhi¹ pra no²ʳnumo vṛṣan| vi³ddhī² tvā3'''³ sya¹ no² vaso ||"

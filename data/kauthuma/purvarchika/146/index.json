@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "purvarchika",
+        "mantra": 146,
+        "subarchika": "chanda",
+        "prapathaka": 2,
+        "dashati": 6
+    },
     "number": 146,
     "text": "इ꣣मा꣡ उ꣢ त्वा पुरुवसो꣣ऽभि꣡ प्र नो꣢꣯नवु꣣र्गि꣡रः꣢। गा꣡वो꣢ व꣣त्सं꣢꣫ न धे꣣न꣡वः꣢ ।।",
     "iast": "i³mā¹ u² tvā puruvaso³'bhi¹ pra no²ʳnavu³rgi¹ra²ḥ| gā¹vo² va³tsa²ṃᵘ na dhe³na¹va²ḥ ||"

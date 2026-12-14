@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "uttararchika",
+        "mantra": 1612,
+        "prapathaka": 7,
+        "ardha": 3,
+        "local_number": 2
+    },
     "number": 1612,
     "text": "स꣡ नो꣢ हरीणां पत꣣ इ꣡न्दो꣢ दे꣣व꣡प्स꣢रस्तमः। स꣡खे꣢व꣣ स꣢ख्ये꣣ न꣡र्यो꣢ रु꣣चे꣡ भ꣢व ।।",
     "local_number": 2,

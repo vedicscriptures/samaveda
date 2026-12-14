@@ -1,4 +1,8 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma"
+    },
     "id": "kauthuma",
     "title": "Kauthuma Samaveda Samhita",
     "name": "कौथुम सामवेद संहिता",

@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "uttararchika",
+        "mantra": 1141,
+        "prapathaka": 4,
+        "ardha": 2,
+        "local_number": 2
+    },
     "number": 1141,
     "text": "त्वां꣡ विश्वे꣢꣯ अमृतं꣣ जा꣡य꣢मान꣣ꣳ शि꣢शुं꣣ न꣢ दे꣣वा꣢ अ꣣भि꣡ सं न꣢꣯वन्ते। त꣢व꣣ क्र꣡तु꣢भिरमृत꣣त्व꣡मा꣢य꣣न् वै꣡श्वा꣢नर꣣ य꣢त्पि꣣त्रो꣡रदी꣢꣯दे ।।",
     "local_number": 2,

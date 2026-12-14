@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "uttararchika",
+        "mantra": 1027,
+        "prapathaka": 3,
+        "ardha": 2,
+        "local_number": 3
+    },
     "number": 1027,
     "text": "वि꣣भ्रा꣢जं꣣ ज्यो꣡ति꣢षा꣣ स्व꣣꣣ऽ꣡ग꣢च्छो रोच꣣नं꣢ दि꣣वः꣢। दे꣣वा꣡स्त꣢ इन्द्र स꣣ख्या꣡य꣢ येमिरे ।।",
     "local_number": 3,

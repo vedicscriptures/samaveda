@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "purvarchika",
+        "mantra": 647,
+        "subarchika": "mahanamni"
+    },
     "number": 647,
     "text": "इ꣢न्द्रं꣣ ध꣡न꣢स्य꣣ सा꣡त꣢ये हवामहे꣣ जे꣡ता꣢र꣣म꣡प꣢राजितम्। स꣡ नः꣢ स्व꣣र्ष꣢द꣣ति द्वि꣢षः꣣ स꣡ नः꣢ स्वर्ष꣣द꣢ति꣣ द्वि꣡षः꣢ ।।",
     "iast": "i²ndra³ṃ dha¹na²sya³ sā¹ta²ye havāmahe³ je¹tā²ra³ma¹pa²rājitam| sa¹ na²ḥ sva³rṣa²da³ti dvi²ṣa³ḥ sa¹ na²ḥ svarṣa³da²ti³ dvi¹ṣa²ḥ ||"

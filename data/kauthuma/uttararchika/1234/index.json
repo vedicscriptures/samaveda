@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "uttararchika",
+        "mantra": 1234,
+        "prapathaka": 5,
+        "ardha": 1,
+        "local_number": 2
+    },
     "number": 1234,
     "text": "त꣢꣫ꣳ हि स्व꣣रा꣡जं꣢ वृष꣣भं꣡ तमोज꣢꣯सा धि꣣ष꣡णे꣢ निष्टत꣣क्ष꣡तुः꣢। उ꣣तो꣢प꣣मा꣡नां꣢ प्रथ꣣मो꣡ नि षी꣢꣯दसि꣣ सो꣡म꣢काम꣣ꣳ हि꣢ ते꣣ म꣡नः꣢ ।।",
     "local_number": 2,

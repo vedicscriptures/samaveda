@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "purvarchika",
+        "mantra": 426,
+        "subarchika": "chanda",
+        "prapathaka": 5,
+        "dashati": 4
+    },
     "number": 426,
     "text": "न꣢꣫ तमꣳहो꣣ न दु꣢रि꣣तं देवा꣢꣯सो अष्ट꣣ मर्त्य꣢म्। स꣣जोष꣢सो꣣ यम꣢र्य꣣मा꣢ मि꣣त्रो नय꣢꣯ति꣣ वरु꣢णो꣣ अ꣢ति꣣ द्विषः꣢ ।।",
     "iast": "na²ᵘ tamam̐ho³ na du²ri³taṃ devā²ʳso aṣṭa³ martya²m| sa³joṣa²so³ yama²rya³mā² mi³tro naya²ʳti³ varu²ṇo³ a²ti³ dviṣa²ḥ ||"

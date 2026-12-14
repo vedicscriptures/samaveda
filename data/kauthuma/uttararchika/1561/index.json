@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "uttararchika",
+        "mantra": 1561,
+        "prapathaka": 7,
+        "ardha": 2,
+        "local_number": 1
+    },
     "number": 1561,
     "text": "अ꣢ग्ने꣣ वा꣡ज꣢स्य꣣ गो꣡म꣢त꣣ ई꣡शा꣢नः सहसो यहो। अ꣣स्मे꣡ दे꣢हि जातवेदो꣣ म꣢हि꣣ श्र꣡वः꣢ ।।",
     "local_number": 1,

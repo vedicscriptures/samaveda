@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "uttararchika",
+        "mantra": 869,
+        "prapathaka": 2,
+        "ardha": 2,
+        "local_number": 1
+    },
     "number": 869,
     "text": "ति꣣स्रो꣢꣫ वाच꣣ उ꣡दी꣢रते꣣ गा꣡वो꣢ मिमन्ति धे꣣न꣡वः꣢। ह꣡रि꣢रेति꣣ क꣡नि꣢क्रदत् ।।",
     "local_number": 1,

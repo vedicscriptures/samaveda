@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "uttararchika",
+        "mantra": 657,
+        "prapathaka": 1,
+        "ardha": 1,
+        "local_number": 1
+    },
     "number": 657,
     "text": "प꣡व꣢मानस्य ते कवे꣣ वा꣢जि꣣न्त्स꣡र्गा꣢ असृक्षत । अ꣡र्व꣢न्तो꣣ न꣡ श्र꣢व꣣स्य꣡वः꣢ ।।",
     "local_number": 1,

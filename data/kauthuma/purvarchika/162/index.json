@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "purvarchika",
+        "mantra": 162,
+        "subarchika": "chanda",
+        "prapathaka": 2,
+        "dashati": 7
+    },
     "number": 162,
     "text": "य꣡ इ꣢न्द्र चम꣣से꣡ष्वा सोम꣢꣯श्च꣣मू꣡षु꣢ ते सु꣣तः꣢। पि꣢बेद꣢꣯स्य꣣ त्व꣡मी꣢शिषे ।।",
     "iast": "ya¹ i²ndra cama³se¹ṣvā soma²ʳśca³mū¹ṣu² te su³ta²ḥ| pi²beda²ʳsya³ tva¹mī²śiṣe ||"

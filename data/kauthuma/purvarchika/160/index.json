@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "purvarchika",
+        "mantra": 160,
+        "subarchika": "chanda",
+        "prapathaka": 2,
+        "dashati": 7
+    },
     "number": 160,
     "text": "सु꣣रूपकृत्नु꣢मू꣣त꣡ये꣢ सु꣣दु꣡घा꣢मिव गो꣣दु꣡हे꣢। जु꣣हूम꣢सि꣣ द्य꣡वि꣢द्यवि ।।",
     "iast": "su³rūpakṛtnu²mū³ta¹ye² su³du¹ghā²miva go³du¹he²| ju³hūma²si³ dya¹vi²dyavi ||"

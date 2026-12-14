@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "uttararchika",
+        "mantra": 675,
+        "prapathaka": 1,
+        "ardha": 1,
+        "local_number": 1
+    },
     "number": 675,
     "text": "पु꣣नानः꣡ सो꣢म꣣ धा꣡र꣢या꣣पो꣡ वसा꣢꣯नो अर्षसि। आ꣡ र꣢त्न꣣धा꣡ योनि꣢꣯मृ꣣त꣡स्य꣢ सीद꣣स्यु꣡त्सो꣢ दे꣣वो꣡ हि꣢र꣣ण्य꣡यः꣢ ।।",
     "local_number": 1,

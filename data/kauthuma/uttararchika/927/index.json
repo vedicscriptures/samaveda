@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "uttararchika",
+        "mantra": 927,
+        "prapathaka": 3,
+        "ardha": 1,
+        "local_number": 1
+    },
     "number": 927,
     "text": "पि꣢बा꣣ सो꣡म꣢मिन्द्र꣣ म꣡द꣢न्तु त्वा꣣ यं꣡ ते꣢ सु꣣षा꣡व꣢ हर्य꣣श्वा꣡द्रिः꣢। सो꣣तु꣢र्बा꣣हु꣢भ्या꣣ꣳ सु꣡य꣢तो꣣ ना꣡र्वा꣢ ।।",
     "local_number": 1,

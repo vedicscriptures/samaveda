@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "purvarchika",
+        "mantra": 222,
+        "subarchika": "chanda",
+        "prapathaka": 3,
+        "dashati": 3
+    },
     "number": 222,
     "text": "इ꣣दं꣢꣫ विष्णु꣣र्व꣡ च꣢क्रमे त्रे꣣धा꣡ नि द꣢꣯धे प꣣द꣢म्। स꣡मू꣢ढमस्य पाꣳसु꣣ले꣢ ।।",
     "iast": "i³da²ṃᵘ viṣṇu³rva¹ ca²krame tre³dhā¹ ni da²ʳdhe pa³da²m| sa¹mū²ḍhamasya pām̐su³le² ||"

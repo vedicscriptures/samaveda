@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "purvarchika",
+        "mantra": 143,
+        "subarchika": "chanda",
+        "prapathaka": 2,
+        "dashati": 5
+    },
     "number": 143,
     "text": "उ꣣पह्वरे꣡ गि꣢री꣣णा꣡ꣳ स꣢ङ्ग꣣मे꣡ च꣢ न꣣दी꣡ना꣢म्। धि꣣या꣡ विप्रो꣢꣯ अजायत ।।",
     "iast": "u³pahvare¹ gi²rī³ṇā¹m̐ sa²ṅga³me¹ ca² na³dī¹nā²m| dhi³yā¹ vipro²ʳ ajāyata ||"

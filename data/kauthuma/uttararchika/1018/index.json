@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "uttararchika",
+        "mantra": 1018,
+        "prapathaka": 3,
+        "ardha": 2,
+        "local_number": 3
+    },
     "number": 1018,
     "text": "त्वं꣡ द्यां च꣢꣯ महिव्रत पृथि꣣वीं꣡ चाति꣢꣯ जभ्रिषे। प्र꣡ति꣢ द्रा꣣पि꣡म꣢मुञ्चथाः꣣ प꣡व꣢मान महित्व꣣ना꣢ ।।",
     "local_number": 3,

@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "uttararchika",
+        "mantra": 1831,
+        "prapathaka": 9,
+        "ardha": 2,
+        "local_number": 1
+    },
     "number": 1831,
     "text": "अ꣣ग्नि꣢उज्योति꣣र्ज्यो꣡ति꣢र꣣ग्नि꣢उन्द्रो꣣ ज्यो꣢ति꣣र्ज्यो꣢ति꣣रि꣡न्द्रः꣢। सू꣢र्यो꣣ ज्यो꣢ति꣣र्ज्यो꣢तिः꣣ सू꣡र्यः꣢ ।।",
     "local_number": 1,

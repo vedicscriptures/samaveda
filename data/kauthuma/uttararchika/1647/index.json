@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "uttararchika",
+        "mantra": 1647,
+        "prapathaka": 8,
+        "ardha": 1,
+        "local_number": 3
+    },
     "number": 1647,
     "text": "त्वां꣡ विष्णु꣢꣯र्बृ꣣ह꣡न्क्षयो꣢꣯ मि꣣त्रो꣡ गृ꣢णाति꣣ व꣡रु꣢णः। त्वा꣡ꣳ शर्धो꣢꣯ मद꣣त्य꣢नु꣣ मा꣡रु꣢तम् ।।",
     "local_number": 3,

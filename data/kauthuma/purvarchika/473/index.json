@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "purvarchika",
+        "mantra": 473,
+        "subarchika": "chanda",
+        "prapathaka": 5,
+        "dashati": 9
+    },
     "number": 473,
     "text": "अ꣡सा꣢व्य꣣ꣳशु꣡र्मदा꣢꣯या꣣प्सु꣡ दक्षो꣢꣯ गिरि꣣ष्ठाः꣢। श्ये꣣नो꣢꣫ न योनि꣣मा꣡स꣢दत् ।।",
     "iast": "a¹sā²vya³m̐śu¹rmadā²ʳyā³psu¹ dakṣo²ʳ giri³ṣṭhā²ḥ| śye³no²ᵘ na yoni³mā¹sa²dat ||"

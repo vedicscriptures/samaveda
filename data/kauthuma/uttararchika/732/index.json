@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "uttararchika",
+        "mantra": 732,
+        "prapathaka": 1,
+        "ardha": 2,
+        "local_number": 2
+    },
     "number": 732,
     "text": "मा꣡ त्वा꣢ मू꣣रा꣡ अ꣢वि꣣ष्य꣢वो꣣ मो꣢प꣣ह꣡स्वा꣢न꣣ आ꣡ द꣢भन्। मा꣡ कीं꣢ ब्रह्म꣣द्वि꣡षं꣢ वनः ।।",
     "local_number": 2,

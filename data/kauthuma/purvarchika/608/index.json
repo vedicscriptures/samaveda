@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "purvarchika",
+        "mantra": 608,
+        "subarchika": "aranyaka",
+        "dashati": 3
+    },
     "number": 608,
     "text": "आ꣡ प्रागा꣢꣯द्भ꣣द्रा꣡ यु꣢व꣣ति꣡रह्नः꣢꣯ के꣣तूं꣡त्समी꣢꣯र्त्सति। अ꣡भू꣢द्भ꣣द्रा꣡ नि꣣वे꣡श꣢नी꣣ वि꣡श्व꣢स्य꣣ ज꣡ग꣢तो꣣ रा꣡त्री꣢ ।।",
     "iast": "ā¹ prāgā²ʳdbha³drā¹ yu²va³ti¹rahna²ḥʳ ke³tū¹ṃtsamī²ʳrtsati| a¹bhū²dbha³drā¹ ni³ve¹śa²nī³ vi¹śva²sya³ ja¹ga²to³ rā¹trī² ||"

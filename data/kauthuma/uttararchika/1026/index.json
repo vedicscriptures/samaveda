@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "uttararchika",
+        "mantra": 1026,
+        "prapathaka": 3,
+        "ardha": 2,
+        "local_number": 2
+    },
     "number": 1026,
     "text": "त्व꣡मि꣢न्द्राभि꣣भू꣡र꣢सि꣣ त्व꣡ꣳ सूर्य꣢꣯मरोचयः। वि꣣श्व꣡क꣢र्मा वि꣣श्व꣡दे꣢वो म꣣हा꣡ꣳ अ꣢सि ।।",
     "local_number": 2,

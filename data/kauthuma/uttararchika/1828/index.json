@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "uttararchika",
+        "mantra": 1828,
+        "prapathaka": 9,
+        "ardha": 2,
+        "local_number": 1
+    },
     "number": 1828,
     "text": "न꣡मः꣢ स꣣खि꣡भ्यः꣢ पूर्व꣣स꣢द्भ्यो꣣ न꣡मः꣢ साकंनि꣣षे꣡भ्यः꣢। यु꣣ञ्जे꣡ वाच꣢꣯ꣳ श꣣त꣡प꣢दीम् ।।",
     "local_number": 1,

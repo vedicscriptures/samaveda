@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "uttararchika",
+        "mantra": 680,
+        "prapathaka": 1,
+        "ardha": 1,
+        "local_number": 1
+    },
     "number": 680,
     "text": "अ꣣भि꣡ त्वा꣢ शूर नोनु꣣मो꣡ऽदु꣢ग्धा इव धे꣣न꣡वः꣢। ई꣡शा꣢नम꣣स्य꣡ जग꣢꣯तः स्व꣣र्दृ꣢श꣣मी꣡शा꣢नमिन्द्र त꣣स्थु꣡षः꣢ ।।",
     "local_number": 1,

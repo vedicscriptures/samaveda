@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "uttararchika",
+        "mantra": 1095,
+        "prapathaka": 4,
+        "ardha": 1,
+        "local_number": 3
+    },
     "number": 1095,
     "text": "त्वे꣡ विश्वे꣢꣯ स꣣जो꣡ष꣢सो दे꣣वा꣡सः꣢ पी꣣ति꣡मा꣢शत। म꣡दे꣢षु सर्व꣣धा꣡ अ꣢सि ।।",
     "local_number": 3,

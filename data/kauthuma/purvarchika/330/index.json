@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "purvarchika",
+        "mantra": 330,
+        "subarchika": "chanda",
+        "prapathaka": 4,
+        "dashati": 4
+    },
     "number": 330,
     "text": "उ꣢दु꣣ ब्र꣡ह्मा꣢ण्यैरत श्रव꣣स्ये꣡न्द्र꣢ꣳ सम꣣र्ये꣡ म꣢हया वसिष्ठ। आ꣡ यो विश्वा꣢꣯नि꣣ श्र꣡व꣢सा त꣣ता꣡नो꣢पश्रो꣣ता꣢ म꣣ ई꣡व꣢तो꣣ व꣡चा꣢ꣳसि ।।",
     "iast": "u²du³ bra¹hmā²ṇyairata śrava³sye¹ndra²m̐ sama³rye¹ ma²hayā vasiṣṭha| ā¹ yo viśvā²ʳni³ śra¹va²sā ta³tā¹no²paśro³tā² ma³ ī¹va²to³ va¹cā²m̐si ||"

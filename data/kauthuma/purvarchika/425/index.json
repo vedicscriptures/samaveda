@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "purvarchika",
+        "mantra": 425,
+        "subarchika": "chanda",
+        "prapathaka": 5,
+        "dashati": 4
+    },
     "number": 425,
     "text": "अ꣣ग्निं तं म꣢꣯न्ये꣣ यो꣢꣫ वसु꣣र꣢स्तं꣣ यं यन्ति꣢꣯ धे꣣नवः꣢। अ꣢स्त꣣मर्व꣢न्त आ꣣श꣢꣫वोऽस्तं꣣ नित्या꣣सो वा꣣जि꣢न꣣ इष꣢ꣳ स्तो꣣तृ꣢भ्य꣣ आ भ꣢र ।।",
     "iast": "a³gniṃ taṃ ma²ʳnye³ yo²ᵘ vasu³ra²sta³ṃ yaṃ yanti²ʳ dhe³nava²ḥ| a²sta³marva²nta ā³śa²ᵘvo'sta³ṃ nityā³so vā³ji²na³ iṣa²m̐ sto³tṛ²bhya³ ā bha²ra ||"

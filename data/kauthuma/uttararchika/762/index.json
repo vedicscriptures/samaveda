@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "uttararchika",
+        "mantra": 762,
+        "prapathaka": 1,
+        "ardha": 2,
+        "local_number": 2
+    },
     "number": 762,
     "text": "उ꣢पो꣣ षु꣢ जा꣣त꣢म꣣प्तु꣢रं꣣ (गोभिर्भङ्गं परिष्कृतम् । इन्दुं देवा अयासिषु) ।।",
     "local_number": 2,

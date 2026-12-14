@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "purvarchika",
+        "mantra": 474,
+        "subarchika": "chanda",
+        "prapathaka": 5,
+        "dashati": 9
+    },
     "number": 474,
     "text": "प꣡व꣢स्व दक्ष꣣सा꣡ध꣢नो दे꣣वे꣡भ्यः꣢ पी꣣त꣡ये꣢ हरे। म꣣रु꣡द्भ्यो꣢ वा꣣य꣢वे꣣ म꣡दः꣢ ।।",
     "iast": "pa¹va²sva dakṣa³sā¹dha²no de³ve¹bhya²ḥ pī³ta¹ye² hare| ma³ru¹dbhyo² vā³ya²ve³ ma¹da²ḥ ||"

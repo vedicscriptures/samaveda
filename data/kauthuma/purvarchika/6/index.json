@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "purvarchika",
+        "mantra": 6,
+        "subarchika": "chanda",
+        "prapathaka": 1,
+        "dashati": 1
+    },
     "number": 6,
     "text": "त्वं꣡ नो꣢ अग्ने꣣ म꣡हो꣢भिः पा꣣हि꣢ विश्व꣢꣯स्या꣣ अ꣡रा꣢तेः। उ꣣त꣢ द्वि꣣षो꣡ मर्त्य꣢꣯स्य ।।",
     "iast": "tva¹ṃ no² agne³ ma¹ho²bhiḥ pā³hi² viśva²ʳsyā³ a¹rā²teḥ| u³ta² dvi³ṣo¹ martya²ʳsya ||"

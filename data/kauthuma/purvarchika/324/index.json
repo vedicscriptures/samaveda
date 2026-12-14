@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "purvarchika",
+        "mantra": 324,
+        "subarchika": "chanda",
+        "prapathaka": 4,
+        "dashati": 4
+    },
     "number": 324,
     "text": "वृ꣣त्र꣡स्य꣢ त्वा श्व꣣स꣢था꣣दी꣡ष꣢माणा꣣ वि꣡श्वे꣢ दे꣣वा अ꣢जहु꣣र्ये꣡ सखा꣢꣯यः। म꣣रु꣡द्भि꣢रिन्द्र स꣣ख्यं꣡ ते꣢ अ꣣स्त्व꣢थे꣣मा꣢꣫ विश्वाः꣣ पृ꣡त꣢ना जयासि ।।",
     "iast": "vṛ³tra¹sya² tvā śva³sa²thā³dī¹ṣa²māṇā³ vi¹śve² de³vā a²jahu³rye¹ sakhā²ʳyaḥ| ma³ru¹dbhi²rindra sa³khya¹ṃ te² a³stva²the³mā²ᵘ viśvā³ḥ pṛ¹ta²nā jayāsi ||"

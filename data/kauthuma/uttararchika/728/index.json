@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "uttararchika",
+        "mantra": 728,
+        "prapathaka": 1,
+        "ardha": 2,
+        "local_number": 1
+    },
     "number": 728,
     "text": "आ꣡ तू न꣢꣯ इन्द्र क्षु꣣म꣡न्तं꣢ चि꣣त्रं꣢ ग्रा꣣भ꣡ꣳ सं गृ꣢꣯भाय। म꣣हाहस्ती꣡ दक्षि꣢꣯णेन ।।",
     "local_number": 1,

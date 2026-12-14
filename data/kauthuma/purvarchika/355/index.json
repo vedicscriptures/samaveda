@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "purvarchika",
+        "mantra": 355,
+        "subarchika": "chanda",
+        "prapathaka": 4,
+        "dashati": 7
+    },
     "number": 355,
     "text": "स꣢ पू꣣र्व्यो꣢ म꣣हो꣡नां꣢ वे꣣नः꣡ क्रतु꣢꣯भिरानजे। य꣢स्य꣣ द्वा꣢रा꣣ म꣡नुः꣢ पि꣣ता꣢ दे꣣वे꣢षु꣣ धि꣡य꣢ आन꣣जे꣢ ।।",
     "iast": "sa² pū³rvyo² ma³ho¹nā²ṃ ve³na¹ḥ kratu²ʳbhirānaje| ya²sya³ dvā²rā³ ma¹nu²ḥ pi³tā² de³ve²ṣu³ dhi¹ya² āna³je² ||"

@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "uttararchika",
+        "mantra": 777,
+        "prapathaka": 2,
+        "ardha": 1,
+        "local_number": 3
+    },
     "number": 777,
     "text": "तु꣢भ्ये꣣मा꣡ भुव꣢꣯ना कवे महि꣣म्ने꣡ सो꣢म तस्थिरे। तु꣡भ्यं꣢ धावन्ति धे꣣न꣡वः꣢ ।।",
     "local_number": 3,

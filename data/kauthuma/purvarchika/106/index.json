@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "purvarchika",
+        "mantra": 106,
+        "subarchika": "chanda",
+        "prapathaka": 2,
+        "dashati": 1
+    },
     "number": 106,
     "text": "श्रु꣣꣬ष्ट्य꣢꣯ग्ने꣣ नव꣢स्य मे स्तो꣡म꣢स्य वीर विश्पते। नि꣢ मा꣣यि꣢न꣣स्त꣡प꣢सा र꣣क्ष꣡सो꣢ दह ।।",
     "iast": "śru³ᵏṣṭya²ʳgne³ nava²sya me sto¹ma²sya vīra viśpate| ni² mā³yi²na³sta¹pa²sā ra³kṣa¹so² daha ||"

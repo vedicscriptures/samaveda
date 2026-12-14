@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "uttararchika",
+        "mantra": 843,
+        "prapathaka": 2,
+        "ardha": 2,
+        "local_number": 3
+    },
     "number": 843,
     "text": "पु꣣नानो꣢ दे꣣व꣡वी꣢तय꣣ इ꣡न्द्र꣢स्य याहि निष्कृ꣣त꣢म्। द्यु꣣तानो꣢ वा꣣जि꣡भि꣢र्हि꣣तः꣢ ।।",
     "local_number": 3,

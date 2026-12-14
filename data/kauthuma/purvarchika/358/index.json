@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "purvarchika",
+        "mantra": 358,
+        "subarchika": "chanda",
+        "prapathaka": 4,
+        "dashati": 7
+    },
     "number": 358,
     "text": "द꣣धिक्रा꣡व्णो꣢ अकारिषं जि꣣ष्णो꣡रश्व꣢꣯स्य वा꣣जि꣡नः꣢। सु꣣रभि꣢ नो꣣ मु꣡खा꣢ कर꣣त्प्र꣢ न꣣ आ꣡यू꣢ꣳषि तारिषत् ।।",
     "iast": "da³dhikrā¹vṇo² akāriṣaṃ ji³ṣṇo¹raśva²ʳsya vā³ji¹na²ḥ| su³rabhi² no³ mu¹khā² kara³tpra² na³ ā¹yū²m̐ṣi tāriṣat ||"

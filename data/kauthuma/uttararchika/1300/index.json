@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "uttararchika",
+        "mantra": 1300,
+        "prapathaka": 5,
+        "ardha": 2,
+        "local_number": 3
+    },
     "number": 1300,
     "text": "पा꣣वमानीः꣢ स्व꣣स्त्य꣡य꣢नीः सु꣣दु꣢घा꣣ हि꣡ घृ꣢त꣣श्चु꣡तः꣢। ऋ꣡षि꣢भिः꣣ स꣡भृ꣢तो꣣ र꣡सो꣢ ब्राह्म꣣णे꣢ष्व꣣मृ꣡त꣢ꣳ हि꣣त꣢म् ।।",
     "local_number": 3,

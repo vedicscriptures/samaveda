@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "uttararchika",
+        "mantra": 1303,
+        "prapathaka": 5,
+        "ardha": 2,
+        "local_number": 6
+    },
     "number": 1303,
     "text": "पा꣣वमानीः꣡ स्व꣣स्त्य꣡य꣢नी꣣स्ता꣡भि꣢र्गच्छति नान्द꣣न꣢म्। पु꣡ण्या꣢ꣳश्च भ꣣क्षा꣡न्भ꣢क्षयत्यमृत꣣त्वं꣡ च꣢ गच्छति ।।",
     "local_number": 6,

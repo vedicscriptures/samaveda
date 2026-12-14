@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "uttararchika",
+        "mantra": 987,
+        "prapathaka": 3,
+        "ardha": 2,
+        "local_number": 3
+    },
     "number": 987,
     "text": "पा꣣तं꣡ नो꣢ मित्रा पा꣣यु꣡भि꣢रु꣣त꣡ त्रा꣢येथाꣳसुत्रा꣣त्रा꣢ सा꣣ह्या꣢म꣣ द꣡स्यूं꣢ त꣣नू꣡भिः꣢ ।।",
     "local_number": 3,

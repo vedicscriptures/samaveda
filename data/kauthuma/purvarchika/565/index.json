@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "purvarchika",
+        "mantra": 565,
+        "subarchika": "chanda",
+        "prapathaka": 6,
+        "dashati": 7
+    },
     "number": 565,
     "text": "प꣣वि꣡त्रं꣢ ते꣣ वि꣡त꣢तं ब्रह्मणस्पते प्र꣣भु꣡र्गात्रा꣢꣯णि꣣ प꣡र्ये꣢षि वि꣣श्व꣡तः꣢। अ꣡त꣢प्ततनू꣣र्न꣢꣫ तदा꣣मो꣡ अ꣢श्नुते शृ꣣ता꣢स꣣ इ꣡द्वह꣢꣯न्तः꣣ सं꣡ तदा꣢꣯शत ।।",
     "iast": "pa³vi¹tra²ṃ te³ vi¹ta²taṃ brahmaṇaspate pra³bhu¹rgātrā²ʳṇi³ pa¹rye²ṣi vi³śva¹ta²ḥ| a¹ta²ptatanū³rna²ᵘ tadā³mo¹ a²śnute śṛ³tā²sa³ i¹dvaha²ʳnta³ḥ sa¹ṃ tadā²ʳśata ||"

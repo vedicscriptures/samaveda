@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "uttararchika",
+        "mantra": 948,
+        "prapathaka": 3,
+        "ardha": 1,
+        "local_number": 3
+    },
     "number": 948,
     "text": "अ꣣यं꣡ विश्वा꣢꣯ अ꣣भि꣢꣫ श्रियो꣣ऽग्नि꣢र्दे꣣वे꣡षु꣢ पत्यते। आ꣢꣫ वाजै꣣रु꣡प꣢ नो गमत् ।।",
     "local_number": 3,

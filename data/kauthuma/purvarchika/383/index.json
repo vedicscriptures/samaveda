@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "purvarchika",
+        "mantra": 383,
+        "subarchika": "chanda",
+        "prapathaka": 4,
+        "dashati": 10
+    },
     "number": 383,
     "text": "तं꣢ ते꣣ म꣡दं꣢ गृणीमसि꣣ वृ꣡ष꣢णं पृ꣣क्षु꣡ सा꣢स꣣हि꣢म्। उ꣣ लोककृत्नु꣡म꣢द्रिवो हरि꣣श्रि꣡य꣢म् ।।",
     "iast": "ta²ṃ te³ ma¹da²ṃ gṛṇīmasi³ vṛ¹ṣa²ṇaṃ pṛ³kṣu¹ sā²sa³hi²m| u³ lokakṛtnu¹ma²drivo hari³śri¹ya²m ||"

@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "purvarchika",
+        "mantra": 395,
+        "subarchika": "chanda",
+        "prapathaka": 5,
+        "dashati": 1
+    },
     "number": 395,
     "text": "तु꣣चे꣡ तुना꣢꣯य꣣ त꣢꣫त्सु नो꣣ द्रा꣡घी꣢ य꣣ आ꣡यु꣢र्जी꣣व꣡से꣢। आ꣡दि꣢त्यासः समहसः कृ꣣णो꣡त꣢न ।।",
     "iast": "tu³ce¹ tunā²ʳya³ ta²ᵘtsu no³ drā¹ghī² ya³ ā¹yu²rjī³va¹se²| ā¹di²tyāsaḥ samahasaḥ kṛ³ṇo¹ta²na ||"

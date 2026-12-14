@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "uttararchika",
+        "mantra": 1662,
+        "prapathaka": 8,
+        "ardha": 2,
+        "local_number": 3
+    },
     "number": 1662,
     "text": "अ꣡रं꣢ त इन्द्र कु꣣क्ष꣢ये꣣ सो꣡मो꣢ भवतु वृत्रहन्। अ꣢रं꣣ धा꣡म꣢भ्य꣣ इ꣡न्द꣢वः ।।",
     "local_number": 3,

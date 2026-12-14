@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "purvarchika",
+        "mantra": 401,
+        "subarchika": "chanda",
+        "prapathaka": 5,
+        "dashati": 2
+    },
     "number": 401,
     "text": "आ꣡ ग꣢न्ता꣣ मा꣡ रि꣢षण्यत꣣ प्र꣡स्था꣢वानो꣣ मा꣡प꣢ स्थात समन्यवः। दृ꣣ढा꣡ चि꣢द्यमयिष्णवः ।।",
     "iast": "ā¹ ga²ntā³ mā¹ ri²ṣaṇyata³ pra¹sthā²vāno³ mā¹pa² sthāta samanyavaḥ| dṛ³ḍhā¹ ci²dyamayiṣṇavaḥ ||"

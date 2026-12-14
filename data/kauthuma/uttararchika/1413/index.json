@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "uttararchika",
+        "mantra": 1413,
+        "prapathaka": 6,
+        "ardha": 2,
+        "local_number": 1
+    },
     "number": 1413,
     "text": "य꣡जि꣢ष्ठं त्वा ववृमहे दे꣣वं꣡ दे꣢व꣣त्रा꣡ होता꣢꣯र꣣म꣡म꣢र्त्यम्। अ꣣स्य꣢ य꣣ज्ञ꣡स्य꣢ सु꣣क्र꣡तु꣢म् ।।",
     "local_number": 1,

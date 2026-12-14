@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "uttararchika",
+        "mantra": 838,
+        "prapathaka": 2,
+        "ardha": 2,
+        "local_number": 3
+    },
     "number": 838,
     "text": "अ꣡त꣢स्त्वा र꣣यि꣢र꣣꣬भ्य꣢꣯य꣣द्रा꣡जा꣢नꣳ सुक्रतो दि꣣वः꣢। सु꣣पर्णो꣡ अ꣢व्य꣣थी꣡ भ꣢रत् ।।",
     "local_number": 3,

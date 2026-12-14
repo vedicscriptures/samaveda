@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "purvarchika",
+        "mantra": 181,
+        "subarchika": "chanda",
+        "prapathaka": 2,
+        "dashati": 9
+    },
     "number": 181,
     "text": "आ꣡ तू न꣢꣯ इन्द्र वृत्रहन्न꣣स्मा꣢क꣣म꣢र्ध꣣मा꣡ ग꣢हि। म꣣हा꣢न्म꣣ही꣡भि꣢रू꣣ति꣡भिः꣢ ।।",
     "iast": "ā¹ tū na²ʳ indra vṛtrahanna³smā²ka³ma²rdha³mā¹ ga²hi| ma³hā²nma³hī¹bhi²rū³ti¹bhi²ḥ ||"

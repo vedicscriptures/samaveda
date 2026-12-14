@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "uttararchika",
+        "mantra": 1396,
+        "prapathaka": 6,
+        "ardha": 2,
+        "local_number": 1
+    },
     "number": 1396,
     "text": "अ꣣ग्नि꣢र्वृ꣣त्रा꣡णि꣢ जङ्घनद्द्रविण꣣स्यु꣡र्वि꣢प꣣न्य꣡या꣢। स꣡मि꣢द्धः शु꣣क्र꣡ आहु꣢꣯तः ।।",
     "local_number": 1,

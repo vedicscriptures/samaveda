@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "uttararchika",
+        "mantra": 1537,
+        "prapathaka": 7,
+        "ardha": 2,
+        "local_number": 3
+    },
     "number": 1537,
     "text": "य꣡जा꣢ नो मि꣣त्रा꣡वरु꣢꣯णा य꣡जा꣢ दे꣣वा꣢ꣳ ऋ꣣तं꣢ बृ꣣ह꣢त्। अ꣢ग्ने꣣ य꣢क्षि꣣ स्वं꣡ दम꣢꣯म् ।।",
     "local_number": 3,

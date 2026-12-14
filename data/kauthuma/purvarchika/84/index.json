@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "purvarchika",
+        "mantra": 84,
+        "subarchika": "chanda",
+        "prapathaka": 1,
+        "dashati": 9
+    },
     "number": 84,
     "text": "त्व꣡ꣳ हि क्षैत꣢꣯व꣣द्य꣡शोऽग्ने꣢꣯ मि꣣त्रो꣡ न पत्य꣢꣯से । त्वं꣡ वि꣢चर्षणे꣣ श्र꣢वो꣣ व꣡सो꣢ पु꣣ष्टिं꣡ न पु꣢꣯ष्यसि ।।",
     "iast": "tva¹m̐ hi kṣaita²ʳva³dya¹śo'gne²ʳ mi³tro¹ na patya²ʳse | tva¹ṃ vi²carṣaṇe³ śra²vo³ va¹so² pu³ṣṭi¹ṃ na pu²ʳṣyasi ||"

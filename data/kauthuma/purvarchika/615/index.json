@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "purvarchika",
+        "mantra": 615,
+        "subarchika": "aranyaka",
+        "dashati": 4
+    },
     "number": 615,
     "text": "भ्रा꣡ज꣢न्त्यग्ने समिधान दीदिवो जि꣣ह्वा꣡ च꣢रत्य꣣न्त꣢रा꣣स꣡नि꣢। स꣡ त्वं नो꣢꣯ अग्ने꣣ प꣡य꣢सा वसु꣣वि꣢द्र꣣यिं꣡ वर्चो꣢꣯ दृ꣣शे꣡ऽदाः꣢ ।।",
     "iast": "bhrā¹ja²ntyagne samidhāna dīdivo ji³hvā¹ ca²ratya³nta²rā³sa¹ni²| sa¹ tvaṃ no²ʳ agne³ pa¹ya²sā vasu³vi²dra³yi¹ṃ varco²ʳ dṛ³śe¹'dā²ḥ ||"

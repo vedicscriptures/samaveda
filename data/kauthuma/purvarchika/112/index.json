@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "purvarchika",
+        "mantra": 112,
+        "subarchika": "chanda",
+        "prapathaka": 2,
+        "dashati": 2
+    },
     "number": 112,
     "text": "य꣡जि꣢ष्ठं त्वा ववृमहे दे꣣वं꣡ दे꣢व꣣त्रा꣡ होता꣢꣯र꣣म꣡म꣢र्त्यम्। अ꣣स्य꣢ य꣣ज्ञ꣡स्य꣢ सु꣣क्र꣡तु꣢म् ।।",
     "iast": "ya¹ji²ṣṭhaṃ tvā vavṛmahe de³va¹ṃ de²va³trā¹ hotā²ʳra³ma¹ma²rtyam| a³sya² ya³jña¹sya² su³kra¹tu²m ||"

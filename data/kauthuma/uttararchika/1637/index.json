@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "uttararchika",
+        "mantra": 1637,
+        "prapathaka": 8,
+        "ardha": 1,
+        "local_number": 1
+    },
     "number": 1637,
     "text": "त्व꣡मि꣢न्द्र꣣ प्र꣡तू꣢र्तिष्व꣣भि꣡ विश्वा꣢꣯ असि꣣ स्पृ꣡धः꣢। अ꣣शस्तिहा꣡ ज꣢नि꣣ता꣡ वृ꣢त्र꣣तू꣡र꣢सि꣣ त्वं꣡ तू꣢र्य तरुष्य꣣तः꣢ ।।",
     "local_number": 1,

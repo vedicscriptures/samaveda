@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "purvarchika",
+        "mantra": 66,
+        "subarchika": "chanda",
+        "prapathaka": 1,
+        "dashati": 7
+    },
     "number": 66,
     "text": "इ꣣म꣢꣫ꣳ स्तो꣣म꣡मर्ह꣢ते जा꣣त꣡वे꣢दसे꣣ र꣡थ꣢मिव꣣ सं꣡ म꣢हेमा मनी꣣ष꣡या꣢। भ꣣द्रा꣢꣫ हि नः꣣ प्र꣡म꣢तिरस्य स꣣ꣳस꣡द्यग्ने꣢꣯ स꣣ख्ये꣡ मा रि꣢꣯षामा व꣣यं꣡ तव꣢꣯ ।।",
     "iast": "i³ma²ᵘm̐ sto³ma¹marha²te jā³ta¹ve²dase³ ra¹tha²miva³ sa¹ṃ ma²hemā manī³ṣa¹yā²| bha³drā²ᵘ hi na³ḥ pra¹ma²tirasya sa³m̐sa¹dyagne²ʳ sa³khye¹ mā ri²ʳṣāmā va³ya¹ṃ tava²ʳ ||"

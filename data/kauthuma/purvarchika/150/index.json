@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "purvarchika",
+        "mantra": 150,
+        "subarchika": "chanda",
+        "prapathaka": 2,
+        "dashati": 6
+    },
     "number": 150,
     "text": "उ꣡प꣢ नो꣣ ह꣡रि꣢भिः सु꣣तं꣢ या꣣हि꣡ म꣢दानां पते। उ꣡प꣢ नो꣣ ह꣡रि꣢भिः सु꣣त꣢म् ।।",
     "iast": "u¹pa² no³ ha¹ri²bhiḥ su³ta²ṃ yā³hi¹ ma²dānāṃ pate| u¹pa² no³ ha¹ri²bhiḥ su³ta²m ||"

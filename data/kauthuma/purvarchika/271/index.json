@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "purvarchika",
+        "mantra": 271,
+        "subarchika": "chanda",
+        "prapathaka": 3,
+        "dashati": 8
+    },
     "number": 271,
     "text": "क्वे꣢꣯यथ꣣ क्वे꣡द꣢सि पुरु꣣त्रा꣢ चि꣣द्धि꣢ ते꣣ मइनः꣢। अ꣡ल꣢र्षि युध्म खजकृत्पुरन्दर꣣ प्र꣡ गा꣢य꣣त्रा꣡ अ꣢गासिषु ।।",
     "iast": "kve²ʳyatha³ kve¹da²si puru³trā² ci³ddhi² te³ maina²ḥ| a¹la²rṣi yudhma khajakṛtpurandara³ pra¹ gā²ya³trā¹ a²gāsiṣu ||"

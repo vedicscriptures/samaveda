@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "uttararchika",
+        "mantra": 1462,
+        "prapathaka": 6,
+        "ardha": 3,
+        "local_number": 1
+    },
     "number": 1462,
     "text": "त꣡त्स꣢वि꣣तु꣡र्वरे꣢꣯ण्यं꣣ भ꣡र्गो꣢ दे꣣व꣡स्य꣢ धीमहि। धि꣢यो꣣ यो꣡ नः꣢ प्रचो꣣द꣡या꣢त् ।।",
     "local_number": 1,

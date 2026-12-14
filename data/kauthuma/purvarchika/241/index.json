@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "purvarchika",
+        "mantra": 241,
+        "subarchika": "chanda",
+        "prapathaka": 3,
+        "dashati": 5
+    },
     "number": 241,
     "text": "न꣡ हि व꣢꣯श्चर꣣मं꣢ च꣣ न꣡ वसि꣢꣯ष्ठः प꣣रिम꣡ꣳसते। अ꣣स्मा꣡क꣢म꣣द्य꣢ म꣣रु꣡तः꣢ सु꣣ते꣢꣫ सचा꣣ वि꣡श्वे꣢ पिबन्तु का꣣मि꣡नआः ।।",
     "iast": "na¹ hi va²ʳścara³ma²ṃ ca³ na¹ vasi²ʳṣṭhaḥ pa³rima¹m̐sate| a³smā¹ka²ma³dya² ma³ru¹ta²ḥ su³te²ᵘ sacā³ vi¹śve² pibantu kā³mi¹naāḥ ||"

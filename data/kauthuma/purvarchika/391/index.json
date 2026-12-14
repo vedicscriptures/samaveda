@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "purvarchika",
+        "mantra": 391,
+        "subarchika": "chanda",
+        "prapathaka": 5,
+        "dashati": 1
+    },
     "number": 391,
     "text": "गृ꣣णे꣡ तदि꣢꣯न्द्र ते꣣ श꣡व꣢ उप꣣मां꣢ दे꣣व꣡ता꣢तये। य꣡द्धꣳसि꣢꣯ वृ꣣त्र꣡मोज꣢꣯सा शचीपते ।।",
     "iast": "gṛ³ṇe¹ tadi²ʳndra te³ śa¹va² upa³mā²ṃ de³va¹tā²taye| ya¹ddham̐si²ʳ vṛ³tra¹moja²ʳsā śacīpate ||"

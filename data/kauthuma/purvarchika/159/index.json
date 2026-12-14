@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "purvarchika",
+        "mantra": 159,
+        "subarchika": "chanda",
+        "prapathaka": 2,
+        "dashati": 7
+    },
     "number": 159,
     "text": "अ꣣यं꣡ त꣢ इन्द्र꣣ सो꣢मो꣣ नि꣡पू꣢तो꣣ अ꣡धि꣢ ब꣣र्हि꣡षि꣢। ए꣡ही꣢म꣣स्य꣢꣫ द्रवा꣣ पि꣡ब꣢ ।।",
     "iast": "a³ya¹ṃ ta² indra³ so²mo³ ni¹pū²to³ a¹dhi² ba³rhi¹ṣi²| e¹hī²ma³sya²ᵘ dravā³ pi¹ba² ||"

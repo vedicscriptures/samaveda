@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "purvarchika",
+        "mantra": 586,
+        "subarchika": "aranyaka",
+        "dashati": 1
+    },
     "number": 586,
     "text": "इ꣢न्द्र꣣ ज्ये꣡ष्ठं꣢ न꣣ आ꣡ भ꣢र꣣ ओ꣡जि꣢ष्ठं꣣ पु꣡पु꣢रि꣣ श्र꣡वः꣢। य꣡द्दिधृ꣢꣯क्षेम वज्रहस्त꣣ रो꣡द꣢सी꣣ उ꣡ सु꣢꣯शिप्र पप्राः ।।",
     "iast": "i²ndra³ jye¹ṣṭha²ṃ na³ ā¹ bha²ra³ o¹ji²ṣṭha³ṃ pu¹pu²ri³ śra¹va²ḥ| ya¹ddidhṛ²ʳkṣema vajrahasta³ ro¹da²sī³ u¹ su²ʳśipra paprāḥ ||"

@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "uttararchika",
+        "mantra": 772,
+        "prapathaka": 1,
+        "ardha": 2,
+        "local_number": 1
+    },
     "number": 772,
     "text": "अ꣣या꣡ प꣢वस्व देव꣣यु꣡ रेभ꣢꣯न्प꣣वि꣢त्रं꣣ प꣡र्ये꣢षि वि꣣श्व꣡तः꣢। म꣢धो꣣र्धा꣡रा꣢ असृक्षत ।।",
     "local_number": 1,

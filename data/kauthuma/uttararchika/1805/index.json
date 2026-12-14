@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "uttararchika",
+        "mantra": 1805,
+        "prapathaka": 9,
+        "ardha": 1,
+        "local_number": 2
+    },
     "number": 1805,
     "text": "उ꣣क्थं꣢ च꣣ न꣢ श꣣स्य꣡मा꣢नं꣣ ना꣡गो꣢ र꣣यि꣡रा चि꣢꣯केत। न꣡ गा꣢य꣣त्रं꣢ गी꣣य꣡मा꣢नम् ।।",
     "local_number": 2,

@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "uttararchika",
+        "mantra": 1667,
+        "prapathaka": 8,
+        "ardha": 2,
+        "local_number": 2
+    },
     "number": 1667,
     "text": "न꣢ घा꣣ व꣢सु꣣र्नि꣡ य꣢मते दा꣣नं꣡ वाज꣢꣯स्य꣣ गो꣡म꣢तः। य꣢त्सी꣣मु꣢प꣣श्र꣢व꣣द्गि꣡रः꣢ ।।",
     "local_number": 2,

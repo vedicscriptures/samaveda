@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "purvarchika",
+        "mantra": 396,
+        "subarchika": "chanda",
+        "prapathaka": 5,
+        "dashati": 1
+    },
     "number": 396,
     "text": "वे꣢त्था꣣ हि꣡ निर्ऋ꣢꣯तीनां꣣ व꣡ज्र꣢हस्त परि꣣वृ꣡ज꣢म्। अ꣡ह꣢रहः शु꣢न्ध्युः꣡ प꣢रि꣣प꣡दा꣢मिव ।।",
     "iast": "ve²tthā³ hi¹ nirṛ²ʳtīnā³ṃ va¹jra²hasta pari³vṛ¹ja²m| a¹ha²rahaḥ śu²ndhyu¹ḥ pa²ri³pa¹dā²miva ||"

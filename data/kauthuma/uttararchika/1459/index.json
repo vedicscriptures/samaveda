@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "uttararchika",
+        "mantra": 1459,
+        "prapathaka": 6,
+        "ardha": 3,
+        "local_number": 2
+    },
     "number": 1459,
     "text": "प्र꣣भङ्गी꣡ शूरो꣢꣯ म꣣घ꣡वा꣢ तु꣣वी꣡म꣢घः꣣ स꣡म्मि꣢श्लो वी꣣कया꣢꣯य꣣ क꣢म्। उ꣣भा꣡ ते꣢ बा꣣हू꣡ वृष꣢꣯णा शतक्रतो꣣ नि꣡ या वज्रं꣢꣯ मिमि꣣क्ष꣡तुः꣢ ।।",
     "local_number": 2,

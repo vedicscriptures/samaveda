@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "purvarchika",
+        "mantra": 280,
+        "subarchika": "chanda",
+        "prapathaka": 3,
+        "dashati": 9
+    },
     "number": 280,
     "text": "क꣡स्तमि꣢꣯न्द्र त्वा वस꣣वा꣡ मर्त्यो꣢꣯ दधर्षति। श्र꣣द्धा꣡ हि ते꣢꣯ मघव꣣न्पा꣡र्ये꣢ दि꣣वि꣢ वा꣣जी꣡ वाज꣢꣯ꣳ सिषासति ।।",
     "iast": "ka¹stami²ʳndra tvā vasa³vā¹ martyo²ʳ dadharṣati| śra³ddhā¹ hi te²ʳ maghava³npā¹rye² di³vi² vā³jī¹ vāja²ʳm̐ siṣāsati ||"

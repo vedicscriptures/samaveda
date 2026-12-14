@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "uttararchika",
+        "mantra": 958,
+        "prapathaka": 3,
+        "ardha": 2,
+        "local_number": 1
+    },
     "number": 958,
     "text": "प꣡व꣢मानस्य विश्ववि꣣त्प्र꣢ ते꣣ स꣡र्गा꣢ असृक्षत। सू꣡र्य꣢स्येव꣣ न꣢ र꣣श्म꣡यः꣢ ।।",
     "local_number": 1,

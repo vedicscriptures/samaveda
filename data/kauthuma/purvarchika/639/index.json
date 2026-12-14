@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "purvarchika",
+        "mantra": 639,
+        "subarchika": "aranyaka",
+        "dashati": 5
+    },
     "number": 639,
     "text": "अ꣡यु꣢क्त स꣣प्त꣢ शु꣣न्ध्यु꣢वः꣣ सू꣢रो꣣ र꣡थ꣢स्य न꣣꣬प्त्र्यः꣢꣯। ता꣡भि꣢र्याति꣣ स्व꣡यु꣢क्तिभिः ।।",
     "iast": "a¹yu²kta sa³pta² śu³ndhyu²va³ḥ sū²ro³ ra¹tha²sya na³ᵏptrya²ḥʳ| tā¹bhi²ryāti³ sva¹yu²ktibhiḥ ||"

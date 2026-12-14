@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "uttararchika",
+        "mantra": 1871,
+        "prapathaka": 9,
+        "ardha": 3,
+        "local_number": 2
+    },
     "number": 1871,
     "text": "अ꣣न्धा꣡ अ꣢मित्रा भवताशीर्षा꣣णो꣡ऽह꣢य इव। ते꣡षां꣢ वो अ꣣ग्नि꣡नु꣢न्नाना꣣मि꣡न्द्रो꣢ हन्तु꣣ व꣡रं꣢वरम् ।।",
     "local_number": 2,

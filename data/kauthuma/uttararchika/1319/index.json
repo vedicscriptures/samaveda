@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "uttararchika",
+        "mantra": 1319,
+        "prapathaka": 5,
+        "ardha": 2,
+        "local_number": 1
+    },
     "number": 1319,
     "text": "श्रा꣡य꣢न्त इव꣣ सू꣢र्यं꣣ वि꣡श्वेदिन्द्र꣢꣯स्य भक्षत। व꣡सू꣢नि जा꣣तो꣡ जनि꣢꣯मा꣣न्यो꣡ज꣢सा꣣ प्र꣡ति꣢ भा꣣गं꣡ न दी꣢꣯धिमः ।।",
     "local_number": 1,

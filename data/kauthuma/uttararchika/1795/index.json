@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "uttararchika",
+        "mantra": 1795,
+        "prapathaka": 9,
+        "ardha": 1,
+        "local_number": 3
+    },
     "number": 1795,
     "text": "इ꣢न्द्रं꣣ वा꣢णी꣣र꣡नु꣢त्तमन्युमे꣣व꣢ स꣣त्रा꣡ राजा꣢꣯नं दधिरे꣣ स꣡ह꣢ध्यै। ह꣡र्य꣢श्वाय बर्हया꣣ स꣢मा꣣पी꣢न् ।।",
     "local_number": 3,

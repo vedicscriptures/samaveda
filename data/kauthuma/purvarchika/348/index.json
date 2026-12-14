@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "purvarchika",
+        "mantra": 348,
+        "subarchika": "chanda",
+        "prapathaka": 4,
+        "dashati": 6
+    },
     "number": 348,
     "text": "ए꣡न्द्र꣢ याहि꣣ ह꣡रि꣢भि꣣रु꣢प꣣ क꣡ण्व꣢स्य सुष्टु꣣ति꣢म्। दि꣣वो꣢ अ꣣मु꣢ष्य꣣ शा꣡स꣢तो꣣ दि꣡वं꣢ य꣣य꣡ दि꣢वावसो ।।",
     "iast": "e¹ndra² yāhi³ ha¹ri²bhi³ru²pa³ ka¹ṇva²sya suṣṭu³ti²m| di³vo² a³mu²ṣya³ śā¹sa²to³ di¹va²ṃ ya³ya¹ di²vāvaso ||"

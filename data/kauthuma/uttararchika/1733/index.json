@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "uttararchika",
+        "mantra": 1733,
+        "prapathaka": 8,
+        "ardha": 3,
+        "local_number": 3
+    },
     "number": 1733,
     "text": "यु꣣ङ्क्ष्वा꣡ हि वा꣢꣯जिनीव꣣त्य꣡श्वा꣢ꣳ अ꣣द्या꣢रु꣣णा꣡ꣳ उ꣢षः। अ꣡था꣢ नो꣣ वि꣢श्वा꣣ सौ꣡भ꣢गा꣣न्या꣡ व꣢ह ।।",
     "local_number": 3,

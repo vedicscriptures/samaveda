@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "uttararchika",
+        "mantra": 1802,
+        "prapathaka": 9,
+        "ardha": 1,
+        "local_number": 2
+    },
     "number": 1802,
     "text": "त्व꣢꣫ꣳ सिन्धू꣣ꣳर꣡वा꣢सृजोऽध꣣रा꣢चो꣣ अ꣢ह꣣न्न꣡हि꣢म्। अ꣣श꣡त्रु꣢रिन्द्र जज्ञिषे꣣ वि꣡श्वं꣢ पुष्यसि꣣ वा꣡र्य꣢म्।\nतं꣢ त्वा꣣ प꣡रि꣢ ष्वजामहे꣣ न꣡भ꣢न्तामन्य꣣के꣡षां꣢ ज्या꣣का꣢꣫ अधि꣣ ध꣡न्व꣢सु ।।",
     "local_number": 2,

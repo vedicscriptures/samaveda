@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "uttararchika",
+        "mantra": 1705,
+        "prapathaka": 8,
+        "ardha": 2,
+        "local_number": 1
+    },
     "number": 1705,
     "text": "उ꣡प꣢ त्वा र꣣ण्व꣡स꣢न्दृशं꣣ प्र꣡य꣢स्वन्तः सहस्कृत। अ꣡ग्ने꣢ ससृ꣣ज्म꣢हे꣣ गि꣡रः꣢ ।।",
     "local_number": 1,

@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "purvarchika",
+        "mantra": 406,
+        "subarchika": "chanda",
+        "prapathaka": 5,
+        "dashati": 2
+    },
     "number": 406,
     "text": "अ꣢धा꣣꣬ ही꣢꣯न्द्र गिर्वण꣣ उ꣡प꣢ त्वा꣣ का꣡म꣢ ई꣣म꣡हे꣢ ससृ꣣ग्म꣡हे꣢। उ꣣दे꣢व꣣ ग्म꣡न्त꣢ उ꣣द꣡भिः꣢ ।।",
     "iast": "a²dhā³ᵏ hī²ʳndra girvaṇa³ u¹pa² tvā³ kā¹ma² ī³ma¹he² sasṛ³gma¹he²| u³de²va³ gma¹nta² u³da¹bhi²ḥ ||"

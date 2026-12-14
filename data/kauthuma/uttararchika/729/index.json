@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "uttararchika",
+        "mantra": 729,
+        "prapathaka": 1,
+        "ardha": 2,
+        "local_number": 2
+    },
     "number": 729,
     "text": "वि꣣द्मा꣡ हि त्वा꣢꣯ तुविकू꣣र्मिं꣢ तु꣣वि꣡दे꣢ष्णं तु꣣वी꣡म꣢घम्। तु꣣विमात्र꣡मवो꣢꣯भिः ।।",
     "local_number": 2,

@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "uttararchika",
+        "mantra": 1024,
+        "prapathaka": 3,
+        "ardha": 2,
+        "local_number": 3
+    },
     "number": 1024,
     "text": "ओ꣡भे सु꣢꣯श्चन्द्र विश्पते꣣ द꣡र्वी꣢ श्रीणीष आ꣣स꣡नि꣢। उ꣣तो꣢ न꣣ उ꣡त्पु꣢पूर्या उ꣣क्थे꣡षु꣢ शवसस्पत꣣ इ꣡ष꣢ꣳ स्तो꣣तृ꣢भ्य꣣ आ꣡ भ꣢र ।।",
     "local_number": 3,

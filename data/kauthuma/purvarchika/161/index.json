@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "purvarchika",
+        "mantra": 161,
+        "subarchika": "chanda",
+        "prapathaka": 2,
+        "dashati": 7
+    },
     "number": 161,
     "text": "अ꣣भि꣡ त्वा꣢ वृषभा सु꣣ते꣢ सु꣣त꣡ꣳ सृ꣢जामि पी꣣त꣡ये꣢। तृ꣣म्पा꣡ व्य꣢श्नुही꣣ म꣡द꣢म् ।।",
     "iast": "a³bhi¹ tvā² vṛṣabhā su³te² su³ta¹m̐ sṛ²jāmi pī³ta¹ye²| tṛ³mpā¹ vya²śnuhī³ ma¹da²m ||"

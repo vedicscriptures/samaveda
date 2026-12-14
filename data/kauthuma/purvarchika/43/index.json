@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "purvarchika",
+        "mantra": 43,
+        "subarchika": "chanda",
+        "prapathaka": 1,
+        "dashati": 4
+    },
     "number": 43,
     "text": "आ꣡ नो꣢ अग्ने वयो꣣वृ꣡ध꣢ꣳ र꣣यिं꣡ पा꣢वक꣣ श꣡ꣳस्य꣢म्। रा꣡स्वा꣢ च न उपमाते पु꣣रु꣢स्पृह꣣ꣳ सु꣡नी꣢ती꣣ सु꣡य꣢शस्तरम् ।।",
     "iast": "ā¹ no² agne vayo³vṛ¹dha²m̐ ra³yi¹ṃ pā²vaka³ śa¹m̐sya²m| rā¹svā² ca na upamāte pu³ru²spṛha³m̐ su¹nī²tī³ su¹ya²śastaram ||"

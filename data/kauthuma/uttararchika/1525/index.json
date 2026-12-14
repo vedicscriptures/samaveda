@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "uttararchika",
+        "mantra": 1525,
+        "prapathaka": 7,
+        "ardha": 1,
+        "local_number": 2
+    },
     "number": 1525,
     "text": "आ꣡ नो꣢ अग्ने र꣣यिं꣡ भ꣢र सत्रा꣣सा꣢हं꣣ व꣡रे꣢ण्यम्। वि꣡श्वा꣢सु पृ꣣त्सु꣢ दु꣣ष्ट꣡र꣢म् ।।",
     "local_number": 2,

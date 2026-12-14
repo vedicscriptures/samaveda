@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "uttararchika",
+        "mantra": 1093,
+        "prapathaka": 4,
+        "ardha": 1,
+        "local_number": 1
+    },
     "number": 1093,
     "text": "प꣡रि꣢ स्वा꣣नो꣡ गि꣢रि꣣ष्ठाः꣢ प꣣वि꣢त्रे꣣ सो꣡मो꣢ अक्षरत्। म꣡दे꣢षु सर्व꣣धा꣡ अ꣢सि ।।",
     "local_number": 1,

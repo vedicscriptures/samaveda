@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "uttararchika",
+        "mantra": 1735,
+        "prapathaka": 8,
+        "ardha": 3,
+        "local_number": 2
+    },
     "number": 1735,
     "text": "ए꣢꣫ह दे꣣वा꣡ म꣢यो꣣भु꣡वा꣢ द꣣स्रा꣡ हिर꣢꣯ण्यवर्त्तनी। उ꣣षर्बु꣡धो꣢ वहन्तु꣣ सो꣡म꣢पीतये ।।",
     "local_number": 2,

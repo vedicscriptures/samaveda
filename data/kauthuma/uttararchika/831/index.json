@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "uttararchika",
+        "mantra": 831,
+        "prapathaka": 2,
+        "ardha": 2,
+        "local_number": 2
+    },
     "number": 831,
     "text": "वि꣣घ्न꣡न्तो꣢ दुरि꣣ता꣢ पु꣣रु꣢ सु꣣गा꣣ तो꣣का꣡य꣢ वा꣣जि꣡नः꣢। त्म꣡ना꣢ कृ꣣ण्व꣢न्तो꣣ अ꣡र्व꣢तः ।।",
     "local_number": 2,

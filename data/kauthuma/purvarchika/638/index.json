@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "purvarchika",
+        "mantra": 638,
+        "subarchika": "aranyaka",
+        "dashati": 5
+    },
     "number": 638,
     "text": "उ꣡द्द्यामे꣢꣯षि꣣ र꣡जः꣢ पृ꣣थ्व꣢हा꣣ मि꣡मा꣢नो अ꣣क्तु꣡भिः꣢। प꣢श्य꣣ञ्ज꣡न्मा꣢नि सूर्य ।।",
     "iast": "u¹ddyāme²ʳṣi³ ra¹ja²ḥ pṛ³thva²hā³ mi¹mā²no a³ktu¹bhi²ḥ| pa²śya³ñja¹nmā²ni sūrya ||"

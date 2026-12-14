@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "purvarchika",
+        "mantra": 258,
+        "subarchika": "chanda",
+        "prapathaka": 3,
+        "dashati": 7
+    },
     "number": 258,
     "text": "बृ꣣ह꣡दिन्द्रा꣢꣯य गायत꣣ म꣡रु꣢तो वृत्र꣣ह꣡न्त꣢मम्। ये꣢न꣣ ज्यो꣢ति꣣र꣡ज꣢नयन्नृता꣣वृ꣡धो꣢ दे꣣वं꣢ दे꣣वा꣢य꣣ जा꣡गृ꣢वि ।।",
     "iast": "bṛ³ha¹dindrā²ʳya gāyata³ ma¹ru²to vṛtra³ha¹nta²mam| ye²na³ jyo²ti³ra¹ja²nayannṛtā³vṛ¹dho² de³va²ṃ de³vā²ya³ jā¹gṛ²vi ||"

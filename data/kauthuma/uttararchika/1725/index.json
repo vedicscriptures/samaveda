@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "uttararchika",
+        "mantra": 1725,
+        "prapathaka": 8,
+        "ardha": 3,
+        "local_number": 1
+    },
     "number": 1725,
     "text": "प्र꣢ति꣣ ष्या꣢ सू꣣न꣢री꣣ ज꣡नी꣢ व्यु꣣च्छ꣢न्ती꣣ प꣢रि꣣ स्व꣡सुः꣢। दि꣣वो꣡ अ꣢दर्शि दुहि꣣ता꣢ ।।",
     "local_number": 1,

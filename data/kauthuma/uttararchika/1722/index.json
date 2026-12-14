@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "uttararchika",
+        "mantra": 1722,
+        "prapathaka": 8,
+        "ardha": 3,
+        "local_number": 2
+    },
     "number": 1722,
     "text": "म꣡न्द꣢न्तु त्वा मघवन्नि꣣न्द्रे꣡न्द꣢वो राधो꣣दे꣡या꣢य सुन्व꣣ते꣢। आ꣣मु꣢ष्या꣣ सो꣡म꣢मपिबश्च꣣मू꣢ सु꣣तं꣢꣫ ज्येष्ठं꣣ त꣡द्द꣢धिषे꣣ स꣡हः꣢ ।।",
     "local_number": 2,

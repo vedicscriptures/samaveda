@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "purvarchika",
+        "mantra": 419,
+        "subarchika": "chanda",
+        "prapathaka": 5,
+        "dashati": 4
+    },
     "number": 419,
     "text": "आ ते꣢ अग्न इधीमहि द्यु꣣मन्तं꣢ देवा꣣जर꣢म् । यु꣢द्ध꣣ स्या꣢ ते꣣पनी꣢यसी स꣣मि꣢द्दी꣣दय꣢ति꣣ द्यवी꣢꣯षꣳ स्तो꣣तृ꣢भ्य꣣꣬ आ भ꣢र ।।",
     "iast": "ā te² agna idhīmahi dyu³manta²ṃ devā³jara²m | yu²ddha³ syā² te³panī²yasī sa³mi²ddī³daya²ti³ dyavī²ʳṣam̐ sto³tṛ²bhya³ᵏ ā bha²ra ||"

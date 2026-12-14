@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "purvarchika",
+        "mantra": 90,
+        "subarchika": "chanda",
+        "prapathaka": 1,
+        "dashati": 9
+    },
     "number": 90,
     "text": "जा꣣तः꣡ परे꣢꣯ण꣣ ध꣡र्म꣢णा꣣ य꣢त्स꣣वृ꣡द्धिः꣢ स꣣हा꣡भु꣢वः । पि꣣ता꣢꣫ यत्क꣣श्य꣡प꣢स्या꣣ग्निः꣢ श्र꣣द्धा꣢ मा꣣ता꣡ मनुः꣢꣯ क꣣विः꣢ ।।",
     "iast": "jā³ta¹ḥ pare²ʳṇa³ dha¹rma²ṇā³ ya²tsa³vṛ¹ddhi²ḥ sa³hā¹bhu²vaḥ | pi³tā²ᵘ yatka³śya¹pa²syā³gni²ḥ śra³ddhā² mā³tā¹ manu²ḥʳ ka³vi²ḥ ||"

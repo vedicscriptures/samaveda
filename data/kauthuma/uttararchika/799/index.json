@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "uttararchika",
+        "mantra": 799,
+        "prapathaka": 2,
+        "ardha": 1,
+        "local_number": 4
+    },
     "number": 799,
     "text": "इ꣡न्द्रो꣢ दी꣣र्घा꣢य꣣ च꣡क्ष꣢स꣣ आ꣡ सूर्य꣢꣯ꣳरोहयद्दि꣣वि꣢। वि꣢꣫ गोभि꣣र꣡द्रि꣢मैरयत् ।।",
     "local_number": 4,

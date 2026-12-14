@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "uttararchika",
+        "mantra": 1025,
+        "prapathaka": 3,
+        "ardha": 2,
+        "local_number": 1
+    },
     "number": 1025,
     "text": "इ꣡न्द्रा꣢य꣣ सा꣡म꣢ गायत꣣ वि꣡प्रा꣢य बृह꣣ते꣢ बृ꣣ह꣢त्। ब्र꣣ह्मकृ꣡ते꣢ विप꣣श्चि꣡ते꣢ पन꣣स्य꣡वे꣢ ।।",
     "local_number": 1,

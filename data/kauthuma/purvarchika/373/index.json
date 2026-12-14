@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "purvarchika",
+        "mantra": 373,
+        "subarchika": "chanda",
+        "prapathaka": 4,
+        "dashati": 9
+    },
     "number": 373,
     "text": "इ꣣मे꣡ त꣢ इन्द्र꣣ ते꣢ व꣣यं꣡ पु꣢रुष्टुत꣣ ये꣢ त्वा꣣र꣢भ्य꣣ च꣡रा꣢मसि प्रभूवसो। न꣢꣫ हि त्वद꣣न्यो꣡ गि꣢र्वणो꣣ गि꣢रः꣣ स꣡घ꣢त्क्षो꣣णी꣡रि꣢व꣣ प्र꣢ति꣣ त꣡द्ध꣢र्य नो꣣ व꣡चः꣢ ।।",
     "iast": "i³me¹ ta² indra³ te² va³ya¹ṃ pu²ruṣṭuta³ ye² tvā³ra²bhya³ ca¹rā²masi prabhūvaso| na²ᵘ hi tvada³nyo¹ gi²rvaṇo³ gi²ra³ḥ sa¹gha²tkṣo³ṇī¹ri²va³ pra²ti³ ta¹ddha²rya no³ va¹ca²ḥ ||"

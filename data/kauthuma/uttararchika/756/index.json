@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "uttararchika",
+        "mantra": 756,
+        "prapathaka": 1,
+        "ardha": 2,
+        "local_number": 2
+    },
     "number": 756,
     "text": "अ꣣य꣡ꣳ सूर्य꣢꣯ इवोप꣣दृ꣢ग꣣य꣡ꣳ सरा꣢꣯ꣳसि धावति। स꣣प्त꣢ प्र꣣व꣢त꣣ आ꣡ दिव꣢꣯म् ।।",
     "local_number": 2,

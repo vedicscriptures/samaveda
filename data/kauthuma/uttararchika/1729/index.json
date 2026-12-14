@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "uttararchika",
+        "mantra": 1729,
+        "prapathaka": 8,
+        "ardha": 3,
+        "local_number": 2
+    },
     "number": 1729,
     "text": "या꣢ द꣣स्रा꣡ सिन्धु꣢꣯मातरा मनो꣣त꣡रा꣢ रयी꣣णा꣢म्। धि꣣या꣢ दे꣣वा꣡ व꣢सु꣣वि꣡दा꣢ ।।",
     "local_number": 2,

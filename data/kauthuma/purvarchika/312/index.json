@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "purvarchika",
+        "mantra": 312,
+        "subarchika": "chanda",
+        "prapathaka": 4,
+        "dashati": 2
+    },
     "number": 312,
     "text": "प्र꣡ यो रि꣢꣯रि꣣क्ष꣡ ओज꣢꣯सा दि꣣वः꣡ सदो꣢꣯भ्य꣣स्प꣡रि꣢। न꣡ त्वा꣢ विव्याच꣣ र꣡ज꣢ इन्द्र꣣ पा꣡र्थि꣢व꣣म꣢ति꣣ वि꣡श्वं꣢ ववक्षिथ ।।",
     "iast": "pra¹ yo ri²ʳri³kṣa¹ oja²ʳsā di³va¹ḥ sado²ʳbhya³spa¹ri²| na¹ tvā² vivyāca³ ra¹ja² indra³ pā¹rthi²va³ma²ti³ vi¹śva²ṃ vavakṣitha ||"

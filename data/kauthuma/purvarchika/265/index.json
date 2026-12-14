@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "purvarchika",
+        "mantra": 265,
+        "subarchika": "chanda",
+        "prapathaka": 3,
+        "dashati": 8
+    },
     "number": 265,
     "text": "अ꣣भि꣡ वो꣢ वी꣣र꣡मन्ध꣢꣯सो꣣ म꣡दे꣢षु गाय गि꣣रा꣢ म꣣हा꣡ विचे꣢꣯तसम्। इ꣢न्द्रं꣣ ना꣢म꣣ श्रु꣡त्य꣢ꣳ शा꣣कि꣢नं꣣ व꣢चो꣣ य꣣था꣢ ।।",
     "iast": "a³bhi¹ vo² vī³ra¹mandha²ʳso³ ma¹de²ṣu gāya gi³rā² ma³hā¹ vice²ʳtasam| i²ndra³ṃ nā²ma³ śru¹tya²m̐ śā³ki²na³ṃ va²co³ ya³thā² ||"

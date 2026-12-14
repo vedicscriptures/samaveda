@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "uttararchika",
+        "mantra": 695,
+        "prapathaka": 1,
+        "ardha": 1,
+        "local_number": 2
+    },
     "number": 695,
     "text": "अ꣣यं꣡ भरा꣢꣯य सान꣣सि꣡रिन्द्रा꣢꣯य पवते सु꣣तः꣢। सो꣢मो꣣ जै꣡त्र꣢स्य चेतति꣣ य꣡था꣢ वि꣣दे꣢ ।।",
     "local_number": 2,

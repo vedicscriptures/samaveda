@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "purvarchika",
+        "mantra": 637,
+        "subarchika": "aranyaka",
+        "dashati": 5
+    },
     "number": 637,
     "text": "ये꣡ना꣢ पावक꣣ च꣡क्ष꣢सा भुर꣣ण्य꣢न्तं꣣ ज꣢ना꣣अ꣡नु꣢। त्वं꣡ व꣢रुण꣣ प꣡श्य꣢सि ।।",
     "iast": "ye¹nā² pāvaka³ ca¹kṣa²sā bhura³ṇya²nta³ṃ ja²nā³a¹nu²| tva¹ṃ va²ruṇa³ pa¹śya²si ||"

@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "purvarchika",
+        "mantra": 322,
+        "subarchika": "chanda",
+        "prapathaka": 4,
+        "dashati": 3
+    },
     "number": 322,
     "text": "अ꣡पू꣢र्व्या पुरु꣣त꣡मा꣢न्यस्मै म꣣हे꣢ वी꣣रा꣡य꣢ त꣣व꣡से꣢ तु꣣रा꣡य꣢। वि꣣रप्शि꣡ने꣢ व꣣ज्रि꣢णे꣣ श꣡न्त꣢मानि꣣ व꣡चा꣢ꣳस्यास्मै꣣ स्थ꣡वि꣢राय तक्षु ।।",
     "iast": "a¹pū²rvyā puru³ta¹mā²nyasmai ma³he² vī³rā¹ya² ta³va¹se² tu³rā¹ya²| vi³rapśi¹ne² va³jri²ṇe³ śa¹nta²māni³ va¹cā²m̐syāsmai³ stha¹vi²rāya takṣu ||"

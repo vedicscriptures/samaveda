@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "uttararchika",
+        "mantra": 899,
+        "prapathaka": 3,
+        "ardha": 1,
+        "local_number": 2
+    },
     "number": 899,
     "text": "प꣣रिष्कृण्व꣡न्ननि꣢꣯ष्कृतं꣣ ज꣡ना꣢य या꣣त꣢य꣣न्नि꣡षः꣢। पृ꣣ष्टिं꣢ दि꣣वः꣡ परि꣢꣯ स्रव ।।",
     "local_number": 2,

@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "uttararchika",
+        "mantra": 1172,
+        "prapathaka": 4,
+        "ardha": 2,
+        "local_number": 1
+    },
     "number": 1172,
     "text": "य꣡दि꣢न्द्र चित्र म इ꣣ह꣢꣫ नास्ति꣣ त्वा꣡दा꣢तमद्रिवः। रा꣢ध꣣स्त꣡न्नो꣢ विदद्वस उभयाह꣣स्त्या꣡ भ꣢र ।।",
     "local_number": 1,

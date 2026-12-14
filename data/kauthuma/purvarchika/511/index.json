@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "purvarchika",
+        "mantra": 511,
+        "subarchika": "chanda",
+        "prapathaka": 6,
+        "dashati": 3
+    },
     "number": 511,
     "text": "पु꣣नानः꣡ सो꣢म꣣ धा꣡र꣢या꣣पो꣡ वसा꣢꣯नो अर्षसि। आ꣡ र꣢त्न꣣धा꣡ योनि꣢꣯मृ꣣त꣡स्य꣢ सीद꣣स्युत्सो꣢ दे꣣वो꣡ हि꣢र꣣ण्य꣡यः꣢ ।।",
     "iast": "pu³nāna¹ḥ so²ma³ dhā¹ra²yā³po¹ vasā²ʳno arṣasi| ā¹ ra²tna³dhā¹ yoni²ʳmṛ³ta¹sya² sīda³syutso² de³vo¹ hi²ra³ṇya¹ya²ḥ ||"

@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "purvarchika",
+        "mantra": 526,
+        "subarchika": "chanda",
+        "prapathaka": 6,
+        "dashati": 4
+    },
     "number": 526,
     "text": "अ꣣स्य꣢ प्रे꣣षा꣢ हे꣣म꣡ना꣢ पू꣣य꣡मा꣢नो दे꣣वो꣢ दे꣣वे꣢भिः꣣ स꣡म꣢पृक्त꣢ र꣡स꣢म्। सु꣣तः꣢ प꣣वि꣢त्रं꣣ प꣡र्ये꣢ति꣣ रे꣡भ꣢न् मि꣣ते꣢व꣣ स꣡द्म꣢ पशु꣣म꣢न्ति꣣ हो꣡ता꣢ ।।",
     "iast": "a³sya² pre³ṣā² he³ma¹nā² pū³ya¹mā²no de³vo² de³ve²bhi³ḥ sa¹ma²pṛkta² ra¹sa²m| su³ta²ḥ pa³vi²tra³ṃ pa¹rye²ti³ re¹bha²n mi³te²va³ sa¹dma² paśu³ma²nti³ ho¹tā² ||"

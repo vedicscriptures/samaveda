@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "uttararchika",
+        "mantra": 1555,
+        "prapathaka": 7,
+        "ardha": 2,
+        "local_number": 2
+    },
     "number": 1555,
     "text": "अ꣣ग्नि꣢ꣳ सू꣣नु꣡ꣳ सह꣢꣯सो जा꣣त꣡वे꣢दसं दा꣣ना꣢य꣣ वा꣡र्या꣢णाम्। द्वि꣣ता꣢꣫ यो भूद꣣मृ꣢तो꣣ म꣢र्त्ये꣣ष्वा꣡ होता꣢꣯ म꣣न्द्र꣡त꣢मो वि꣣शि꣢ ।।",
     "local_number": 2,

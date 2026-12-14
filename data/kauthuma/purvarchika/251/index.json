@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "purvarchika",
+        "mantra": 251,
+        "subarchika": "chanda",
+        "prapathaka": 3,
+        "dashati": 6
+    },
     "number": 251,
     "text": "उ꣢दु꣣ त्ये꣡ मधु꣢꣯मत्तमा꣣ गि꣢र꣣ स्तो꣡मा꣢स ईरते। स꣣त्राजि꣡तो꣢ धन꣣सा꣡ अक्षि꣢꣯तोतयो वाज꣣य꣢न्तो꣣ र꣡था꣢ इव ।।",
     "iast": "u²du³ tye¹ madhu²ʳmattamā³ gi²ra³ sto¹mā²sa īrate| sa³trāji¹to² dhana³sā¹ akṣi²ʳtotayo vāja³ya²nto³ ra¹thā² iva ||"

@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "uttararchika",
+        "mantra": 1079,
+        "prapathaka": 4,
+        "ardha": 1,
+        "local_number": 1
+    },
     "number": 1079,
     "text": "मृ꣣ज्य꣡मा꣢नः सुहस्त्य समु꣣द्रे꣡ वाच꣢꣯मिन्वसि। र꣣यिं꣢ पि꣣श꣡ङ्गं꣢ बहु꣣लं꣡ पु꣢रु꣣स्पृ꣢हं꣣ प꣡व꣢माना꣣꣬भ्य꣢꣯र्षसि ।।",
     "local_number": 1,

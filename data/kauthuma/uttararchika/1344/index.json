@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "uttararchika",
+        "mantra": 1344,
+        "prapathaka": 5,
+        "ardha": 2,
+        "local_number": 1
+    },
     "number": 1344,
     "text": "गा꣡य꣢न्ति त्वा गाय꣣त्रि꣡णोऽर्च꣢꣯न्त्य꣣र्क꣢म꣣र्कि꣡णः꣢। ब्र꣣ह्मा꣡ण꣢स्त्वा शतक्रत꣣ उ꣢द्व꣣ꣳश꣡मि꣢व येमिरे ।।",
     "local_number": 1,

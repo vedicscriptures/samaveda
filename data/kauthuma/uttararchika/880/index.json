@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "uttararchika",
+        "mantra": 880,
+        "prapathaka": 2,
+        "ardha": 2,
+        "local_number": 1
+    },
     "number": 880,
     "text": "तं꣢ ते꣣ म꣡दं꣢ गृणीमसि꣣ वृ꣡ष꣢णं पृ꣣क्षु꣡ सा꣢स꣣हि꣢म्। उ꣣ लोककृत्नु꣡म꣢द्रिवो हरि꣣श्रि꣡य꣢म् ।।",
     "local_number": 1,

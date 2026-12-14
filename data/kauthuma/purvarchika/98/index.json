@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "purvarchika",
+        "mantra": 98,
+        "subarchika": "chanda",
+        "prapathaka": 2,
+        "dashati": 1
+    },
     "number": 98,
     "text": "प्र꣡ होत्रे꣢꣯ पू꣣र्व्यं꣢꣫ वचो꣣ऽग्न꣡ये꣢ भरता बृ꣣ह꣢त् । वि꣣पां꣡ ज्योती꣢꣯ꣳषि꣣ बि꣡भ्र꣢ते꣣ न꣢ वे꣣ध꣡से꣢ ।।",
     "iast": "pra¹ hotre²ʳ pū³rvya²ṃᵘ vaco³'gna¹ye² bharatā bṛ³ha²t | vi³pā¹ṃ jyotī²ʳm̐ṣi³ bi¹bhra²te³ na² ve³dha¹se² ||"

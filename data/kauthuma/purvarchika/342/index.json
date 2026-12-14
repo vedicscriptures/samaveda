@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "purvarchika",
+        "mantra": 342,
+        "subarchika": "chanda",
+        "prapathaka": 4,
+        "dashati": 6
+    },
     "number": 342,
     "text": "गा꣡य꣢न्ति त्वा गाय꣣त्रि꣡णोऽर्च꣢꣯न्त्य꣣र्क꣢म꣣र्कि꣡णः꣢। ब्र꣣ह्मा꣡ण꣢स्त्वा शतक्रत꣣ उ꣢द्व꣣ꣳश꣡मि꣢व येमिरे ।।",
     "iast": "gā¹ya²nti tvā gāya³tri¹ṇo'rca²ʳntya³rka²ma³rki¹ṇa²ḥ| bra³hmā¹ṇa²stvā śatakrata³ u²dva³m̐śa¹mi²va yemire ||"

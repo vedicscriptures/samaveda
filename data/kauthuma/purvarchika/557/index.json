@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "purvarchika",
+        "mantra": 557,
+        "subarchika": "chanda",
+        "prapathaka": 6,
+        "dashati": 7
+    },
     "number": 557,
     "text": "प्रो꣡ अ꣢यासी꣣दि꣢न्दु꣣रि꣡न्द्र꣢स्य निष्कृ꣣त꣢ꣳ सखा꣣ स꣢ख्यु꣣र्न꣡ प्र मि꣢꣯नाति स꣣ङ्गि꣡र꣢म्। म꣡र्य꣢ इव युव꣣ति꣢भिः꣣ स꣡म꣢र्षति꣣ सो꣡मः꣢ क꣣ल꣡शे꣢ श꣣त꣡या꣢मना प꣣था꣡ ।।",
     "iast": "pro¹ a²yāsī³di²ndu³ri¹ndra²sya niṣkṛ³ta²m̐ sakhā³ sa²khyu³rna¹ pra mi²ʳnāti sa³ṅgi¹ra²m| ma¹rya² iva yuva³ti²bhi³ḥ sa¹ma²rṣati³ so¹ma²ḥ ka³la¹śe² śa³ta¹yā²manā pa³thā¹ ||"

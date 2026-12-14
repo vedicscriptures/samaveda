@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "purvarchika",
+        "mantra": 407,
+        "subarchika": "chanda",
+        "prapathaka": 5,
+        "dashati": 2
+    },
     "number": 407,
     "text": "सी꣡द꣢न्तस्ते꣣ व꣢यो꣣ य꣢था꣣ गो꣡श्री꣢ते꣣ म꣡धौ꣢ मदि꣣रे꣢ वि꣣व꣡क्ष꣢णे। अ꣣भि꣡ त्वामि꣢꣯न्द्र नोनुमः ।।",
     "iast": "sī¹da²ntaste³ va²yo³ ya²thā³ go¹śrī²te³ ma¹dhau² madi³re² vi³va¹kṣa²ṇe| a³bhi¹ tvāmi²ʳndra nonumaḥ ||"

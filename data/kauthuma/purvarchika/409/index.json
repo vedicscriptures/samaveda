@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "purvarchika",
+        "mantra": 409,
+        "subarchika": "chanda",
+        "prapathaka": 5,
+        "dashati": 3
+    },
     "number": 409,
     "text": "स्वा꣣दो꣢रि꣣त्था꣡ वि꣢षू꣣व꣢तो꣣ म꣡धोः꣢ पिबन्ति गौ꣣ओयः꣢꣯। या꣡ इन्द्रे꣢꣯ण स꣣या꣡व꣢री꣣र्वृ꣢ष्णा꣣ म꣡द꣢न्ति शो꣣भ꣢था꣣ व꣢स्वी꣣र꣡नु꣢ स्व꣣रा꣡ज्य꣢म् ।।",
     "iast": "svā³do²ri³tthā¹ vi²ṣū³va²to³ ma¹dho²ḥ pibanti gau³oya²ḥʳ| yā¹ indre²ʳṇa sa³yā¹va²rī³rvṛ²ṣṇā³ ma¹da²nti śo³bha²thā³ va²svī³ra¹nu² sva³rā¹jya²m ||"

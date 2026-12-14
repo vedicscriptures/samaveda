@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "uttararchika",
+        "mantra": 1800,
+        "prapathaka": 9,
+        "ardha": 1,
+        "local_number": 3
+    },
     "number": 1800,
     "text": "भू꣢रि꣣ हि꣢ ते꣣ स꣡व꣢ना꣣ मा꣡नु꣢षेषु꣣ भू꣡रि꣢ मनी꣣षी꣡ ह꣢वते꣣ त्वा꣢मित्। मा꣢उ अ꣣स्म꣡न्म꣢घवं꣣ ज्यो꣡क्कः꣢ ।।",
     "local_number": 3,

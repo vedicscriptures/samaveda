@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "purvarchika",
+        "mantra": 325,
+        "subarchika": "chanda",
+        "prapathaka": 4,
+        "dashati": 4
+    },
     "number": 325,
     "text": "वि꣣धुं꣡ द꣢द्रा꣣ण꣡ꣳ सम꣢꣯ने बहू꣣ना꣡ꣳ युवा꣢꣯न꣣ꣳ स꣡न्तं꣢ पलि꣣तो꣡ ज꣢गार। दे꣣व꣡स्य꣢ पश्य꣣ का꣡व्यं꣢ महि꣣त्वा꣢꣫द्या म꣣मा꣢र꣣ स꣡ ह्यः समा꣢꣯न ।।",
     "iast": "vi³dhu¹ṃ da²drā³ṇa¹m̐ sama²ʳne bahū³nā¹m̐ yuvā²ʳna³m̐ sa¹nta²ṃ pali³to¹ ja²gāra| de³va¹sya² paśya³ kā¹vya²ṃ mahi³tvā²ᵘdyā ma³mā²ra³ sa¹ hyaḥ samā²ʳna ||"

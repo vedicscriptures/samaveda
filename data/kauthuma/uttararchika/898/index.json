@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "uttararchika",
+        "mantra": 898,
+        "prapathaka": 3,
+        "ardha": 1,
+        "local_number": 1
+    },
     "number": 898,
     "text": "आ꣣शु꣡र꣢र्ष बृहन्मते꣣ प꣡रि꣢ प्रि꣣ये꣢ण꣣ धा꣡म्ना꣢। य꣡त्रा꣢ दे꣣वा꣢꣫ इति꣣ ब्रु꣡व꣢न् ।।",
     "local_number": 1,

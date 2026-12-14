@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "uttararchika",
+        "mantra": 666,
+        "prapathaka": 1,
+        "ardha": 1,
+        "local_number": 1
+    },
     "number": 666,
     "text": "आ꣡ या꣢हि सुषु꣣मा꣢꣫ हि त꣣ इ꣢न्द्र꣣ सो꣢मं꣣ पि꣡बा꣢ इ꣣म꣢म्। ए꣢꣫दं ब꣣र्हिः꣡ स꣢दो꣣ म꣡म꣢ ।।",
     "local_number": 1,

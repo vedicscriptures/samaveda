@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "purvarchika",
+        "mantra": 606,
+        "subarchika": "aranyaka",
+        "dashati": 3
+    },
     "number": 606,
     "text": "ते꣡म꣢न्वत प्र꣣थ꣢꣫मं नाम꣣ गो꣢नां꣣ त्रिः꣢ स꣣प्त꣡ प꣢र꣣मं꣡ नाम꣢꣯ जनान्। ता꣡ जा꣢न꣣ती꣢र꣡भ्य꣢꣯नूषत꣣ क्षा꣢ आ꣣वि꣡र्भु꣢वन्नरु꣣णी꣡र्यश꣢꣯सा꣣ गा꣡वः꣢ ।।",
     "iast": "te¹ma²nvata pra³tha²ᵘmaṃ nāma³ go²nā³ṃ tri²ḥ sa³pta¹ pa²ra³ma¹ṃ nāma²ʳ janān| tā¹ jā²na³tī²ra¹bhya²ʳnūṣata³ kṣā² ā³vi¹rbhu²vannaru³ṇī¹ryaśa²ʳsā³ gā¹va²ḥ ||"

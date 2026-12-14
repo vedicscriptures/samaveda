@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "purvarchika",
+        "mantra": 177,
+        "subarchika": "chanda",
+        "prapathaka": 2,
+        "dashati": 9
+    },
     "number": 177,
     "text": "दो꣣षो꣡ आगा꣢꣯द् बृ꣣ह꣡द्गा꣢य꣣ द्यु꣡म꣢द्गामन्नाथर्वण। स्तु꣣हि꣢ दे꣣व꣡ꣳ स꣢वि꣣ता꣡र꣢म् ।।",
     "iast": "do³ṣo¹ āgā²ʳd bṛ³ha¹dgā²ya³ dyu¹ma²dgāmannātharvaṇa| stu³hi² de³va¹m̐ sa²vi³tā¹ra²m ||"

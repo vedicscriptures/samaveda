@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "uttararchika",
+        "mantra": 1794,
+        "prapathaka": 9,
+        "ardha": 1,
+        "local_number": 2
+    },
     "number": 1794,
     "text": "उ꣣रुव्य꣡च꣢से म꣣हि꣡ने꣢ सुवृ꣣क्ति꣡मिन्द्रा꣢꣯य꣣ ब्र꣡ह्म꣢ जनयन्त꣣ वि꣡प्राः꣢। त꣡स्य꣢ व्र꣣ता꣢नि꣣ न꣡ मि꣢नन्ति꣣ धी꣡राः꣢ ।।",
     "local_number": 2,

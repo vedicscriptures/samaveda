@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "purvarchika",
+        "mantra": 354,
+        "subarchika": "chanda",
+        "prapathaka": 4,
+        "dashati": 7
+    },
     "number": 354,
     "text": "आ꣢ त्वा꣣ र꣢थं꣣ य꣢थो꣣त꣡ये꣢ सु꣣म्ना꣡य꣢ वर्तयामसि। तु꣣विकूर्मि꣡मृ꣢ती꣣ष꣢ह꣣मि꣡न्द्र꣢ꣳ शविष्ठ꣣ स꣡त्प꣢तिम् ।।",
     "iast": "ā² tvā³ ra²tha³ṃ ya²tho³ta¹ye² su³mnā¹ya² vartayāmasi| tu³vikūrmi¹mṛ²tī³ṣa²ha³mi¹ndra²m̐ śaviṣṭha³ sa¹tpa²tim ||"

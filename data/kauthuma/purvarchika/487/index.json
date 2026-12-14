@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "purvarchika",
+        "mantra": 487,
+        "subarchika": "chanda",
+        "prapathaka": 6,
+        "dashati": 1
+    },
     "number": 487,
     "text": "उ꣢पो꣣ षु꣢ जा꣣त꣢म꣣प्तु꣢रं꣣ गो꣡भि꣢र्भ꣣ङ्गं꣡ परि꣢꣯ष्कृतम्। इ꣡न्दुं꣢ दे꣣वा꣡ अ꣡यासिषु ।।",
     "iast": "u²po³ ṣu² jā³ta²ma³ptu²ra³ṃ go¹bhi²rbha³ṅga¹ṃ pari²ʳṣkṛtam| i¹ndu²ṃ de³vā¹ a¹yāsiṣu ||"

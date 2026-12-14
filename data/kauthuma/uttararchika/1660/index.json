@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "uttararchika",
+        "mantra": 1660,
+        "prapathaka": 8,
+        "ardha": 2,
+        "local_number": 1
+    },
     "number": 1660,
     "text": "आ꣡ त्वा꣢ विश꣣न्त्वि꣡न्द꣢वः समु꣣द्र꣡मि꣢व꣣ सि꣡न्ध꣢वः। न꣢꣫ त्वामि꣣न्द्रा꣡ति꣢ रिच्यते ।।",
     "local_number": 1,

@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "purvarchika",
+        "mantra": 191,
+        "subarchika": "chanda",
+        "prapathaka": 2,
+        "dashati": 10
+    },
     "number": 191,
     "text": "आ꣡ या꣢हि सुषु꣣मा꣢꣫ हि त꣣ इ꣢न्द्र꣣ सो꣢मं꣣ पि꣡बा꣢ इ꣣म꣢म्। ए꣢꣫दं ब꣣र्हिः꣡ स꣢दो꣣ म꣡म꣢ ।।",
     "iast": "ā¹ yā²hi suṣu³mā²ᵘ hi ta³ i²ndra³ so²ma³ṃ pi¹bā² i³ma²m| e²ᵘdaṃ ba³rhi¹ḥ sa²do³ ma¹ma² ||"

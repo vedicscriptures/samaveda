@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "uttararchika",
+        "mantra": 1145,
+        "prapathaka": 4,
+        "ardha": 2,
+        "local_number": 3
+    },
     "number": 1145,
     "text": "ता꣡ नः꣢ शक्तं꣣ पा꣡र्थि꣢वस्य म꣣हो꣢ रा꣣यो꣢ दि꣣व्य꣡स्य꣢। म꣡हि꣢ वां क्ष꣣त्रं꣢ दे꣣वे꣡षु꣢ ।।",
     "local_number": 3,

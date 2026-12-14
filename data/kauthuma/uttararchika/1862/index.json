@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "uttararchika",
+        "mantra": 1862,
+        "prapathaka": 9,
+        "ardha": 3,
+        "local_number": 2
+    },
     "number": 1862,
     "text": "प्रे꣢ता꣣ ज꣡य꣢ता नर꣣ इ꣡न्द्रो꣢ वः꣣ श꣡र्म꣢ यच्छतु। उ꣣ग्रा꣡ वः꣢ सन्तु बा꣣ह꣡वो꣢ऽनाधृ꣣ष्या꣡ यथास꣢꣯थ ।।",
     "local_number": 2,

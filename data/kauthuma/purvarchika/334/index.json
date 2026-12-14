@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "purvarchika",
+        "mantra": 334,
+        "subarchika": "chanda",
+        "prapathaka": 4,
+        "dashati": 5
+    },
     "number": 334,
     "text": "य꣡जा꣢म꣣ह इ꣢न्द्रं꣣ व꣡ज्र꣢दक्षिण꣣ꣳ ह꣡री꣢णाꣳ र꣣थ्या꣢ऽ३ वि꣡व्र꣢तानाम्। प्र꣡ श्म श्रु꣢꣯भि꣣र्दो꣡धु꣢वदू꣣र्ध्व꣡धा꣢ भुव꣣द्वि꣡ सेना꣢꣯भि꣣र्भ꣡य꣢मानो꣣ वि꣡ राध꣢꣯सा ।।",
     "iast": "ya¹jā²ma³ha i²ndra³ṃ va¹jra²dakṣiṇa³m̐ ha¹rī²ṇām̐ ra³thyā²'3 vi¹vra²tānām| pra¹ śma śru²ʳbhi³rdo¹dhu²vadū³rdhva¹dhā² bhuva³dvi¹ senā²ʳbhi³rbha¹ya²māno³ vi¹ rādha²ʳsā ||"

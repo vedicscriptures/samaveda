@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "uttararchika",
+        "mantra": 809,
+        "prapathaka": 2,
+        "ardha": 1,
+        "local_number": 1
+    },
     "number": 809,
     "text": "त्वा꣡मिद्धि हवा꣢꣯महे सा꣣तौ꣡ वाज꣢꣯स्य का꣣र꣡वः꣢। त्वां꣢ वृ꣣त्रे꣡ष्वि꣢न्द्र꣣ स꣡त्प꣢तिं꣣ न꣢र꣣स्त्वां꣢꣫ काष्ठा꣣स्व꣡र्व꣢तः ।।",
     "local_number": 1,

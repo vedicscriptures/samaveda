@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "uttararchika",
+        "mantra": 962,
+        "prapathaka": 3,
+        "ardha": 2,
+        "local_number": 2
+    },
     "number": 962,
     "text": "अ꣣भि꣡ गावो꣢꣯ अधन्विषु꣣रा꣢पो꣣ न꣢ प्र꣣व꣡ता꣢ य꣣तीः꣢। पु꣣नाना꣡ इन्द्र꣢꣯माशत ।।",
     "local_number": 2,

@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "uttararchika",
+        "mantra": 1004,
+        "prapathaka": 3,
+        "ardha": 2,
+        "local_number": 3
+    },
     "number": 1004,
     "text": "य꣢दु꣣दी꣡र꣢त आ꣣ज꣡योः꣢ (धृष्णवे धीयते धनाम्। ।। युङ्क्ष्वा मदच्युता हरी कं हनः कं वसौ दधोऽस्मां इन्द्र वसौ दधः ।)*।।",
     "local_number": 3,

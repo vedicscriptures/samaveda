@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "purvarchika",
+        "mantra": 402,
+        "subarchika": "chanda",
+        "prapathaka": 5,
+        "dashati": 2
+    },
     "number": 402,
     "text": "आ꣡ या꣢ह्य꣣य꣢उ। मिन्द꣣वे꣡ऽश्व꣢पते꣣ गो꣡प꣢त꣣ उ꣡र्व꣢रापते। सोम꣢ꣳ सोमपते पिब ।।",
     "iast": "ā¹ yā²hya³ya²u| minda³ve¹'śva²pate³ go¹pa²ta³ u¹rva²rāpate| soma²m̐ somapate piba ||"

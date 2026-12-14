@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "uttararchika",
+        "mantra": 783,
+        "prapathaka": 2,
+        "ardha": 1,
+        "local_number": 3
+    },
     "number": 783,
     "text": "अ꣢श्वो꣣ न꣡ च꣢क्रदो꣣ वृ꣢षा꣣ सं꣡ गा इ꣢꣯न्दो꣣ समर्व꣢꣯तः। वि꣡ नो꣢ रा꣣ये꣡ दुरो꣢꣯ वृधि ।।",
     "local_number": 3,

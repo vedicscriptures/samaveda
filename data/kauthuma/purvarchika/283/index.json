@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "purvarchika",
+        "mantra": 283,
+        "subarchika": "chanda",
+        "prapathaka": 3,
+        "dashati": 10
+    },
     "number": 283,
     "text": "इ꣣त꣢ ऊ꣣ती꣡ वो꣢ अ꣣ज꣡रं꣢ प्रहे꣣ता꣢र꣣म꣡प्र꣢हितम्। आ꣣शुं꣡ जेता꣢꣯र꣣ꣳ हे꣡ता꣢रꣳ र꣣थी꣡त꣢म꣣म꣡तू꣢र्तं तुग्रिया꣣वृ꣡ध꣢म् ।।",
     "iast": "i³ta² ū³tī¹ vo² a³ja¹ra²ṃ prahe³tā²ra³ma¹pra²hitam| ā³śu¹ṃ jetā²ʳra³m̐ he¹tā²ram̐ ra³thī¹ta²ma³ma¹tū²rtaṃ tugriyā³vṛ¹dha²m ||"

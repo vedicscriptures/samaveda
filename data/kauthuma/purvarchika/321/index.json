@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "purvarchika",
+        "mantra": 321,
+        "subarchika": "chanda",
+        "prapathaka": 4,
+        "dashati": 3
+    },
     "number": 321,
     "text": "ब्र꣡ह्म꣢ जज्ञा꣣नं꣡ प्र꣢थ꣣मं꣢ पु꣣र꣢स्ता꣣द्वि꣡ सी꣢म꣣तः꣢ सु꣣रु꣡चो꣢ वे꣣न꣡ आ꣢वः। स꣢ बु꣣꣬ध्न्या꣢꣯ उप꣣मा꣡ अ꣢स्य वि꣣ष्ठाः꣢ स꣣त꣢श्च꣣ यो꣢नि꣣म꣡स꣢तश्च꣣ वि꣡वः꣢ ।।",
     "iast": "bra¹hma² jajñā³na¹ṃ pra²tha³ma²ṃ pu³ra²stā³dvi¹ sī²ma³ta²ḥ su³ru¹co² ve³na¹ ā²vaḥ| sa² bu³ᵏdhnyā²ʳ upa³mā¹ a²sya vi³ṣṭhā²ḥ sa³ta²śca³ yo²ni³ma¹sa²taśca³ vi¹va²ḥ ||"

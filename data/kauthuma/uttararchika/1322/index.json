@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "uttararchika",
+        "mantra": 1322,
+        "prapathaka": 5,
+        "ardha": 2,
+        "local_number": 2
+    },
     "number": 1322,
     "text": "त्व꣡ हि रा꣢꣯धसस्पते꣣ रा꣡ध꣢सो म꣣हः꣢꣫ क्षय꣣स्या꣡सि꣢ विध꣣र्ता꣢। तं꣡ त्वा꣢ व꣣यं꣡ म꣢घवन्निन्द्र गिर्वणः सु꣣ता꣡व꣢न्तो हवामहे ।।",
     "local_number": 2,

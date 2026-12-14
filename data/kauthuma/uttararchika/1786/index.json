@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "uttararchika",
+        "mantra": 1786,
+        "prapathaka": 9,
+        "ardha": 1,
+        "local_number": 2
+    },
     "number": 1786,
     "text": "पि꣡ब꣢न्ति मि꣣त्रो꣡ अ꣢र्य꣣मा꣡ तना꣢꣯ पू꣣त꣢स्य꣣ व꣡रु꣢णः। त्रि꣣षधस्थ꣢स्य꣣ जा꣡व꣢तः ।।",
     "local_number": 2,

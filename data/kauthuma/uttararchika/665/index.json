@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "uttararchika",
+        "mantra": 665,
+        "prapathaka": 1,
+        "ardha": 1,
+        "local_number": 3
+    },
     "number": 665,
     "text": "गृ꣣णाना꣢ ज꣣म꣡द꣢ग्निना꣣ यो꣡ना꣢वृ꣣त꣡स्य꣢ सीदतम्। पा꣣त꣡ꣳ सोम꣢꣯मृतावृधा ।।",
     "local_number": 3,

@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "uttararchika",
+        "mantra": 1646,
+        "prapathaka": 8,
+        "ardha": 1,
+        "local_number": 2
+    },
     "number": 1646,
     "text": "त꣢व꣣ द्यौ꣡रि꣢न्द्र꣣ पौ꣡ꣳस्यं꣢ पृथि꣣वी꣡ व꣢र्धति꣣ श्र꣡वः꣢। त्वा꣢꣫मापः꣣ प꣡र्व꣢तासश्च हिन्विरे ।।",
     "local_number": 2,

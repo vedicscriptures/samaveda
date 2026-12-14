@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "uttararchika",
+        "mantra": 743,
+        "prapathaka": 1,
+        "ardha": 2,
+        "local_number": 1
+    },
     "number": 743,
     "text": "यो꣡गे꣢योगे त꣣व꣡स्त꣢रं꣣ वा꣡जे꣢वाजे हवामहे। स꣡खा꣢य꣣ इ꣡न्द्र꣢मू꣣त꣡ये꣢ ।।",
     "local_number": 1,

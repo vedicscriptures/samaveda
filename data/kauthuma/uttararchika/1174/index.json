@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "uttararchika",
+        "mantra": 1174,
+        "prapathaka": 4,
+        "ardha": 2,
+        "local_number": 3
+    },
     "number": 1174,
     "text": "य꣡त्ते꣢ दि꣣क्षु꣢ प्र꣣रा꣢ध्यं꣣ म꣢नो꣣ अ꣡स्ति꣢ श्रु꣣तं꣢ बृ꣣ह꣢त्। ते꣡न꣢ दृ꣣ढा꣡ चि꣢दद्रिव꣣ आ꣡ वाजं꣢꣯ दर्षि सा꣣त꣡ये꣢ ।।",
     "local_number": 3,

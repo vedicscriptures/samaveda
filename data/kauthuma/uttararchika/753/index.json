@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "uttararchika",
+        "mantra": 753,
+        "prapathaka": 1,
+        "ardha": 2,
+        "local_number": 1
+    },
     "number": 753,
     "text": "इ꣣मा꣡ उ꣢ वां꣣ दि꣡वि꣢ष्टय उ꣣स्रा꣡ ह꣢वन्ते अश्विना। अ꣣यं꣡ वा꣢म꣣ह्वे꣡ऽव꣢से शचीवसू꣣ वि꣡शं꣢विश꣣ꣳ हि꣡ गच्छ꣢꣯थः ।।",
     "local_number": 1,

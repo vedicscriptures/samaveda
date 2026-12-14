@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "purvarchika",
+        "mantra": 550,
+        "subarchika": "chanda",
+        "prapathaka": 6,
+        "dashati": 6
+    },
     "number": 550,
     "text": "अ꣣भी꣡ न꣢वन्ते अ꣣द्रु꣡हः꣢ प्रि꣣य꣡मिन्द्र꣢꣯स्य꣣ का꣡म्य꣢म्। व꣣त्सं꣢꣫ न पूर्व꣣ आ꣡यु꣢नि जा꣣त꣡ꣳ रि꣢हन्ति मा꣣त꣡रः꣢ ।।",
     "iast": "a³bhī¹ na²vante a³dru¹ha²ḥ pri³ya¹mindra²ʳsya³ kā¹mya²m| va³tsa²ṃᵘ na pūrva³ ā¹yu²ni jā³ta¹m̐ ri²hanti mā³ta¹ra²ḥ ||"

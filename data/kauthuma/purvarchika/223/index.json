@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "purvarchika",
+        "mantra": 223,
+        "subarchika": "chanda",
+        "prapathaka": 3,
+        "dashati": 4
+    },
     "number": 223,
     "text": "अ꣡ती꣢हि मन्युषा꣣वि꣡ण꣢ꣳ सुषु꣣वा꣢ꣳस꣣मु꣡पे꣢꣯रय। अ꣣स्य꣢ रा꣣तौ꣢ सु꣣तं꣡ पि꣢ब ।।",
     "iast": "a¹tī²hi manyuṣā³vi¹ṇa²m̐ suṣu³vā²m̐sa³mu¹pe²ʳraya| a³sya² rā³tau² su³ta¹ṃ pi²ba ||"

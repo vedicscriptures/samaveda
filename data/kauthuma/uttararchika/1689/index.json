@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "uttararchika",
+        "mantra": 1689,
+        "prapathaka": 8,
+        "ardha": 2,
+        "local_number": 1
+    },
     "number": 1689,
     "text": "आ꣡ सो꣢म स्वा꣣नो꣡ अद्रि꣢꣯भिस्ति꣣रो꣡ वारा꣢꣯ण्य꣣व्य꣡या꣢। ज꣢नो꣣ न꣢ पु꣣रि꣢ च꣣꣬म्वो꣢꣯र्विश꣣द्ध꣢रिः꣣ स꣢दो꣣ व꣡ने꣢षु दध्रिषे ।।",
     "local_number": 1,

@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "purvarchika",
+        "mantra": 252,
+        "subarchika": "chanda",
+        "prapathaka": 3,
+        "dashati": 6
+    },
     "number": 252,
     "text": "य꣡था꣢ गौ꣣रो꣢ अ꣣पा꣢ कृ꣣तं꣢꣫ तृष्य꣣न्ने꣡त्यवे꣢रिणम्। आ꣣पित्वे꣡ नः꣢ प्रपि꣣त्वे꣢꣫ तूय꣣मा꣡ ग꣢हि꣣ क꣡ण्वे꣢षु꣣ सु꣢꣫ सचा꣣ पि꣡ब꣢ ।।",
     "iast": "ya¹thā² gau³ro² a³pā² kṛ³ta²ṃᵘ tṛṣya³nne¹tyave²riṇam| ā³pitve¹ na²ḥ prapi³tve²ᵘ tūya³mā¹ ga²hi³ ka¹ṇve²ṣu³ su²ᵘ sacā³ pi¹ba² ||"

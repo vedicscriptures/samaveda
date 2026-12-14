@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "purvarchika",
+        "mantra": 286,
+        "subarchika": "chanda",
+        "prapathaka": 3,
+        "dashati": 10
+    },
     "number": 286,
     "text": "यः꣡ स꣢त्रा꣣हा꣡ विच꣢꣯र्षणि꣣रि꣢न्द्रं꣣ त꣡ꣳ हू꣢महे व꣣य꣢म्। स꣡ह꣢स्रमन्यो तुविनृम्ण सत्पते꣣ भ꣡वा꣢ स꣣म꣡त्सु꣢ नो वृ꣣धे꣢ ।।",
     "iast": "ya¹ḥ sa²trā³hā¹ vica²ʳrṣaṇi³ri²ndra³ṃ ta¹m̐ hū²mahe va³ya²m| sa¹ha²sramanyo tuvinṛmṇa satpate³ bha¹vā² sa³ma¹tsu² no vṛ³dhe² ||"

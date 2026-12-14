@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "uttararchika",
+        "mantra": 1553,
+        "prapathaka": 7,
+        "ardha": 2,
+        "local_number": 2
+    },
     "number": 1553,
     "text": "अ꣢च्छा꣣ हि꣡ त्वा꣢ सहसः सूनो अङ्गिरः꣣ स्रु꣢च꣣श्च꣡र꣢न्त्यध्व꣣रे꣢। ऊ꣣र्जो꣡ नपा꣢꣯तं घृ꣣त꣡के꣢शमीमहे꣣ऽग्निं꣢ य꣣ज्ञे꣡षु꣢ पू꣣र्व्य꣢म् ।।",
     "local_number": 2,

@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "uttararchika",
+        "mantra": 810,
+        "prapathaka": 2,
+        "ardha": 1,
+        "local_number": 2
+    },
     "number": 810,
     "text": "स꣡ त्वं न꣢꣯श्चित्र वज्रहस्त धृष्णु꣣या꣢ म꣣ह꣡ स्त꣢वा꣣नो꣡ अ꣢द्रिवः। गा꣡मश्व꣢꣯ꣳर꣣꣬थ्य꣢꣯मिन्द्र꣣ सं꣡ कि꣢र स꣣त्रा꣢꣫ वाजं꣣ न꣢ जि꣣ग्यु꣡षे꣢ ।।",
     "local_number": 2,

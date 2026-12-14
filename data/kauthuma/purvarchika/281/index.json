@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "purvarchika",
+        "mantra": 281,
+        "subarchika": "chanda",
+        "prapathaka": 3,
+        "dashati": 9
+    },
     "number": 281,
     "text": "इ꣡न्द्रा꣢ग्नी अ꣣पा꣢दि꣣यं꣡ पूर्वागा꣢꣯त्प꣣द्व꣡ती꣢भ्यः। हि꣣त्वा꣡ शिरो꣢꣯ जि꣣ह्व꣢या꣣ रा꣡र꣢प꣣च्च꣡र꣢त्त्रि꣣ꣳश꣢त्प꣣दा꣡ न्य꣢क्रमीत् ।।",
     "iast": "i¹ndrā²gnī a³pā²di³ya¹ṃ pūrvāgā²ʳtpa³dva¹tī²bhyaḥ| hi³tvā¹ śiro²ʳ ji³hva²yā³ rā¹ra²pa³cca¹ra²ttri³m̐śa²tpa³dā¹ nya²kramīt ||"

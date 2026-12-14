@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "uttararchika",
+        "mantra": 1521,
+        "prapathaka": 7,
+        "ardha": 1,
+        "local_number": 1
+    },
     "number": 1521,
     "text": "अ꣡ग्ने꣢ पावक रो꣣चि꣡षा꣢ म꣣न्द्र꣡या꣢ देव जि꣣ह्व꣡या꣢। आ꣢ दे꣣वा꣡न्व꣢क्षि꣣ य꣡क्षि꣢ च ।।",
     "local_number": 1,

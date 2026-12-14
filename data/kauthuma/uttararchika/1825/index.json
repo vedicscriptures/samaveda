@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "uttararchika",
+        "mantra": 1825,
+        "prapathaka": 9,
+        "ardha": 2,
+        "local_number": 1
+    },
     "number": 1825,
     "text": "अ꣣ग्नि꣡रिन्द्रा꣢꣯य पवते दि꣣वि꣢ शु꣣क्रो꣡ वि रा꣢꣯जति। म꣡हि꣢षीव꣣ वि꣡ जा꣢यते ।।",
     "local_number": 1,

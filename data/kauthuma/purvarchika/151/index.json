@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "purvarchika",
+        "mantra": 151,
+        "subarchika": "chanda",
+        "prapathaka": 2,
+        "dashati": 6
+    },
     "number": 151,
     "text": "इ꣣ष्टा꣡ होत्रा꣢꣯ असृक्ष꣣ते꣡न्द्रं꣢ वृ꣣ध꣡न्तो꣢ अध्व꣣रे꣢। अ꣡च्छा꣢वभृ꣣थ꣡मोज꣢꣯सा ।।",
     "iast": "i³ṣṭā¹ hotrā²ʳ asṛkṣa³te¹ndra²ṃ vṛ³dha¹nto² adhva³re²| a¹cchā²vabhṛ³tha¹moja²ʳsā ||"

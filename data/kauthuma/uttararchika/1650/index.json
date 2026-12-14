@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "uttararchika",
+        "mantra": 1650,
+        "prapathaka": 8,
+        "ardha": 1,
+        "local_number": 3
+    },
     "number": 1650,
     "text": "मा꣡ नो꣢ अग्ने महाध꣣ने꣡ परा꣢꣯ वर्ग्भार꣣भृ꣡द्य꣢था। सं꣣व꣢र्ग꣣ꣳ स꣢ꣳ र꣣यिं꣡ ज꣢य ।।",
     "local_number": 3,

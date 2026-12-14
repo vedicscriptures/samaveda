@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "purvarchika",
+        "mantra": 292,
+        "subarchika": "chanda",
+        "prapathaka": 3,
+        "dashati": 10
+    },
     "number": 292,
     "text": "व꣡स्या꣢ꣳ इन्द्रासि मे पि꣣तु꣢रु꣣त꣢꣫ भ्रातु꣣र꣡भु꣢ञ्जतः। मा꣣ता꣡ च꣢ मे छदयथः स꣣मा꣡ व꣢सो वसुत्व꣣ना꣢य꣣ रा꣡ध꣢से ।।",
     "iast": "va¹syā²m̐ indrāsi me pi³tu²ru³ta²ᵘ bhrātu³ra¹bhu²ñjataḥ| mā³tā¹ ca² me chadayathaḥ sa³mā¹ va²so vasutva³nā²ya³ rā¹dha²se ||"

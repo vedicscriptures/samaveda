@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "purvarchika",
+        "mantra": 61,
+        "subarchika": "chanda",
+        "prapathaka": 1,
+        "dashati": 6
+    },
     "number": 61,
     "text": "त्व꣡म꣢ग्ने गृ꣣ह꣡प꣢ति꣣स्त्व꣡ꣳ होता꣢꣯ नो अध्व꣣रे꣢। त्वं꣡ पोता꣢꣯ विश्ववार꣣ प्र꣡चे꣢ता꣣ य꣢क्षि꣣ या꣡सि꣢ च꣣ वा꣡र्य꣢म् ।।",
     "iast": "tva¹ma²gne gṛ³ha¹pa²ti³stva¹m̐ hotā²ʳ no adhva³re²| tva¹ṃ potā²ʳ viśvavāra³ pra¹ce²tā³ ya²kṣi³ yā¹si² ca³ vā¹rya²m ||"

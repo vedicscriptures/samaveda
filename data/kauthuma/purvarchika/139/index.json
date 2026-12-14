@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "purvarchika",
+        "mantra": 139,
+        "subarchika": "chanda",
+        "prapathaka": 2,
+        "dashati": 5
+    },
     "number": 139,
     "text": "सो꣣मा꣢ना꣣ꣳ स्व꣡र꣢णं कृणु꣣हि꣡ ब्र꣢ह्मणस्पते। क꣣क्षी꣡व꣢न्तं꣣ य꣡ औ꣢शि꣣जः꣢ ।।",
     "iast": "so³mā²nā³m̐ sva¹ra²ṇaṃ kṛṇu³hi¹ bra²hmaṇaspate| ka³kṣī¹va²nta³ṃ ya¹ au²śi³ja²ḥ ||"

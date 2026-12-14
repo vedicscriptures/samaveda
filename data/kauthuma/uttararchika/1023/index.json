@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "uttararchika",
+        "mantra": 1023,
+        "prapathaka": 3,
+        "ardha": 2,
+        "local_number": 2
+    },
     "number": 1023,
     "text": "आ꣡ ते꣢ अग्न ऋ꣣चा꣢ ह꣣विः꣢ शु꣣क्र꣡स्य꣢ ज्योतिषस्पते । सु꣡श्च꣢न्द्र꣣ द꣢स्म꣣ वि꣡श्प꣢ते꣣ ह꣡व्य꣢वा꣣ट् तु꣡भ्य꣢ꣳ हूयत꣣ इ꣡ष꣢ꣳ स्तो꣣तृ꣢भ्य꣣ आ꣡ भ꣢र ।।",
     "local_number": 2,

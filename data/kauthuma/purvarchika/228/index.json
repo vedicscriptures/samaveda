@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "purvarchika",
+        "mantra": 228,
+        "subarchika": "chanda",
+        "prapathaka": 3,
+        "dashati": 4
+    },
     "number": 228,
     "text": "क꣣दा꣡ व꣡सो स्तो꣣त्र꣡ꣳहर्य꣢꣯त꣣ आ꣡ अव꣢꣯ श्म꣣शा꣡ रु꣢ध꣣द्वाः꣢। दी꣣र्घ꣢ꣳसु꣣त꣢म् वा꣣ता꣡प्या꣢य ।।",
     "iast": "ka³dā¹ va¹so sto³tra¹m̐harya²ʳta³ ā¹ ava²ʳ śma³śā¹ ru²dha³dvā²ḥ| dī³rgha²m̐su³ta²m vā³tā¹pyā²ya ||"

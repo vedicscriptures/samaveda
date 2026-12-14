@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "purvarchika",
+        "mantra": 623,
+        "subarchika": "aranyaka",
+        "dashati": 4
+    },
     "number": 623,
     "text": "ह꣡री꣢ त इन्द्र꣣ श्म꣡श्रू꣢ण्यु꣣तो꣡ ते꣢ ह꣣रि꣢तौ꣣ ह꣡री꣢ । तं꣡ त्वा꣢ स्तुवन्ति क꣣व꣡यः꣢ पु꣣रु꣡षा꣢सो व꣣न꣡र्ग꣢वः ।।",
     "iast": "ha¹rī² ta indra³ śma¹śrū²ṇyu³to¹ te² ha³ri²tau³ ha¹rī² | ta¹ṃ tvā² stuvanti ka³va¹ya²ḥ pu³ru¹ṣā²so va³na¹rga²vaḥ ||"

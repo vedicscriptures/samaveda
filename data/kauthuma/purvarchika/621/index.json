@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "purvarchika",
+        "mantra": 621,
+        "subarchika": "aranyaka",
+        "dashati": 4
+    },
     "number": 621,
     "text": "त꣡तो꣢ वि꣣रा꣡ड꣢जायत वि꣣रा꣢जो꣣ अ꣢धि꣣ पू꣡रु꣢षः। स꣢ जा꣣तो꣡ अत्य꣢꣯रिच्यत प꣣श्चा꣢꣫द्भूमि꣣म꣡थो꣢ पु꣣रः꣢ ।।",
     "iast": "ta¹to² vi³rā¹ḍa²jāyata vi³rā²jo³ a²dhi³ pū¹ru²ṣaḥ| sa² jā³to¹ atya²ʳricyata pa³ścā²ᵘdbhūmi³ma¹tho² pu³ra²ḥ ||"

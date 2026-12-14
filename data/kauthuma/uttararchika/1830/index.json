@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "uttararchika",
+        "mantra": 1830,
+        "prapathaka": 9,
+        "ardha": 2,
+        "local_number": 3
+    },
     "number": 1830,
     "text": "गा꣣य꣡त्रं त्रैष्टु꣢꣯भं꣣ ज꣢ग꣣द्वि꣡श्वा꣢ रू꣣पा꣢णि꣣ स꣡म्भृ꣢ता। दे꣣वा꣡ ओका꣢꣯ꣳसि चक्रि꣣रे꣢ ।।",
     "local_number": 3,

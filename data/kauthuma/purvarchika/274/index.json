@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "purvarchika",
+        "mantra": 274,
+        "subarchika": "chanda",
+        "prapathaka": 3,
+        "dashati": 9
+    },
     "number": 274,
     "text": "य꣡त꣢ इन्द्र꣣ भ꣡या꣢महे꣣ त꣡तो꣢ नो꣣ अ꣡भ꣢यं कृधि। म꣡घ꣢वञ्छ꣣ग्धि꣢꣫ तव꣣ त꣡न्न꣢ ऊ꣣त꣢ये꣣ वि꣢꣫ द्विषो꣣ वि꣡ मृधो꣢꣯ जहि ।।",
     "iast": "ya¹ta² indra³ bha¹yā²mahe³ ta¹to² no³ a¹bha²yaṃ kṛdhi| ma¹gha²vañcha³gdhi²ᵘ tava³ ta¹nna² ū³ta²ye³ vi²ᵘ dviṣo³ vi¹ mṛdho²ʳ jahi ||"

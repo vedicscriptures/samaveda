@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "purvarchika",
+        "mantra": 39,
+        "subarchika": "chanda",
+        "prapathaka": 1,
+        "dashati": 4
+    },
     "number": 39,
     "text": "अ꣢ग्ने꣣ ज꣡रि꣢तर्वि꣣श्प꣡ति꣢स्तपा꣣नो꣡ दे꣢व र꣣क्ष꣡सः꣢। अ꣡प्रो꣢षिवान्गृहपते म꣣हा꣡ꣳ अ꣢सि दि꣣व꣢स्पा꣣यु꣡र्दु꣢रोण꣣युः꣢ ।।",
     "iast": "a²gne³ ja¹ri²tarvi³śpa¹ti²stapā³no¹ de²va ra³kṣa¹sa²ḥ| a¹pro²ṣivāngṛhapate ma³hā¹m̐ a²si di³va²spā³yu¹rdu²roṇa³yu²ḥ ||"

@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "purvarchika",
+        "mantra": 111,
+        "subarchika": "chanda",
+        "prapathaka": 2,
+        "dashati": 2
+    },
     "number": 111,
     "text": "भ꣣द्रो꣡ नो꣢अ꣣ग्नि꣡राहु꣢꣯तो भ꣣द्रा꣢ रा꣣तिः꣡ सु꣢भग भ꣣द्रो꣡ अ꣢ध्व꣣रः꣢। भ꣣द्रा꣢ उ꣣त꣡ प्र꣢꣯शस्तयः ।।",
     "iast": "bha³dro¹ no²a³gni¹rāhu²ʳto bha³drā² rā³ti¹ḥ su²bhaga bha³dro¹ a²dhva³ra²ḥ| bha³drā² u³ta¹ pra²ʳśastayaḥ ||"

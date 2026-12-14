@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "purvarchika",
+        "mantra": 194,
+        "subarchika": "chanda",
+        "prapathaka": 3,
+        "dashati": 1
+    },
     "number": 194,
     "text": "उ꣡त्त्वा꣢ मन्दन्तु꣣ सो꣡माः꣢ कृणु꣣ष्व꣡ राधो꣢꣯ अद्रिवः। अ꣡व꣢ ब्रह्म꣣द्वि꣡षो꣢ जहि ।।",
     "iast": "u¹ttvā² mandantu³ so¹mā²ḥ kṛṇu³ṣva¹ rādho²ʳ adrivaḥ| a¹va² brahma³dvi¹ṣo² jahi ||"

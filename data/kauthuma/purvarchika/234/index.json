@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "purvarchika",
+        "mantra": 234,
+        "subarchika": "chanda",
+        "prapathaka": 3,
+        "dashati": 5
+    },
     "number": 234,
     "text": "त्वा꣡मिद्धि हवा꣢꣯महे सा꣣तौ꣡ वाज꣢꣯स्य का꣣र꣡वः꣢। त्वां꣢ वृ꣣त्रे꣡ष्वि꣢न्द्र꣣ स꣡त्प꣢तिं꣣ न꣢र꣣स्त्वां꣢꣫ काष्ठा꣣स्व꣡र्व꣢तः ।।",
     "iast": "tvā¹middhi havā²ʳmahe sā³tau¹ vāja²ʳsya kā³ra¹va²ḥ| tvā²ṃ vṛ³tre¹ṣvi²ndra³ sa¹tpa²ti³ṃ na²ra³stvā²ṃᵘ kāṣṭhā³sva¹rva²taḥ ||"

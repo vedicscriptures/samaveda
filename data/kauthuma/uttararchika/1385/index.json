@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "uttararchika",
+        "mantra": 1385,
+        "prapathaka": 6,
+        "ardha": 2,
+        "local_number": 3
+    },
     "number": 1385,
     "text": "उ꣡द꣢ग्ने भारत द्यु꣣म꣡दज꣢꣯स्रेण꣣ द꣡वि꣢द्युतत्। शो꣢चा꣣ वि꣡ भा꣢ह्यजर ।।",
     "local_number": 3,

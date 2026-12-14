@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "uttararchika",
+        "mantra": 1600,
+        "prapathaka": 7,
+        "ardha": 3,
+        "local_number": 2
+    },
     "number": 1600,
     "text": "स्तो꣣त्र꣡ꣳ रा꣢धानां पते꣣ गि꣡र्वा꣢हो वीर꣣ य꣡स्य꣢ ते। वि꣡भू꣢तिरस्तु सू꣣नृ꣡ता꣢ ।।",
     "local_number": 2,

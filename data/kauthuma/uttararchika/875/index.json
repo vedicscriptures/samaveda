@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "uttararchika",
+        "mantra": 875,
+        "prapathaka": 2,
+        "ardha": 2,
+        "local_number": 1
+    },
     "number": 875,
     "text": "प꣣वि꣡त्रं꣢ ते꣣ वि꣡त꣢तं ब्रह्मणस्पते प्र꣣भु꣡र्गात्रा꣢꣯णि꣣ प꣡र्ये꣢षि वि꣣श्व꣡तः꣢। अ꣡त꣢प्ततनू꣣र्न꣢꣫ तदा꣣मो꣡ अ꣢श्नुते शृ꣣ता꣢स꣣ इ꣡द्वह꣢꣯न्तः꣣ सं꣡ तदा꣢꣯शत ।।",
     "local_number": 1,

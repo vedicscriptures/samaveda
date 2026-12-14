@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "uttararchika",
+        "mantra": 1622,
+        "prapathaka": 8,
+        "ardha": 1,
+        "local_number": 3
+    },
     "number": 1622,
     "text": "वृ꣡षा꣢ यू꣣थे꣢व꣣ व꣡ꣳस꣢गः कृ꣣ष्टी꣡रि꣢य꣣र्त्यो꣡ज꣢सा। ई꣡शा꣢नो꣣ अ꣡प्र꣢तिष्कुतः ।।",
     "local_number": 3,

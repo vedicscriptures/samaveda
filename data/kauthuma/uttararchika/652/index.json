@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "uttararchika",
+        "mantra": 652,
+        "prapathaka": 1,
+        "ardha": 1,
+        "local_number": 2
+    },
     "number": 652,
     "text": "अ꣣भि꣢ ते꣣ म꣡धु꣢ना꣣ प꣡योऽथ꣢꣯र्वाणो अशिश्रयुः । दे꣣वं꣢ दे꣣वा꣡य꣢ देव꣣यु꣢ ।।",
     "local_number": 2,

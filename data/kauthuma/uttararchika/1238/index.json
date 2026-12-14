@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "uttararchika",
+        "mantra": 1238,
+        "prapathaka": 5,
+        "ardha": 1,
+        "local_number": 1
+    },
     "number": 1238,
     "text": "अ꣣भी꣡ नो꣢ वाज꣣सा꣡त꣢मम् (रयिमर्ष शतस्पृहम्। इन्दो सहस्रभर्णसं तुविद्युम्नं विभासहम् ।।)*।।",
     "local_number": 1,

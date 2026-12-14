@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "purvarchika",
+        "mantra": 187,
+        "subarchika": "chanda",
+        "prapathaka": 2,
+        "dashati": 10
+    },
     "number": 187,
     "text": "इ꣣मा꣡स्त꣢ इन्द्र꣣ पृ꣡श्न꣢यो घृ꣣तं꣡ दु꣢हत आ꣣शि꣡र꣢म्। ए꣣ना꣢मृ꣣त꣡स्य꣢ पि꣣प्यु꣡षीः꣢ ।।",
     "iast": "i³mā¹sta² indra³ pṛ¹śna²yo ghṛ³ta¹ṃ du²hata ā³śi¹ra²m| e³nā²mṛ³ta¹sya² pi³pyu¹ṣī²ḥ ||"

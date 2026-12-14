@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "uttararchika",
+        "mantra": 739,
+        "prapathaka": 1,
+        "ardha": 2,
+        "local_number": 3
+    },
     "number": 739,
     "text": "प्र꣡ ते꣢ अश्नोतु कु꣣क्ष्योः꣢꣫ प्रेन्द्र꣣ ब्र꣡ह्म꣢णा꣣ शि꣡रः꣢। प्र꣢ बा꣣हू꣡ शू꣢र꣣ रा꣡ध꣢सा ।।",
     "local_number": 3,

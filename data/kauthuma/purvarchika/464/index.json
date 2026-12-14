@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "purvarchika",
+        "mantra": 464,
+        "subarchika": "chanda",
+        "prapathaka": 5,
+        "dashati": 8
+    },
     "number": 464,
     "text": "अ꣣भि꣢꣫ त्यं दे꣣व꣡ स꣢वि꣣ता꣡र꣢मो꣣꣬ण्योः꣢꣯ क꣣वि꣡क्र꣢तु꣣मर्चा꣡मि꣢ स꣣त्य꣡स꣢वꣳ रत्न꣣धा꣢म꣣भि꣢ प्रि꣣यं꣢म꣣ति꣢म्। ऊ꣣र्ध्वा꣢꣫ यस्या꣣म꣢ति꣣र्भा꣡ अदि꣢꣯द्युत꣣त्स꣡वी꣢मनि꣣ हि꣡र꣢ण्यपाणिरमिमीत सु꣣क्र꣡तुः꣢ कृ꣣पा꣡ स्वः꣢ ।।",
     "iast": "a³bhi²ᵘ tyaṃ de³va¹ sa²vi³tā¹ra²mo³ᵏṇyo²ḥʳ ka³vi¹kra²tu³marcā¹mi² sa³tya¹sa²vam̐ ratna³dhā²ma³bhi² pri³ya²ṃma³ti²m| ū³rdhvā²ᵘ yasyā³ma²ti³rbhā¹ adi²ʳdyuta³tsa¹vī²mani³ hi¹ra²ṇyapāṇiramimīta su³kra¹tu²ḥ kṛ³pā¹ sva²ḥ ||"

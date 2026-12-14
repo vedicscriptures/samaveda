@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "uttararchika",
+        "mantra": 1841,
+        "prapathaka": 9,
+        "ardha": 2,
+        "local_number": 2
+    },
     "number": 1841,
     "text": "उ꣣त꣡ वा꣢त पि꣣ता꣡सि꣢ न उ꣣त꣢꣫ भ्रातो꣣त꣢ नः꣣ स꣡खा꣢। स꣡ नो꣢ जी꣣वा꣡त꣢वे कृधि ।।",
     "local_number": 2,

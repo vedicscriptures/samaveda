@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "purvarchika",
+        "mantra": 356,
+        "subarchika": "chanda",
+        "prapathaka": 4,
+        "dashati": 7
+    },
     "number": 356,
     "text": "य꣢दी꣣ व꣡ह꣢न्त्या꣣श꣢वो꣣ भ्रा꣡ज꣢माना र꣢थे꣣ष्वा꣢। पि꣡ब꣢न्तो मदि꣣रं꣢꣯ मधु꣣ त꣢त्र꣣ श्र꣡वा꣢ꣳसि कृण्वते ।।",
     "iast": "ya²dī³ va¹ha²ntyā³śa²vo³ bhrā¹ja²mānā ra²the³ṣvā²| pi¹ba²nto madi³ra²ṃʳ madhu³ ta²tra³ śra¹vā²m̐si kṛṇvate ||"

@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "uttararchika",
+        "mantra": 730,
+        "prapathaka": 1,
+        "ardha": 2,
+        "local_number": 3
+    },
     "number": 730,
     "text": "न꣡ हि त्वा꣢꣯ शूर दे꣣वा꣡ न मर्तो꣢꣯सो꣣ दि꣡त्स꣢न्तम्। भी꣣मं꣢꣫ न गां वा꣣र꣡य꣢न्ते ।।",
     "local_number": 3,

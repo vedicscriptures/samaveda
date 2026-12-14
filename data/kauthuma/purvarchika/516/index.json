@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "purvarchika",
+        "mantra": 516,
+        "subarchika": "chanda",
+        "prapathaka": 6,
+        "dashati": 3
+    },
     "number": 516,
     "text": "त꣢वा꣣ह꣡ꣳ सो꣢म रारण स꣣ख्य꣡ इ꣢न्दो दि꣣वे꣡दि꣢वे। पु꣣रू꣡णि꣢ बभ्रो꣣ नि꣡ च꣢रन्ति꣣ मा꣡मव꣢꣯ परि꣣धी꣢꣫ꣳरति꣣ ता꣡ꣳ इ꣢हि ।।",
     "iast": "ta²vā³ha¹m̐ so²ma rāraṇa sa³khya¹ i²ndo di³ve¹di²ve| pu³rū¹ṇi² babhro³ ni¹ ca²ranti³ mā¹mava²ʳ pari³dhī²ᵘm̐rati³ tā¹m̐ i²hi ||"

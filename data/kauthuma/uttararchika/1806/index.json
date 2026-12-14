@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "uttararchika",
+        "mantra": 1806,
+        "prapathaka": 9,
+        "ardha": 1,
+        "local_number": 3
+    },
     "number": 1806,
     "text": "मा꣡ न꣢ इन्द्र पीय꣣त्न꣢वे꣣ मा꣡ शर्ध꣢꣯ते꣣ प꣡रा꣢ दाः। शि꣡क्षा꣢ शचीवः꣣ श꣡ची꣢भिः ।।",
     "local_number": 3,

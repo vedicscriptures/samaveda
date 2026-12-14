@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "purvarchika",
+        "mantra": 561,
+        "subarchika": "chanda",
+        "prapathaka": 6,
+        "dashati": 7
+    },
     "number": 561,
     "text": "इ꣡न्द्रा꣢य सोम꣣ सु꣡षु꣢तः꣣ प꣡रि꣢ स्र꣣वा꣡पामी꣢꣯वा भवतु꣣ र꣡क्ष꣢सा स꣣ह꣢। मा꣢ ते꣣ र꣡स꣢स्य मत्सत द्वया꣣वि꣢नो꣣ द्र꣡वि꣢णस्वन्त इ꣣ह꣢ स꣣न्त्वि꣡न्द꣢वः ।।",
     "iast": "i¹ndrā²ya soma³ su¹ṣu²ta³ḥ pa¹ri² sra³vā¹pāmī²ʳvā bhavatu³ ra¹kṣa²sā sa³ha²| mā² te³ ra¹sa²sya matsata dvayā³vi²no³ dra¹vi²ṇasvanta i³ha² sa³ntvi¹nda²vaḥ ||"

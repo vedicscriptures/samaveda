@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "uttararchika",
+        "mantra": 1775,
+        "prapathaka": 9,
+        "ardha": 1,
+        "local_number": 2
+    },
     "number": 1775,
     "text": "अ꣣भि꣢ द्वि꣣ज꣢न्मा꣣ त्री꣡ रो꣢च꣣ना꣣नि꣣ वि꣢श्वा꣣ र꣡जा꣢ꣳसि शुशुचा꣣नो꣡ अ꣢स्थात्। हो꣢ता꣣ य꣡जि꣢ष्ठो अ꣣पा꣢ꣳ स꣣ध꣡स्थे꣢ ।।",
     "local_number": 2,

@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "purvarchika",
+        "mantra": 273,
+        "subarchika": "chanda",
+        "prapathaka": 3,
+        "dashati": 9
+    },
     "number": 273,
     "text": "यो꣡ राजा꣢꣯ चर्षणी꣣नां꣢꣫ याता꣣ र꣡थे꣢भि꣣र꣡ध्रि꣢गु। वि꣡श्वा꣢सां तरु꣣ता꣡ पृत꣢꣯नानां꣣ ज्ये꣢ष्ठं꣣ यो꣡ वृ꣢त्र꣣हा꣢ गृ꣣णे꣢ ।।",
     "iast": "yo¹ rājā²ʳ carṣaṇī³nā²ṃᵘ yātā³ ra¹the²bhi³ra¹dhri²gu| vi¹śvā²sāṃ taru³tā¹ pṛta²ʳnānā³ṃ jye²ṣṭha³ṃ yo¹ vṛ²tra³hā² gṛ³ṇe² ||"

@@ -24,6 +24,8 @@ curl -fsSL https://vedicscriptures.github.io/samaveda/kauthuma/uttararchika/651/
 
 `data/kauthuma/index.json` describes the edition and its two archikas. Each mantra has its own `data/kauthuma/<archika>/<mantra>/index.json`, using the edition’s continuous numbering.
 
+The `reference` identifies Samaveda, the Kauthuma recension and the archika and mantra numbers applicable to the record. Purvarchika mantras give their subarchika, with prapathaka and dashati where applicable. Uttararchika mantras give their prapathaka, ardha and printed local number.
+
 ## Source and license
 
 _Sāmaveda Saṃhitā_, Kauthuma recension, Pūrvārcika and Uttarārcika. [Dataset license](LICENSE) · [Transcription notice](NOTICE.md)
@@ -34,7 +36,7 @@ Three mantras (315, 371 and 562) contain the private-use character U+F131 in the
 
 ## Reproduce the dataset
 
-Maintainers can refresh this dataset using a sibling checkout of the private `scaraper` repository. From this dataset checkout, run `python3 ../scaraper/scripts/import_samaveda.py`. The importer checks the revision and its SHA-256 digest before writing the [two canonical archika files](editions/kauthuma/archikas). The website builds the static JSON API from this repository.
+Maintainers can refresh this dataset using a sibling checkout of the private `scaraper` repository. From this dataset checkout, run `python3 ../scaraper/scripts/import_samaveda.py`. The importer checks the revision and its SHA-256 digest before writing the [two archika folders](data/kauthuma). The website builds the static JSON API from this repository.
 
 ## Regenerating IAST
 

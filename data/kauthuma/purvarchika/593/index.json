@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "purvarchika",
+        "mantra": 593,
+        "subarchika": "aranyaka",
+        "dashati": 1
+    },
     "number": 593,
     "text": "ए꣣ना꣡ विश्वा꣢꣯न्य꣣र्य꣢꣫ आ द्यु꣣म्ना꣢नि꣣ मा꣡नु꣢षाणाम्। सि꣡षा꣢सन्तो वनामहे ।।",
     "iast": "e³nā¹ viśvā²ʳnya³rya²ᵘ ā dyu³mnā²ni³ mā¹nu²ṣāṇām| si¹ṣā²santo vanāmahe ||"

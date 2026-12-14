@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "purvarchika",
+        "mantra": 602,
+        "subarchika": "aranyaka",
+        "dashati": 3
+    },
     "number": 602,
     "text": "म꣢यि꣣ व꣢र्चो꣣ अ꣢थो꣣ य꣡शोऽथो꣢꣯ य꣣ज्ञ꣢स्य꣣ य꣡त्प꣢꣯यः। हतु ।।",
     "iast": "ma²yi³ va²rco³ a²tho³ ya¹śo'tho²ʳ ya³jña²sya³ ya¹tpa²ʳyaḥ| hatu ||"

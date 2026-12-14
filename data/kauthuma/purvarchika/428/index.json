@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "purvarchika",
+        "mantra": 428,
+        "subarchika": "chanda",
+        "prapathaka": 5,
+        "dashati": 5
+    },
     "number": 428,
     "text": "प꣢र्यू꣣ षु प्र ध꣢꣯न्व꣣ वाज꣢सातये꣣ परि꣢ वृ꣣त्राणि꣢ स꣣क्षणिः꣢। द्वि꣣ष꣢स्त꣣रध्या꣢ ऋण꣣या न꣢ ईरसे ।।",
     "iast": "pa²ryū³ ṣu pra dha²ʳnva³ vāja²sātaye³ pari² vṛ³trāṇi² sa³kṣaṇi²ḥ| dvi³ṣa²sta³radhyā² ṛṇa³yā na² īrase ||"

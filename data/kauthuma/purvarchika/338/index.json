@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "purvarchika",
+        "mantra": 338,
+        "subarchika": "chanda",
+        "prapathaka": 4,
+        "dashati": 5
+    },
     "number": 338,
     "text": "इ꣡न्द्रा꣢पर्वता बृह꣣ता꣡ रथे꣢꣯न वा꣣मी꣢꣯रिष꣣ आ꣡ व꣢हतꣳ सु꣣वी꣡राः꣢। वी꣣त꣢ꣳ ह꣣व्या꣡न्य꣢ध्व꣣रे꣡षु꣢ देवा꣣ व꣡र्धे꣢थां गी꣣र्भी꣡रिड꣢꣯या꣣ म꣡द꣢न्ता ।।",
     "iast": "i¹ndrā²parvatā bṛha³tā¹ rathe²ʳna vā³mī²ʳriṣa³ ā¹ va²hatam̐ su³vī¹rā²ḥ| vī³ta²m̐ ha³vyā¹nya²dhva³re¹ṣu² devā³ va¹rdhe²thāṃ gī³rbhī¹riḍa²ʳyā³ ma¹da²ntā ||"

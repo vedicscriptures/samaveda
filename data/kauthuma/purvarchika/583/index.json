@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "purvarchika",
+        "mantra": 583,
+        "subarchika": "chanda",
+        "prapathaka": 6,
+        "dashati": 9
+    },
     "number": 583,
     "text": "त्व꣢ ह्या३ऽ.ङ्ग꣡ दै꣢व्य꣣ प꣡व꣢मान꣣ ज꣡नि꣢मानि द्यु꣣म꣡त्त꣢मः। अ꣣मृतत्वा꣡य꣢ घो꣣ष꣡य꣢न् ।।",
     "iast": "tva² hyā3'.ṅga¹ dai²vya³ pa¹va²māna³ ja¹ni²māni dyu³ma¹tta²maḥ| a³mṛtatvā¹ya² gho³ṣa¹ya²n ||"

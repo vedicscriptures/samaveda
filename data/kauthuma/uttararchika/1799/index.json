@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "uttararchika",
+        "mantra": 1799,
+        "prapathaka": 9,
+        "ardha": 1,
+        "local_number": 2
+    },
     "number": 1799,
     "text": "न꣢ ते꣣ गि꣢रो꣣ अ꣡पि꣢ मृष्ये तु꣣र꣢स्य꣣ न꣡ सु꣢ष्टु꣣ति꣡म꣢स्य य꣢꣯स्य वि꣣द्वा꣢न्। स꣡दा꣢ ते꣣ ना꣡म꣢ स्वयशो विवक्मि ।।",
     "local_number": 2,

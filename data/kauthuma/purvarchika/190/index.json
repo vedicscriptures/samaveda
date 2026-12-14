@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "purvarchika",
+        "mantra": 190,
+        "subarchika": "chanda",
+        "prapathaka": 2,
+        "dashati": 10
+    },
     "number": 190,
     "text": "क꣢ इ꣣मं नाहु꣢꣯षी꣣ष्वा꣢꣫ इन्द्र꣣ꣳ सो꣡म꣢स्य तर्पयात्। स꣢ नो꣣ व꣢सू꣣न्या꣡ भ꣢रात् ।।",
     "iast": "ka² i³maṃ nāhu²ʳṣī³ṣvā²ᵘ indra³m̐ so¹ma²sya tarpayāt| sa² no³ va²sū³nyā¹ bha²rāt ||"

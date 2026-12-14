@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "uttararchika",
+        "mantra": 1503,
+        "prapathaka": 7,
+        "ardha": 1,
+        "local_number": 1
+    },
     "number": 1503,
     "text": "अ꣢ग्ने꣣ वि꣡श्वे꣢भिर꣣ग्नि꣢भि꣣र्जो꣢षि꣣ ब्र꣡ह्म꣢ सहस्कृत। ये꣡ दे꣢व꣣त्रा꣢꣫ य आ꣣यु꣢षु꣣ ते꣡भि꣢र्नो महया꣣ गि꣡रः꣢ ।।",
     "local_number": 1,

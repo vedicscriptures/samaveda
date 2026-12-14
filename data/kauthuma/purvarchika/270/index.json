@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "purvarchika",
+        "mantra": 270,
+        "subarchika": "chanda",
+        "prapathaka": 3,
+        "dashati": 8
+    },
     "number": 270,
     "text": "त꣡वेदि꣢꣯न्द्राव꣣मं꣢꣫ वसु꣣ त्वं꣡ पु꣢ष्यसि मध्य꣣म꣢म्। स꣣त्रा꣢ विश्व꣢꣯स्य पर꣣म꣡स्य꣢ राजसि꣣ न꣡ कि꣢ष्ट्वा꣣ गो꣡षु꣢ वृण्वते ।।",
     "iast": "ta¹vedi²ʳndrāva³ma²ṃᵘ vasu³ tva¹ṃ pu²ṣyasi madhya³ma²m| sa³trā² viśva²ʳsya para³ma¹sya² rājasi³ na¹ ki²ṣṭvā³ go¹ṣu² vṛṇvate ||"

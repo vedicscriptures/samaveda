@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "uttararchika",
+        "mantra": 1865,
+        "prapathaka": 9,
+        "ardha": 3,
+        "local_number": 2
+    },
     "number": 1865,
     "text": "अ꣣मित्रसेनां꣡ म꣢घवन्न꣣स्मां꣡ छ꣢त्रुय꣣ती꣢म꣣भि꣢। उ꣣भौ꣡ तामि꣢꣯न्द्र वृत्रहन्न꣣ग्नि꣡श्च꣢ दहतं꣣ प्र꣡ति꣢ ।।",
     "local_number": 2,

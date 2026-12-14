@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "uttararchika",
+        "mantra": 662,
+        "prapathaka": 1,
+        "ardha": 1,
+        "local_number": 3
+    },
     "number": 662,
     "text": "स꣡ नः꣢ पृ꣣थु꣢ श्र꣣वा꣢य्य꣣म꣡च्छा꣢ देव विवाससि। बृ꣣ह꣡द꣢ग्ने सु꣣वी꣡र्य꣢म् ।।",
     "local_number": 3,

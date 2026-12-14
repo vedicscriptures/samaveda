@@ -1,4 +1,11 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "purvarchika",
+        "mantra": 644,
+        "subarchika": "mahanamni"
+    },
     "number": 644,
     "text": "वि꣣दा꣢ रा꣣ये꣢ सु꣣वी꣢र्यं꣣ भु꣢वो꣣ वा꣡जा꣢नां꣣ प꣢ति꣣र्व꣢शा꣣ꣳअ꣡नु꣢। हि꣢ष्ठ वज्रिन्नृ꣣ञ्ज꣢से꣣ यः꣡ शवि꣢꣯ष्ठः꣣ शू꣡रा꣢णाम् ।।",
     "iast": "vi³dā² rā³ye² su³vī²rya³ṃ bhu²vo³ vā¹jā²nā³ṃ pa²ti³rva²śā³m̐a¹nu²| hi²ṣṭha vajrinnṛ³ñja²se³ ya¹ḥ śavi²ʳṣṭha³ḥ śū¹rā²ṇām ||"

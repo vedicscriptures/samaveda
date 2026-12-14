@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "uttararchika",
+        "mantra": 770,
+        "prapathaka": 1,
+        "ardha": 2,
+        "local_number": 2
+    },
     "number": 770,
     "text": "आ꣡दी꣢ꣳ ह꣣ꣳसो꣡ यथा꣢꣯ ग꣣णं꣡ विश्व꣢꣯स्यावीवशन्म꣣ति꣢म्। अ꣢त्यो꣣ न꣡ गोभि꣢꣯रज्यते ।।",
     "local_number": 2,

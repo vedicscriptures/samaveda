@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "uttararchika",
+        "mantra": 1360,
+        "prapathaka": 6,
+        "ardha": 1,
+        "local_number": 1
+    },
     "number": 1360,
     "text": "मा꣡ चि꣢द꣣न्य꣡द्वि श꣢꣯ꣳसत꣣ स꣡खा꣢यो꣣ मा꣡ रि꣢षण्यत। इ꣢न्द्र꣣मि꣡त्स्तो꣢ता꣣ वृ꣡ष꣢ण꣣ꣳ स꣡चा꣢ सु꣣ते꣡ मुहु꣢꣯रु꣣क्था꣡ च꣢ शꣳसत ।।",
     "local_number": 1,

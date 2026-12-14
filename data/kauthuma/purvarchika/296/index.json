@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "purvarchika",
+        "mantra": 296,
+        "subarchika": "chanda",
+        "prapathaka": 4,
+        "dashati": 1
+    },
     "number": 296,
     "text": "न꣡ त्वा꣢ बृ꣣ह꣢न्तो꣣ अ꣡द्र꣢यो꣣ व꣡रन्त इन्द्र वी꣣ड꣡वः꣢। य꣡च्छिक्ष꣢꣯सि स्तुव꣣ते꣡ माव꣢꣯ते꣣ व꣢सु꣣ न꣢ कि꣣ष्ट꣡दा मि꣢꣯नाति ते ।।",
     "iast": "na¹ tvā² bṛ³ha²nto³ a¹dra²yo³ va¹ranta indra vī³ḍa¹va²ḥ| ya¹cchikṣa²ʳsi stuva³te¹ māva²ʳte³ va²su³ na² ki³ṣṭa¹dā mi²ʳnāti te ||"

@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "uttararchika",
+        "mantra": 1726,
+        "prapathaka": 8,
+        "ardha": 3,
+        "local_number": 2
+    },
     "number": 1726,
     "text": "अ꣡श्वे꣢व चि꣣त्रा꣡रु꣢षी मा꣣ता꣡ गवा꣢꣯मृ꣣ता꣡व꣢री। स꣡खा꣢ भूद꣣श्वि꣡नो꣢रु꣣षाः꣢ ।।",
     "local_number": 2,

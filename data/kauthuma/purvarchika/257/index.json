@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "purvarchika",
+        "mantra": 257,
+        "subarchika": "chanda",
+        "prapathaka": 3,
+        "dashati": 7
+    },
     "number": 257,
     "text": "प्र꣢ व꣣ इ꣡न्द्रा꣢य बृह꣣ते꣡ मरु꣢꣯तो꣣ ब्र꣡ह्मा꣢र्चत। वृ꣣त्र꣡ꣳ ह꣢नति वृत्र꣣हा꣢ श꣣त꣡क्र꣢तु꣣र्वज्रेण श꣣त꣡प꣢र्वणा ।।",
     "iast": "pra² va³ i¹ndrā²ya bṛha³te¹ maru²ʳto³ bra¹hmā²rcata| vṛ³tra¹m̐ ha²nati vṛtra³hā² śa³ta¹kra²tu³rvajreṇa śa³ta¹pa²rvaṇā ||"

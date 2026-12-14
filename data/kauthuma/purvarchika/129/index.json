@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "purvarchika",
+        "mantra": 129,
+        "subarchika": "chanda",
+        "prapathaka": 2,
+        "dashati": 4
+    },
     "number": 129,
     "text": "ए꣡न्द्र꣢ सान꣣सि꣢ꣳ र꣣यि꣢ꣳ स꣣जि꣡त्वा꣢नꣳ सदा꣣स꣡ह꣢म्। व꣡र्षि꣢ष्ठमू꣣त꣡ये꣢ भर ।।",
     "iast": "e¹ndra² sāna³si²m̐ ra³yi²m̐ sa³ji¹tvā²nam̐ sadā³sa¹ha²m| va¹rṣi²ṣṭhamū³ta¹ye² bhara ||"

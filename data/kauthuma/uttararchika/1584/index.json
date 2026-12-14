@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "uttararchika",
+        "mantra": 1584,
+        "prapathaka": 7,
+        "ardha": 3,
+        "local_number": 2
+    },
     "number": 1584,
     "text": "अ꣢श्वं꣣ न꣢ गी꣣र्भी꣢ र꣣꣬थ्य꣢꣯ꣳसु꣣दा꣡न꣢वो मर्मृ꣣ज्य꣡न्ते꣢ देव꣣य꣡वः꣢।\nउ꣣भे꣢ तो꣣के꣡ तन꣢꣯ये दस्म विश्पते꣣ प꣢र्षि꣣ रा꣡धो꣢ म꣣घो꣡ना꣢म् ।।",
     "local_number": 2,

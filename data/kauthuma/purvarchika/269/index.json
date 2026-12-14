@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "purvarchika",
+        "mantra": 269,
+        "subarchika": "chanda",
+        "prapathaka": 3,
+        "dashati": 8
+    },
     "number": 269,
     "text": "आ꣢ नो꣣ वि꣡श्वा꣢सु꣣ ह꣢व्य꣣मि꣡न्द्र꣢ꣳ स꣣म꣡त्सु꣢ भूषत। उ꣢प꣣ ब्र꣡ह्मा꣢णि꣣ स꣡व꣢नानि वृत्रहन्परम꣣ज्या꣡ ऋ꣢चीषम ।।",
     "iast": "ā² no³ vi¹śvā²su³ ha²vya³mi¹ndra²m̐ sa³ma¹tsu² bhūṣata| u²pa³ bra¹hmā²ṇi³ sa¹va²nāni vṛtrahanparama³jyā¹ ṛ²cīṣama ||"

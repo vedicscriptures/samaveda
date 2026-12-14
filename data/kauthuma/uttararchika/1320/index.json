@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "uttararchika",
+        "mantra": 1320,
+        "prapathaka": 5,
+        "ardha": 2,
+        "local_number": 2
+    },
     "number": 1320,
     "text": "अ꣡ल꣢र्षिरातिं वसु꣣दा꣡मुप꣢꣯ स्तुहि भ꣣द्रा꣡ इन्द्र꣢꣯स्य रा꣣त꣡यः꣢। यो꣡ अ꣢स्य꣣ का꣡मं꣢ विध꣣तो꣡ न रोष꣢꣯ति꣣ म꣡नो꣢ दा꣣ना꣡य꣢ चो꣣द꣡य꣢न् ।।",
     "local_number": 2,

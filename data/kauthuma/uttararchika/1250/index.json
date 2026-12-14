@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "uttararchika",
+        "mantra": 1250,
+        "prapathaka": 5,
+        "ardha": 1,
+        "local_number": 1
+    },
     "number": 1250,
     "text": "पु꣣रां꣢ भि꣣न्दु꣡र्युवा꣢꣯ क꣣वि꣡रमि꣢꣯तौजा अजायत। इ꣢न्द्रो꣣ वि꣡श्व꣢स्य꣣ क꣡र्म꣢णो ध꣣र्त्ता꣢ व꣣ज्री꣡ पु꣢रुष्टु꣣तः꣢ ।।",
     "local_number": 1,

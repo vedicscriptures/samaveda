@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "uttararchika",
+        "mantra": 1206,
+        "prapathaka": 5,
+        "ardha": 1,
+        "local_number": 2
+    },
     "number": 1206,
     "text": "प्र꣣सवे꣢ त꣣ उ꣡दी꣢रते ति꣣स्रो꣡ वाचो꣢꣯ मख꣣स्यु꣡वः꣢। य꣢꣫दव्य꣣ ए꣢षि꣣ सा꣡न꣢वि ।।",
     "local_number": 2,

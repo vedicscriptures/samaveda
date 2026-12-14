@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "uttararchika",
+        "mantra": 700,
+        "prapathaka": 1,
+        "ardha": 1,
+        "local_number": 1
+    },
     "number": 700,
     "text": "अ꣣भि꣢ प्रि꣣या꣡णि꣢ पवते꣣ च꣡नो꣢हितो꣣ ना꣡मा꣢नि य꣣ह्वो꣢꣫ अधि꣣ ये꣢षु꣣ व꣡र्ध꣢ते। आ꣡ सूर्य꣢꣯स्य बृह꣣तो꣢ बृ꣣ह꣢꣫न्नधि꣣ र꣢थं꣣ वि꣡ष्व꣢ञ्चमरुहद्विचक्ष꣣णः꣢।।",
     "local_number": 1,

@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "uttararchika",
+        "mantra": 1022,
+        "prapathaka": 3,
+        "ardha": 2,
+        "local_number": 1
+    },
     "number": 1022,
     "text": "आ꣡ ते꣢ अग्न इधीमहि द्यु꣣म꣡न्तं꣢ देवा꣣ज꣡र꣢म् । य꣢द्ध꣣ स्या꣢ ते꣣ प꣡नी꣢यसी स꣣मि꣢द्दी꣣द꣡य꣢ति꣣ द्य꣡वीष꣢꣯ꣳ स्तो꣣तृ꣢भ्य꣣ आ꣡ भ꣢र ।।",
     "local_number": 1,

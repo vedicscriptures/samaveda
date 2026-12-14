@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "purvarchika",
+        "mantra": 530,
+        "subarchika": "chanda",
+        "prapathaka": 6,
+        "dashati": 4
+    },
     "number": 530,
     "text": "क꣡नि꣢क्रन्ति꣣ ह꣢रि꣣रा꣢ सृ꣣ज्य꣡मा꣢नः꣣ सी꣢द꣣न्व꣡न꣢स्य ज꣣ठ꣡रे꣢ पुना꣣नः꣢। नृ꣡भि꣢र्य꣣तः꣡ कृ꣢णुते नि꣣र्णि꣢जं꣣ गा꣡मतो꣢꣯ म꣣तिं꣡ ज꣢नयत स्व꣣धा꣡भिः꣢ ।।",
     "iast": "ka¹ni²kranti³ ha²ri³rā² sṛ³jya¹mā²na³ḥ sī²da³nva¹na²sya ja³ṭha¹re² punā³na²ḥ| nṛ¹bhi²rya³ta¹ḥ kṛ²ṇute ni³rṇi²ja³ṃ gā¹mato²ʳ ma³ti¹ṃ ja²nayata sva³dhā¹bhi²ḥ ||"

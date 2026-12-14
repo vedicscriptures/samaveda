@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "uttararchika",
+        "mantra": 928,
+        "prapathaka": 3,
+        "ardha": 1,
+        "local_number": 2
+    },
     "number": 928,
     "text": "य꣢स्ते꣣ म꣢दो꣣ यु꣢ज्य꣣श्चा꣢रु꣣र꣢स्ति꣣ ये꣡न꣢ वृ꣣त्रा꣡णि꣢ हर्यश्व꣣ ह꣡ꣳसि꣢। स꣡ त्वामि꣢꣯न्द्र प्रभूवसो ममत्तु ।।",
     "local_number": 2,

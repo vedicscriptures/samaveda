@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "purvarchika",
+        "mantra": 13,
+        "subarchika": "chanda",
+        "prapathaka": 1,
+        "dashati": 2
+    },
     "number": 13,
     "text": "उ꣡प꣢ त्वा जा꣣म꣢यो꣣ गि꣢रो꣣ दे꣡दि꣢शतीर्हवि꣣ष्कृतः꣢। वा꣣यो꣡रनी꣢꣯के अस्थिरन् ।।",
     "iast": "u¹pa² tvā jā³ma²yo³ gi²ro³ de¹di²śatīrhavi³ṣkṛta²ḥ| vā³yo¹ranī²ʳke asthiran ||"

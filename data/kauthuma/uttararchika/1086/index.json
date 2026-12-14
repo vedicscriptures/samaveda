@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "uttararchika",
+        "mantra": 1086,
+        "prapathaka": 4,
+        "ardha": 1,
+        "local_number": 3
+    },
     "number": 1086,
     "text": "आ꣡ यद्दुवः꣢꣯ शतक्रत꣣वा꣡ कामं꣢꣯ जरितृ़꣣णा꣢म्। ऋ꣣णो꣢उक्षं꣣ न꣡ शची꣢꣯भिः ।।",
     "local_number": 3,

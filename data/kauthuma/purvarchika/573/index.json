@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "purvarchika",
+        "mantra": 573,
+        "subarchika": "chanda",
+        "prapathaka": 6,
+        "dashati": 8
+    },
     "number": 573,
     "text": "प्र꣡ पु꣢ना꣣ना꣡य꣢ वे꣣ध꣢से꣣ सो꣡मा꣢य꣣ व꣡च꣢ उच्यते। भृ꣣तिं꣡ न भ꣢꣯रा म꣣ति꣡भि꣢र्जु꣣जो꣡ष꣢ते ।।",
     "iast": "pra¹ pu²nā³nā¹ya² ve³dha²se³ so¹mā²ya³ va¹ca² ucyate| bhṛ³ti¹ṃ na bha²ʳrā ma³ti¹bhi²rju³jo¹ṣa²te ||"

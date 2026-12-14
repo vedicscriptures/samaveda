@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "uttararchika",
+        "mantra": 1808,
+        "prapathaka": 9,
+        "ardha": 1,
+        "local_number": 2
+    },
     "number": 1808,
     "text": "अ꣢त्रा꣣ वि꣢ ने꣣मि꣡रे꣢षा꣣मु꣢रां꣣ न꣡ धू꣢नुते꣣ वृ꣡कः꣢। दि꣣वो꣢ अ꣣मु꣢ष्य꣣ शा꣡स꣢तो꣣ दि꣡वं꣢ य꣣य꣡ दि꣢वावसो ।।",
     "local_number": 2,

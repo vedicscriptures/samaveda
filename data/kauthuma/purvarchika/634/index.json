@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "purvarchika",
+        "mantra": 634,
+        "subarchika": "aranyaka",
+        "dashati": 5
+    },
     "number": 634,
     "text": "अ꣡दृ꣢श्रन्नस्य के꣣त꣡वो꣢ वि꣢ र꣣श्म꣢यो꣣ ज꣢ना꣣ꣳअ꣡नु꣢। म्रा꣡ ज꣢न्तो अ꣣ग्न꣡यो꣢ यथा ।।",
     "iast": "a¹dṛ²śrannasya ke³ta¹vo² vi² ra³śma²yo³ ja²nā³m̐a¹nu²| mrā¹ ja²nto a³gna¹yo² yathā ||"

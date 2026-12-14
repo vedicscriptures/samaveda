@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "purvarchika",
+        "mantra": 420,
+        "subarchika": "chanda",
+        "prapathaka": 5,
+        "dashati": 4
+    },
     "number": 420,
     "text": "आग्निं न स्ववृ꣢꣯क्तिभि꣣र्होता꣢रं त्वा वृणीमहे। शी꣣रं पा꣢व꣣कशो꣢चिषं꣣ वि꣢ वो꣣ मदे꣢ य꣣ज्ञेषु꣢ स्ती꣣र्णब꣢र्हिषं꣣ विव꣢क्षसे ।।",
     "iast": "āgniṃ na svavṛ²ʳktibhi³rhotā²raṃ tvā vṛṇīmahe| śī³raṃ pā²va³kaśo²ciṣa³ṃ vi² vo³ made² ya³jñeṣu² stī³rṇaba²rhiṣa³ṃ viva²kṣase ||"

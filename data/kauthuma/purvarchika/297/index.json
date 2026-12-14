@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "purvarchika",
+        "mantra": 297,
+        "subarchika": "chanda",
+        "prapathaka": 4,
+        "dashati": 1
+    },
     "number": 297,
     "text": "क꣡ ईं꣢ वेद सु꣣ते꣢꣫ सचा꣣ पि꣡ब꣢न्तं꣣ क꣡द्वयो꣢꣯ दधे। अ꣣यं꣡ यः पुरो꣢꣯ विभि꣣न꣡त्योज꣢꣯सा मन्दा꣣नः꣢ शि꣣प्र्य꣡न्ध꣢सः ।।",
     "iast": "ka¹ ī²ṃ veda su³te²ᵘ sacā³ pi¹ba²nta³ṃ ka¹dvayo²ʳ dadhe| a³ya¹ṃ yaḥ puro²ʳ vibhi³na¹tyoja²ʳsā mandā³na²ḥ śi³prya¹ndha²saḥ ||"

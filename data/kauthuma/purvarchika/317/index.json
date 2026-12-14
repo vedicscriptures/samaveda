@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "purvarchika",
+        "mantra": 317,
+        "subarchika": "chanda",
+        "prapathaka": 4,
+        "dashati": 3
+    },
     "number": 317,
     "text": "ज꣣गृह्मा꣢ ते꣢ द꣡क्षि꣢णमिन्द्र꣣ ह꣡स्तं꣢ वसू꣣य꣡वो꣢ वसुपते꣣ व꣡सू꣢नाम्। वि꣣द्मा꣢꣫ हि त्वा꣣ गो꣡प꣢तिꣳ शूर꣣ गो꣡ना꣢म꣣स्म꣡भ्यं꣢ चि꣣त्रं꣡ वृष꣢꣯णꣳ र꣣यि꣡न्दाः꣢ ।।",
     "iast": "ja³gṛhmā² te² da¹kṣi²ṇamindra³ ha¹sta²ṃ vasū³ya¹vo² vasupate³ va¹sū²nām| vi³dmā²ᵘ hi tvā³ go¹pa²tim̐ śūra³ go¹nā²ma³sma¹bhya²ṃ ci³tra¹ṃ vṛṣa²ʳṇam̐ ra³yi¹ndā²ḥ ||"

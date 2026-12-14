@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "uttararchika",
+        "mantra": 1780,
+        "prapathaka": 9,
+        "ardha": 1,
+        "local_number": 1
+    },
     "number": 1780,
     "text": "अ꣢ग्ने꣣ वि꣡व꣢स्वदु꣣ष꣡स꣢श्चि꣣त्र꣡ꣳ राधो꣢꣯ अमर्त्य। आ꣢ दा꣣शु꣡षे꣢ जातवेदो वहा꣣ त्व꣢म꣣द्या꣢ दे꣣वा꣡ꣳ उ꣢ष꣣र्बु꣡धः꣢ ।।",
     "local_number": 1,

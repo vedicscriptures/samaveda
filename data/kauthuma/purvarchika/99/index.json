@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "purvarchika",
+        "mantra": 99,
+        "subarchika": "chanda",
+        "prapathaka": 2,
+        "dashati": 1
+    },
     "number": 99,
     "text": "अ꣢ग्ने꣣ वा꣡ज꣢स्य꣣ गो꣡म꣢त꣣ ई꣡शा꣢नः सहसो यहो । अ꣣स्मे꣡ दे꣢हि जातवेदो꣣ म꣢हि꣣ श्र꣡वः꣢ ।।",
     "iast": "a²gne³ vā¹ja²sya³ go¹ma²ta³ ī¹śā²naḥ sahaso yaho | a³sme¹ de²hi jātavedo³ ma²hi³ śra¹va²ḥ ||"

@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "uttararchika",
+        "mantra": 784,
+        "prapathaka": 2,
+        "ardha": 1,
+        "local_number": 1
+    },
     "number": 784,
     "text": "वृ꣢षा꣣ ह्य꣡सि꣢ भा꣣नु꣡ना꣢ द्यु꣣म꣡न्तं꣢ त्वा हवामहे। प꣡व꣢मान स्व꣣र्दृ꣡श꣢म् ।।",
     "local_number": 1,

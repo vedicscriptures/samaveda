@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "purvarchika",
+        "mantra": 612,
+        "subarchika": "aranyaka",
+        "dashati": 3
+    },
     "number": 612,
     "text": "इ꣡न्द्र꣢स्य꣣ नु꣢ वी꣣क्या꣢꣯णि꣣ प्र꣡वो꣢चं꣣ या꣡नि꣢ च꣣का꣡र꣢ प्रथ꣣मा꣡नि꣢ व꣣ज्री꣢। अ꣢ह꣣न्न꣢हि꣣म꣢न्व꣣प꣡स्त꣢तर्द꣣ प्र꣢ व꣣क्ष꣡णा꣢ अभिन꣣त्प꣡र्व꣢तानाम् ।।",
     "iast": "i¹ndra²sya³ nu² vī³kyā²ʳṇi³ pra¹vo²ca³ṃ yā¹ni² ca³kā¹ra² pratha³mā¹ni² va³jrī²| a²ha³nna²hi³ma²nva³pa¹sta²tarda³ pra² va³kṣa¹ṇā² abhina³tpa¹rva²tānām ||"

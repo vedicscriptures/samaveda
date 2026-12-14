@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "purvarchika",
+        "mantra": 421,
+        "subarchika": "chanda",
+        "prapathaka": 5,
+        "dashati": 4
+    },
     "number": 421,
     "text": "म꣣हे नो꣢ अ꣣द्य बो꣢ध꣣योषो꣢ रा꣣ये꣢ दि꣣वित्म꣢ती। यथा꣢ चिन्नो꣣ अबो꣢धयः स꣣त्यश्र꣢वसि वा꣣य्ये सुजा꣢꣯ते꣣ अश्व꣢सूनृते ।।",
     "iast": "ma³he no² a³dya bo²dha³yoṣo² rā³ye² di³vitma²tī| yathā² cinno³ abo²dhayaḥ sa³tyaśra²vasi vā³yye sujā²ʳte³ aśva²sūnṛte ||"

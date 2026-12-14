@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "purvarchika",
+        "mantra": 220,
+        "subarchika": "chanda",
+        "prapathaka": 3,
+        "dashati": 3
+    },
     "number": 220,
     "text": "आ꣡ नो꣢ मित्रावरुणा घृ꣣तै꣡र्गव्यू꣢꣯तिमुक्षतम्। म꣢ध्वा꣣ र꣡जा꣢ꣳसि सुक्रतू ।।",
     "iast": "ā¹ no² mitrāvaruṇā ghṛ³tai¹rgavyū²ʳtimukṣatam| ma²dhvā³ ra¹jā²m̐si sukratū ||"

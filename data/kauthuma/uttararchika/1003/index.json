@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "uttararchika",
+        "mantra": 1003,
+        "prapathaka": 3,
+        "ardha": 2,
+        "local_number": 2
+    },
     "number": 1003,
     "text": "अ꣢सि꣣ हि꣡ वी꣢र꣣ से꣢꣫न्योऽसि꣣ भू꣡रि꣢ पराद꣣दिः꣢। अ꣡सि꣢ द꣣भ्र꣡स्य꣢ चिद्वृ꣣धो꣡ यज꣢꣯मानाय शिक्षसि सुन्व꣣ते꣡ भूरि꣢꣯ ते꣣ व꣡सु꣢ ।।",
     "local_number": 2,

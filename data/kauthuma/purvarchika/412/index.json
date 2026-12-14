@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "purvarchika",
+        "mantra": 412,
+        "subarchika": "chanda",
+        "prapathaka": 5,
+        "dashati": 3
+    },
     "number": 412,
     "text": "इ꣢न्द्र꣣ तु꣢भ्य꣣मिदद्रि꣣वोऽनु꣢त्तं वज्रिन्वी꣣क्य꣢꣯म्। य꣢꣯द्ध꣣ त्यं꣢ मा꣣यिनं꣢ मृ꣣गं꣢꣫ तव꣣ त्य꣢न्मा꣣ययाव꣢꣯धी꣣र꣢र्च꣣न्ननु꣢ स्व꣣राज्य꣢म् ।।",
     "iast": "i²ndra³ tu²bhya³midadri³vo'nu²ttaṃ vajrinvī³kya²ʳm| ya²ʳddha³ tya²ṃ mā³yina²ṃ mṛ³ga²ṃᵘ tava³ tya²nmā³yayāva²ʳdhī³ra²rca³nnanu² sva³rājya²m ||"

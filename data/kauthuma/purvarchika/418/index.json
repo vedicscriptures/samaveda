@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "purvarchika",
+        "mantra": 418,
+        "subarchika": "chanda",
+        "prapathaka": 5,
+        "dashati": 3
+    },
     "number": 418,
     "text": "प्रति꣢ प्रि꣣यत꣢म꣣ꣳर꣣थं꣢ वृष꣢णं वसु꣣वाह꣢नम्। स्तो꣣ता वा꣢मश्विना꣣वृ꣢शि꣣ स्तोमे꣢भिर्भूषति꣣ प्र꣢ति꣣ मा꣢ध्वी꣣ मम꣢ श्रुत꣣ꣳ हव꣢म् ।।",
     "iast": "prati² pri³yata²ma³m̐ra³tha²ṃ vṛṣa²ṇaṃ vasu³vāha²nam| sto³tā vā²maśvinā³vṛ²śi³ stome²bhirbhūṣati³ pra²ti³ mā²dhvī³ mama² śruta³m̐ hava²m ||"

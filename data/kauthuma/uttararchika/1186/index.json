@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "uttararchika",
+        "mantra": 1186,
+        "prapathaka": 5,
+        "ardha": 1,
+        "local_number": 9
+    },
     "number": 1186,
     "text": "वृ꣣ष्टिं꣢ दि꣣वः꣡ परि꣢꣯ स्रव द्यु꣣म्नं꣡ पृ꣢थि꣣व्या꣡ अधि꣢꣯। स꣡हो꣢ नः सोम पृ꣣त्सु꣡ धाः꣢ ।।",
     "local_number": 9,

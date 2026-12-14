@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "purvarchika",
+        "mantra": 463,
+        "subarchika": "chanda",
+        "prapathaka": 5,
+        "dashati": 8
+    },
     "number": 463,
     "text": "अ꣣या꣢ रु꣣चा꣡ हरि꣢꣯ण्या पुना꣣नो꣢꣫ विश्वा꣣ द्वे꣡षा꣢ꣳसि तरति स꣣यु꣡ग्व꣢भिः꣣ सू꣢रो꣣ न꣢ स꣣यु꣡ग्व꣢भिः।\nधा꣡रा꣢ पृ꣣ष्ठ꣡स्य꣢ रोचते पुना꣣नो꣡ अ꣢रु꣣षो꣡ हरिः꣢꣯। वि꣢श्वा꣣ य꣢द्रू꣣पा꣡ प꣢रि꣣या꣡स्यृक्व꣢꣯भिः स꣣प्ता꣡स्ये꣢भि꣣र्ऋ꣡ क्व꣢भिः ।।",
     "iast": "a³yā² ru³cā¹ hari²ʳṇyā punā³no²ᵘ viśvā³ dve¹ṣā²m̐si tarati sa³yu¹gva²bhi³ḥ sū²ro³ na² sa³yu¹gva²bhiḥ|\ndhā¹rā² pṛ³ṣṭha¹sya² rocate punā³no¹ a²ru³ṣo¹ hari²ḥʳ| vi²śvā³ ya²drū³pā¹ pa²ri³yā¹syṛkva²ʳbhiḥ sa³ptā¹sye²bhi³rṛ¹ kva²bhiḥ ||"

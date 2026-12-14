@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "uttararchika",
+        "mantra": 1632,
+        "prapathaka": 8,
+        "ardha": 1,
+        "local_number": 2
+    },
     "number": 1632,
     "text": "त꣡म꣢स्य मर्जयामसि꣣ म꣢दो꣣ य꣡ इ꣢न्द्र꣣पा꣡त꣢मः। यं꣡ गाव꣢꣯ आ꣣स꣡भि꣢र्द꣣धुः꣢ पु꣣रा꣢ नू꣣नं꣡ च꣢ सू꣣र꣡यः꣢ ।।",
     "local_number": 2,

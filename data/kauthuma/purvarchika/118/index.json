@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "purvarchika",
+        "mantra": 118,
+        "subarchika": "chanda",
+        "prapathaka": 2,
+        "dashati": 3
+    },
     "number": 118,
     "text": "अ꣢र꣣म꣡श्वा꣢य गायत꣣ श्रु꣡त꣢कक्षारं गवे। अ꣢र꣣मि꣡न्द्र꣢स्य꣣ धा꣡म्ने꣢ ।।",
     "iast": "a²ra³ma¹śvā²ya gāyata³ śru¹ta²kakṣāraṃ gave| a²ra³mi¹ndra²sya³ dhā¹mne² ||"

@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "purvarchika",
+        "mantra": 450,
+        "subarchika": "chanda",
+        "prapathaka": 5,
+        "dashati": 7
+    },
     "number": 450,
     "text": "वि꣡श्व꣢स्य꣣ प्र꣡ स्तो꣢भ पु꣣रो꣢ वा꣣ स꣡न्यदि꣢꣯ वे꣣ह꣢ नू꣣न꣢म् ।।",
     "iast": "vi¹śva²sya³ pra¹ sto²bha pu³ro² vā³ sa¹nyadi²ʳ ve³ha² nū³na²m ||"

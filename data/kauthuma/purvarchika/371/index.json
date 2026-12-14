@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "purvarchika",
+        "mantra": 371,
+        "subarchika": "chanda",
+        "prapathaka": 4,
+        "dashati": 9
+    },
     "number": 371,
     "text": "श्र꣡त्ते꣢ दधामि प्रथ꣣मा꣡य꣢ म꣣न्य꣢꣫वेऽह꣣न्य꣢रद्दस्युं꣣ न꣡र्यं꣢ वि꣣वे꣢र꣣पः꣢। उ꣣भे꣢꣫ यत्वा꣣ रो꣡द꣢सी꣣ धा꣡व꣢ता꣣म꣢नु꣣ भ्य꣡सा꣢त्ते꣣ शु꣣ष्मा꣢त्पृथि꣣वी꣡ चि꣢दद्रिवः ।।",
     "source_note": "The transcription contains the private-use character U+F131, retained as printed.",

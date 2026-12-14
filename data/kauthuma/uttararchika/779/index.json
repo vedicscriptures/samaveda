@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "uttararchika",
+        "mantra": 779,
+        "prapathaka": 2,
+        "ardha": 1,
+        "local_number": 2
+    },
     "number": 779,
     "text": "य꣡स्य꣢ ते स꣣ख्ये꣢ व꣣य꣡ꣳसा꣢स꣣ह्या꣡म꣢ पृतन्य꣣तः꣢। त꣡वे꣢न्दो द्यु꣣म्न꣡ उ꣢त्त꣣मे꣢ ।।",
     "local_number": 2,

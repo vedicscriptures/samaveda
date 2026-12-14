@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "uttararchika",
+        "mantra": 1672,
+        "prapathaka": 8,
+        "ardha": 2,
+        "local_number": 4
+    },
     "number": 1672,
     "text": "त꣡द्विष्णोः꣢꣯ पर꣣मं꣢ प꣣द꣡ꣳ सदा꣢꣯ पश्यन्ति सू꣣र꣡यः꣢। दि꣣वी꣢व꣣ च꣢क्षु꣣रा꣡त꣢तम् ।।",
     "local_number": 4,

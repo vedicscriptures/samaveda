@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "purvarchika",
+        "mantra": 522,
+        "subarchika": "chanda",
+        "prapathaka": 6,
+        "dashati": 3
+    },
     "number": 522,
     "text": "प꣡व꣢माना असृक्षत प꣣वि꣢त्र꣣म꣢ति꣣ धा꣡र꣢या। म꣣रु꣡त्व꣢न्तो मत्स꣣रा꣡ इ꣢न्द्रि꣣या꣡ हया꣢꣯ मे꣣धा꣢म꣣भि꣡ प्रया꣢꣯ꣳसि च ।।",
     "iast": "pa¹va²mānā asṛkṣata pa³vi²tra³ma²ti³ dhā¹ra²yā| ma³ru¹tva²nto matsa³rā¹ i²ndri³yā¹ hayā²ʳ me³dhā²ma³bhi¹ prayā²ʳm̐si ca ||"

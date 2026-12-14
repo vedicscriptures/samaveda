@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "uttararchika",
+        "mantra": 1475,
+        "prapathaka": 6,
+        "ardha": 3,
+        "local_number": 2
+    },
     "number": 1475,
     "text": "स꣡ नो꣢ म꣣न्द्रा꣡भि꣢रध्व꣣रे꣢ जि꣣ह्वा꣡भि꣢र्यजा म꣣हः꣢। आ꣢ दे꣣वा꣡न्व꣢क्षि꣣ य꣡क्षि꣢ च ।।",
     "local_number": 2,

@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "uttararchika",
+        "mantra": 1776,
+        "prapathaka": 9,
+        "ardha": 1,
+        "local_number": 3
+    },
     "number": 1776,
     "text": "अ꣣य꣢꣫ स होता꣣ यो꣢ द्वि꣣ज꣢न्मा꣣ वि꣡श्वा꣢ द꣣धे꣡ वार्या꣢꣯णि श्रव꣣स्या꣢। म꣢र्तो꣣ यो꣡ अ꣢स्मै सु꣣तु꣡को꣢ द꣣दा꣡श꣢ ।।",
     "local_number": 3,

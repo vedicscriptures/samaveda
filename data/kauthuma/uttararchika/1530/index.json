@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "uttararchika",
+        "mantra": 1530,
+        "prapathaka": 7,
+        "ardha": 1,
+        "local_number": 4
+    },
     "number": 1530,
     "text": "अ꣢ग्ने꣣ न꣡क्ष꣢त्रम꣣ज꣢र꣣मा꣡ सूर्य꣢꣯ꣳ रोहयो दि꣣वि꣢। द꣢ध꣣ज्ज्यो꣢ति꣣र्ज꣡ने꣢भ्यः ।।",
     "local_number": 4,

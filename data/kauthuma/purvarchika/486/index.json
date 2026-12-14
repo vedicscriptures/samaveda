@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "purvarchika",
+        "mantra": 486,
+        "subarchika": "chanda",
+        "prapathaka": 5,
+        "dashati": 10
+    },
     "number": 486,
     "text": "प꣢रि꣣ प्रा꣡सि꣢ष्यदत्क꣣विः꣡ सिन्धो꣢꣯रू꣣र्मा꣡वधि꣢꣯ श्रि꣣तः꣢। का꣣रुं꣡ बिभ्र꣢꣯त्पुरु꣣स्पृ꣡ह꣢म् ।।",
     "iast": "pa²ri³ prā¹si²ṣyadatka³vi¹ḥ sindho²ʳrū³rmā¹vadhi²ʳ śri³ta²ḥ| kā³ru¹ṃ bibhra²ʳtpuru³spṛ¹ha²m ||"

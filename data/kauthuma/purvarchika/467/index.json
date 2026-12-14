@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "purvarchika",
+        "mantra": 467,
+        "subarchika": "chanda",
+        "prapathaka": 5,
+        "dashati": 9
+    },
     "number": 467,
     "text": "उ꣣च्चा꣡ ते꣢ जा꣣त꣡मन्ध꣢꣯सो दि꣣वि꣡ सद्भूम्या द꣢꣯दे। उ꣣ग्र꣢꣫ꣳ शर्म꣣ म꣢हि꣣ श्र꣡वः꣢ ।।",
     "iast": "u³ccā¹ te² jā³ta¹mandha²ʳso di³vi¹ sadbhūmyā da²ʳde| u³gra²ᵘm̐ śarma³ ma²hi³ śra¹va²ḥ ||"

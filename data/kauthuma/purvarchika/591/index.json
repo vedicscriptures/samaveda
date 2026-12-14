@@ -1,4 +1,12 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "purvarchika",
+        "mantra": 591,
+        "subarchika": "aranyaka",
+        "dashati": 1
+    },
     "number": 591,
     "text": "इ꣣मं꣡ वृष꣢꣯णं कृणु꣣तै꣢उ꣣मि꣢न्माम् ।।",
     "iast": "i³ma¹ṃ vṛṣa²ʳṇaṃ kṛṇu³tai²u³mi²nmām ||"

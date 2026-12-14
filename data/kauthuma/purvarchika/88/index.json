@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "purvarchika",
+        "mantra": 88,
+        "subarchika": "chanda",
+        "prapathaka": 1,
+        "dashati": 9
+    },
     "number": 88,
     "text": "बृ꣣ह꣢꣫द्वयो꣣ हि꣢ भा꣣न꣡वेऽर्चा꣢꣯ दे꣣वा꣢या꣣ग्न꣡ये꣢ । यं꣢ मि꣣त्रं꣡ न प्रश꣢꣯स्तये꣣ म꣡र्ता꣢सो दधि꣣रे꣢ पु꣣रः꣢ ।।",
     "iast": "bṛ³ha²ᵘdvayo³ hi² bhā³na¹ve'rcā²ʳ de³vā²yā³gna¹ye² | ya²ṃ mi³tra¹ṃ na praśa²ʳstaye³ ma¹rtā²so dadhi³re² pu³ra²ḥ ||"

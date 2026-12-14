@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "purvarchika",
+        "mantra": 301,
+        "subarchika": "chanda",
+        "prapathaka": 4,
+        "dashati": 1
+    },
     "number": 301,
     "text": "यु꣣ङ्क्ष्वा꣡ हि वृ꣢꣯त्रहन्तम꣣ ह꣡री꣢ इन्द्र परा꣣व꣡तः꣢। अ꣣र्वाचीनो꣡ म꣢घव꣣न्त्सो꣡म꣢पीतय उ꣣ग्र꣢ ऋ꣣ष्वे꣢भि꣣रा꣡ ग꣢हि ।।",
     "iast": "yu³ṅkṣvā¹ hi vṛ²ʳtrahantama³ ha¹rī² indra parā³va¹ta²ḥ| a³rvācīno¹ ma²ghava³ntso¹ma²pītaya u³gra² ṛ³ṣve²bhi³rā¹ ga²hi ||"

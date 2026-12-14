@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "uttararchika",
+        "mantra": 1742,
+        "prapathaka": 8,
+        "ardha": 3,
+        "local_number": 3
+    },
     "number": 1742,
     "text": "सा꣡ नो꣢ अ꣣द्या꣢भ꣣र꣡द्व꣢सु꣣कव्यु꣢꣯च्छा दुहितर्दिवः। यो꣢꣫ व्यौच्छः꣣ स꣡ही꣢यसि स꣣त्य꣡श्र꣢वसि वो꣣य्ये꣡ सुजा꣢꣯ते꣣ अ꣡श्व꣢सूनृते ।।",
     "local_number": 3,

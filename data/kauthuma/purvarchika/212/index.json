@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "purvarchika",
+        "mantra": 212,
+        "subarchika": "chanda",
+        "prapathaka": 3,
+        "dashati": 2
+    },
     "number": 212,
     "text": "इ꣣मे꣡ त꣢ इन्द्र꣣ सो꣡माआः सु꣣ता꣢सो꣣ ये꣢ च꣣ सो꣡त्वाः꣢। ते꣡षां꣢ मत्स्व प्रभूवसो ।।",
     "iast": "i³me¹ ta² indra³ so¹māāḥ su³tā²so³ ye² ca³ so¹tvā²ḥ| te¹ṣā²ṃ matsva prabhūvaso ||"

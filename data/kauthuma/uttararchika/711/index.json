@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "uttararchika",
+        "mantra": 711,
+        "prapathaka": 1,
+        "ardha": 1,
+        "local_number": 2
+    },
     "number": 711,
     "text": "वा꣡र्ण त्वा꣢꣯ य꣣व्या꣢भि꣣र्व꣡र्ध꣢न्ति शूर꣣ ब्र꣡ह्मा꣢णि। वा꣣वृध्वा꣡ꣳसं꣢ चिदद्रिवो दि꣣वे꣡दि꣢वे ।।",
     "local_number": 2,

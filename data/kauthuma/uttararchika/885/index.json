@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "uttararchika",
+        "mantra": 885,
+        "prapathaka": 2,
+        "ardha": 2,
+        "local_number": 3
+    },
     "number": 885,
     "text": "त꣡मु꣢ ष्टवाम꣣ यं꣢꣫ गिर꣣ इ꣡न्द्र꣢मु꣣क्था꣡नि꣢ वावृ꣣धुः꣢। पु꣣रू꣡ण्य꣢स्य꣣ पौ꣢ꣳस्या꣣ सि꣡षा꣢सन्तो वनामहे ।।",
     "local_number": 3,

@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "purvarchika",
+        "mantra": 410,
+        "subarchika": "chanda",
+        "prapathaka": 5,
+        "dashati": 3
+    },
     "number": 410,
     "text": "इ꣣त्था꣢꣫ हि सोम꣣ इ꣢꣫न्मदो꣣ ब्रह्म꣢ च꣣का꣢र꣣ वर्ध꣢नम्। शवि꣢ष्ठ वज्रि꣣न्नोज꣢सा पृथि꣣व्या निः श꣢꣯शा꣣ अहि꣣म꣢र्च꣣न्ननु꣢ स्व꣣राज्यम्꣢ ।।",
     "iast": "i³tthā²ᵘ hi soma³ i²ᵘnmado³ brahma² ca³kā²ra³ vardha²nam| śavi²ṣṭha vajri³nnoja²sā pṛthi³vyā niḥ śa²ʳśā³ ahi³ma²rca³nnanu² sva³rājyam² ||"

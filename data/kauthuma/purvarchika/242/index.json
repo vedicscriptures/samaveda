@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "purvarchika",
+        "mantra": 242,
+        "subarchika": "chanda",
+        "prapathaka": 3,
+        "dashati": 5
+    },
     "number": 242,
     "text": "मा꣡ चि꣢द꣣न्य꣡द्वि श꣢꣯ꣳसत꣣ स꣡खा꣢यो꣣ मा꣡ रि꣢षण्यत। इ꣢न्द्र꣣मि꣡त्स्तो꣢ता꣣ वृ꣡ष꣢ण꣣ꣳ स꣡चा꣢ सु꣣ते꣡ मुहु꣢꣯रु꣣क्था꣡ च꣢ शꣳसत ।।",
     "iast": "mā¹ ci²da³nya¹dvi śa²ʳm̐sata³ sa¹khā²yo³ mā¹ ri²ṣaṇyata| i²ndra³mi¹tsto²tā³ vṛ¹ṣa²ṇa³m̐ sa¹cā² su³te¹ muhu²ʳru³kthā¹ ca² śam̐sata ||"

@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "purvarchika",
+        "mantra": 239,
+        "subarchika": "chanda",
+        "prapathaka": 3,
+        "dashati": 5
+    },
     "number": 239,
     "text": "पि꣡बा꣢ सु꣣त꣡स्य꣢ र꣣सि꣢नो꣣ म꣡त्स्वा꣢ न इन्द्र꣣ गो꣡म꣢तः। आ꣣पि꣡र्नो꣢ बोधि सध꣣मा꣡द्ये꣢ वृ꣣धे३ऽ.स्मा꣡ꣳअ꣢वन्तु ते꣣ धि꣡यः꣢ ।।",
     "iast": "pi¹bā² su³ta¹sya² ra³si²no³ ma¹tsvā² na indra³ go¹ma²taḥ| ā³pi¹rno² bodhi sadha³mā¹dye² vṛ³dhe3'.smā¹m̐a²vantu te³ dhi¹ya²ḥ ||"

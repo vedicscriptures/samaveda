@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "purvarchika",
+        "mantra": 554,
+        "subarchika": "chanda",
+        "prapathaka": 6,
+        "dashati": 7
+    },
     "number": 554,
     "text": "अ꣣भि꣢ प्रि꣣या꣡णि꣢ पवते꣣ च꣡नो꣢हितो꣣ ना꣡मा꣢नि य꣣ह्वो꣢꣫ अधि꣣ ये꣢षु꣣ व꣡र्ध꣢ते। आ꣡ सूर्य꣢꣯स्य बृह꣣तो꣢ बृ꣣ह꣢꣫न्नधि꣣ र꣢थं꣣ वि꣡ष्व꣢ञ्चमरुहद्विचक्ष꣣णः꣢ ।।",
     "iast": "a³bhi² pri³yā¹ṇi² pavate³ ca¹no²hito³ nā¹mā²ni ya³hvo²ᵘ adhi³ ye²ṣu³ va¹rdha²te| ā¹ sūrya²ʳsya bṛha³to² bṛ³ha²ᵘnnadhi³ ra²tha³ṃ vi¹ṣva²ñcamaruhadvicakṣa³ṇa²ḥ ||"

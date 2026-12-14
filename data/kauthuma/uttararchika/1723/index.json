@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "uttararchika",
+        "mantra": 1723,
+        "prapathaka": 8,
+        "ardha": 3,
+        "local_number": 1
+    },
     "number": 1723,
     "text": "त्व꣢म꣣ङ्ग꣡ प्र श꣢꣯ꣳसिषो दे꣣वः꣡ श꣢विष्ठ꣣ म꣡र्त्य꣢म्। न꣢꣫ त्वद꣣न्यो꣡ म꣢घवन्नस्ति मर्डि꣣ते꣢न्द्र꣣ ब्र꣡वी꣢मि ते꣣ व꣡चः꣢ ।।",
     "local_number": 1,

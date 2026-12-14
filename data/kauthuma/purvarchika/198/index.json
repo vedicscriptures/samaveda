@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "purvarchika",
+        "mantra": 198,
+        "subarchika": "chanda",
+        "prapathaka": 3,
+        "dashati": 1
+    },
     "number": 198,
     "text": "इ꣢न्द्र꣣मि꣢द्गा꣣थि꣡नो꣢ बृ꣣ह꣡दिन्द्र꣢꣯म꣣र्के꣡भि꣢र꣣र्कि꣡णः꣢। इ꣢न्द्रं꣣ वा꣡णी꣢रनूषत ।।",
     "iast": "i²ndra³mi²dgā³thi¹no² bṛ³ha¹dindra²ʳma³rke¹bhi²ra³rki¹ṇa²ḥ| i²ndra³ṃ vā¹ṇī²ranūṣata ||"

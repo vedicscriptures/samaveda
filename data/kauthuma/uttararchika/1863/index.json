@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "uttararchika",
+        "mantra": 1863,
+        "prapathaka": 9,
+        "ardha": 3,
+        "local_number": 3
+    },
     "number": 1863,
     "text": "अ꣡व꣢सृष्टा꣣ प꣡रा꣢ पत꣣ श꣡र꣢व्ये꣣ ब्र꣡ह्म꣢सꣳशिते। ग꣢च्छा꣣मि꣢त्रा꣣न्प्र꣡ प꣢द्यस्व꣣ मा꣢꣫मीषां꣣ कं꣢ च꣣ नो꣡च्छि꣢षः ।।",
     "local_number": 3,

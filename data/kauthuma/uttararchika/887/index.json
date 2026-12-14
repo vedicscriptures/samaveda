@@ -1,4 +1,13 @@
 {
+    "reference": {
+        "work": "samaveda",
+        "recension": "kauthuma",
+        "archika": "uttararchika",
+        "mantra": 887,
+        "prapathaka": 3,
+        "ardha": 1,
+        "local_number": 2
+    },
     "number": 887,
     "text": "उ꣣भय꣢तः꣣ प꣡व꣢मानस्य र꣣श्म꣡यो꣢ ध्र꣣व꣡स्य꣢ स꣣तः꣡ परि꣢꣯ यन्ति के꣣त꣡वः꣢। य꣡दी꣢ प꣣वि꣢त्रे꣣ अ꣡धि꣢ मृ꣣ज्य꣢ते꣣ ह꣢रिः꣣ स꣢त्ता꣣ नि꣡ योनौ꣢꣯ क꣣ल꣡शे꣢षु सीदति ।।",
     "local_number": 2,
